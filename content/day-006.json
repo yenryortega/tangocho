@@ -1,0 +1,343 @@
+{
+  "day": 6,
+  "title": "Mini-mock #2 + week 1 spaced review",
+  "cards": [
+    {
+      "id": "d006-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "説明責任",
+      "reading": "せつめいせきにん",
+      "meaning": "rendición de cuentas (accountability)",
+      "example": "公的資金を使う以上、行政には説明責任を果たす義務がある。",
+      "exampleEs": "Mientras use fondos públicos, la administración tiene la obligación de rendir cuentas.",
+      "examples": [
+        {
+          "jp": "経営陣は株主に対する説明責任を十分に果たしていないと批判された。",
+          "es": "La dirección fue criticada por no rendir cuentas suficientemente ante los accionistas."
+        },
+        {
+          "jp": "予算超過の理由を、購買部として説明責任を持って報告してください。",
+          "es": "Por favor, informe del motivo del sobrecoste asumiendo la responsabilidad de explicarlo como departamento de compras."
+        }
+      ],
+      "note": "Colocación fija: 説明責任を果たす (no ×する). Muy frecuente en editoriales sobre política y empresas."
+    },
+    {
+      "id": "d006-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "検証",
+      "reading": "けんしょう",
+      "meaning": "verificación, comprobación (de una hipótesis o resultado)",
+      "example": "その仮説は、まだ十分に検証されていない。",
+      "exampleEs": "Esa hipótesis todavía no ha sido verificada suficientemente.",
+      "examples": [
+        {
+          "jp": "政策の効果を第三者機関が検証する仕組みが求められる。",
+          "es": "Se necesita un mecanismo en el que un organismo independiente verifique los efectos de la política."
+        },
+        {
+          "jp": "値上げの影響については、来月のデータで改めて検証しましょう。",
+          "es": "Comprobemos de nuevo el impacto de la subida de precios con los datos del mes que viene."
+        }
+      ],
+      "note": "検証可能 = verificable. Más formal que 確認; implica examinar si algo es cierto o eficaz."
+    },
+    {
+      "id": "d006-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "恣意的",
+      "reading": "しいてき",
+      "meaning": "arbitrario (según el capricho de quien decide)",
+      "example": "評価基準が曖昧だと、上司の恣意的な判断がまかり通りかねない。",
+      "exampleEs": "Si los criterios de evaluación son ambiguos, pueden imponerse las decisiones arbitrarias del jefe.",
+      "examples": [
+        {
+          "jp": "データを恣意的に切り取れば、どんな結論でも導き出せる。",
+          "es": "Si recortas los datos de forma arbitraria, puedes sacar cualquier conclusión."
+        },
+        {
+          "jp": "法の運用が恣意的であってはならない。",
+          "es": "La aplicación de la ley no debe ser arbitraria."
+        }
+      ],
+      "note": "Trampa de lectura: 恣 = し (no じ). Siempre negativo. Colocaciones: 恣意的な判断／解釈／運用."
+    },
+    {
+      "id": "d006-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "まかり通る",
+      "reading": "まかりとおる",
+      "meaning": "imponerse, campar a sus anchas (algo que no debería aceptarse)",
+      "example": "不正がまかり通る組織に未来はない。",
+      "exampleEs": "Una organización donde el fraude campa a sus anchas no tiene futuro.",
+      "examples": [
+        {
+          "jp": "「前例がない」という理由だけで改革が拒まれる風潮が、いまだにまかり通っている。",
+          "es": "Todavía se impone la tendencia a rechazar reformas solo porque «no hay precedente»."
+        },
+        {
+          "jp": "そんな言い訳がまかり通ると思ったら大間違いだ。",
+          "es": "Si crees que esa excusa va a colar, te equivocas de lleno."
+        }
+      ],
+      "note": "Matiz siempre crítico: el autor desaprueba lo que まかり通る. Señal de postura."
+    },
+    {
+      "id": "d006-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "すり替わる",
+      "reading": "すりかわる",
+      "meaning": "quedar sustituido (sin que uno se dé cuenta); すり替える = cambiar a escondidas",
+      "example": "いつの間にか、手段が目的にすり替わってしまった。",
+      "exampleEs": "Sin darnos cuenta, el medio acabó convirtiéndose en el fin.",
+      "examples": [
+        {
+          "jp": "彼は論点をすり替えて、責任の問題から話をそらした。",
+          "es": "Cambió el punto de la discusión y desvió la conversación del tema de la responsabilidad."
+        },
+        {
+          "jp": "「顧客満足」がいつしか「クレームゼロ」という数字にすり替わっていた。",
+          "es": "La «satisfacción del cliente» se había transformado sin darnos cuenta en la cifra «cero quejas»."
+        }
+      ],
+      "note": "Colocaciones: 論点をすり替える, 目的が手段にすり替わる. Muy típico en ensayos críticos."
+    },
+    {
+      "id": "d006-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "暫定的",
+      "reading": "ざんていてき",
+      "meaning": "provisional, temporal (hasta que haya algo definitivo)",
+      "example": "これはあくまで暫定的な措置であり、来年度に見直される予定だ。",
+      "exampleEs": "Esto es solo una medida provisional y está previsto revisarla el próximo año fiscal.",
+      "examples": [
+        {
+          "jp": "科学の結論は常に暫定的なものだ。",
+          "es": "Las conclusiones de la ciencia son siempre provisionales."
+        },
+        {
+          "jp": "新しい仕入れ先が決まるまで、暫定的に現行の単価で発注します。",
+          "es": "Hasta que se decida el nuevo proveedor, haremos los pedidos provisionalmente al precio unitario actual."
+        }
+      ],
+      "note": "暫定 = provisional; 暫定予算, 暫定税率. Diferencia con 一時的 (momentáneo): 暫定的 implica 'hasta una decisión definitiva'."
+    },
+    {
+      "id": "d006-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "一括り",
+      "reading": "ひとくくり",
+      "meaning": "meter todo en el mismo saco, agrupar sin distinguir",
+      "example": "若者を一括りにして論じるのは乱暴だ。",
+      "exampleEs": "Hablar de los jóvenes metiéndolos a todos en el mismo saco es demasiado tosco.",
+      "examples": [
+        {
+          "jp": "「外国人観光客」と一括りに言っても、国や目的によって求めるものは大きく異なる。",
+          "es": "Aunque los llamemos a todos «turistas extranjeros», lo que buscan varía mucho según el país y el propósito."
+        },
+        {
+          "jp": "費用をすべて「経費」として一括りにせず、項目ごとに分けて計上してください。",
+          "es": "No agrupe todos los gastos como «gastos generales»: regístrelos separados por partida."
+        }
+      ],
+      "note": "Uso: 〜を一括りにする／一括りに言う. Suele llevar crítica: el autor rechaza la generalización."
+    },
+    {
+      "id": "d006-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "一理ある",
+      "reading": "いちりある",
+      "meaning": "tener algo de razón, tener su lógica",
+      "example": "彼の意見にも一理あるが、全面的には賛成できない。",
+      "exampleEs": "Su opinión tiene algo de razón, pero no puedo estar de acuerdo del todo.",
+      "examples": [
+        {
+          "jp": "コスト削減を優先すべきだという主張にも一理ある。",
+          "es": "La postura de que hay que priorizar la reducción de costes también tiene su lógica."
+        },
+        {
+          "jp": "確かに一理あるとは思いますが、現場の負担も考慮していただけないでしょうか。",
+          "es": "Creo que sin duda tiene parte de razón, pero ¿podría tener en cuenta también la carga del personal?"
+        }
+      ],
+      "note": "Marcador de 譲歩: 〜にも一理ある。しかし… La opinión del autor suele venir DESPUÉS."
+    },
+    {
+      "id": "d006-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "飛躍的",
+      "reading": "ひやくてき",
+      "meaning": "espectacular, a pasos agigantados (mejora o aumento)",
+      "example": "機械翻訳の精度は、ここ数年で飛躍的に向上した。",
+      "exampleEs": "La precisión de la traducción automática ha mejorado de forma espectacular en los últimos años.",
+      "examples": [
+        {
+          "jp": "新システムの導入で、処理速度が飛躍的に高まった。",
+          "es": "Con la introducción del nuevo sistema, la velocidad de procesamiento aumentó de forma espectacular."
+        },
+        {
+          "jp": "その発見により、医学は飛躍的な進歩を遂げた。",
+          "es": "Gracias a ese descubrimiento, la medicina logró un avance gigantesco."
+        }
+      ],
+      "note": "Colocaciones: 飛躍的に向上する／伸びる／進歩を遂げる. Ojo: 論理の飛躍 = salto lógico (crítica)."
+    },
+    {
+      "id": "d006-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "後回し",
+      "reading": "あとまわし",
+      "meaning": "dejar para después, posponer (por considerarlo menos prioritario)",
+      "example": "地域資料の収集は、いつも後回しにされてきた。",
+      "exampleEs": "La recopilación de documentos locales siempre se ha dejado para después.",
+      "examples": [
+        {
+          "jp": "目先の利益を優先し、安全対策を後回しにした結果がこの事故だ。",
+          "es": "Este accidente es el resultado de priorizar el beneficio inmediato y posponer las medidas de seguridad."
+        },
+        {
+          "jp": "急ぎでなければ、この請求書の処理は後回しで構いません。",
+          "es": "Si no es urgente, puede dejar para después la tramitación de esta factura."
+        }
+      ],
+      "note": "後回しにする／後回しにされる. En 読解, lo que se 後回し suele ser lo que el autor considera importante."
+    },
+    {
+      "id": "d006-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "位置づけ",
+      "reading": "いちづけ",
+      "meaning": "posición, papel que se le asigna a algo dentro de un conjunto",
+      "example": "外国語教育の位置づけを改めるべきだという声がある。",
+      "exampleEs": "Hay voces que piden replantear el lugar que ocupa la enseñanza de lenguas extranjeras.",
+      "examples": [
+        {
+          "jp": "この会議は、正式な意思決定の場ではなく、意見交換の場という位置づけだ。",
+          "es": "Esta reunión se plantea no como un órgano de decisión formal, sino como un espacio de intercambio de opiniones."
+        },
+        {
+          "jp": "本研究は、従来の理論を補完するものとして位置づけられる。",
+          "es": "Este estudio se sitúa como complemento de las teorías anteriores."
+        }
+      ],
+      "note": "Verbo: 位置づける. Colocaciones: 位置づけを明確にする／改める／〜として位置づけられる."
+    },
+    {
+      "id": "d006-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "軽んじる",
+      "reading": "かろんじる",
+      "meaning": "menospreciar, no dar importancia (≒軽視する)",
+      "example": "数字に表れないものを軽んじてはならない。",
+      "exampleEs": "No se debe menospreciar lo que no aparece en las cifras.",
+      "examples": [
+        {
+          "jp": "現場の声を軽んじる経営は、いずれ行き詰まる。",
+          "es": "Una gestión que menosprecia la voz del personal de primera línea acabará atascándose."
+        },
+        {
+          "jp": "伝統を軽んじるつもりはないが、変えるべき点もある。",
+          "es": "No pretendo menospreciar la tradición, pero también hay cosas que deberían cambiar."
+        }
+      ],
+      "note": "Lectura trampa: かろんじる (no ×かるんじる). Más literario que 軽視する; antónimo: 重んじる（おもんじる）."
+    },
+    {
+      "id": "d006-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜にすぎない",
+      "reading": "にすぎない",
+      "meaning": "no ser más que, solo es (minimiza: juicio del autor)",
+      "example": "数値は、目に見えにくい価値を測るための手がかりにすぎない。",
+      "exampleEs": "Las cifras no son más que una pista para medir valores difíciles de ver.",
+      "examples": [
+        {
+          "jp": "彼の発言は、自分の失敗を正当化するための言い訳にすぎない。",
+          "es": "Lo que dijo no es más que una excusa para justificar su fracaso."
+        },
+        {
+          "jp": "今回の値下げは一時的な措置にすぎず、根本的な解決にはならない。",
+          "es": "Esta rebaja no es más que una medida temporal y no supone una solución de fondo."
+        }
+      ],
+      "note": "接続: N／普通形 + にすぎない（にすぎず）. Matiz: el autor rebaja la importancia de algo → señal clara de opinión. Similar: 〜でしかない. Diferente de 〜に他ならない (afirma con fuerza 'es precisamente')."
+    },
+    {
+      "id": "d006-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜というより（むしろ）",
+      "reading": "というより（むしろ）",
+      "meaning": "más que A, (en realidad) B — corrige el enfoque",
+      "example": "問われるべきは会議の長さというより、そこで何が交わされているかである。",
+      "exampleEs": "Lo que habría que cuestionar no es tanto la duración de la reunión como lo que se intercambia en ella.",
+      "examples": [
+        {
+          "jp": "彼は厳しいというより、むしろ仕事に誠実なのだ。",
+          "es": "Más que estricto, es en realidad honesto con su trabajo."
+        },
+        {
+          "jp": "この問題は技術的というより、組織的な課題だと言える。",
+          "es": "Se puede decir que este problema es menos técnico que organizativo."
+        }
+      ],
+      "note": "接続: N／普通形 + というより. La parte DESPUÉS de というより (むしろ) es la postura del autor; la de antes es la visión que corrige."
+    },
+    {
+      "id": "d006-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜がゆえ（に）",
+      "reading": "がゆえ（に）",
+      "meaning": "precisamente porque, debido a (formal, escrito)",
+      "example": "数値は便利であるがゆえに危うい。",
+      "exampleEs": "Las cifras son peligrosas precisamente porque son útiles.",
+      "examples": [
+        {
+          "jp": "責任感が強いがゆえに、彼は一人で問題を抱え込んでしまった。",
+          "es": "Precisamente por su fuerte sentido de la responsabilidad, acabó cargando con el problema él solo."
+        },
+        {
+          "jp": "小規模であるがゆえの柔軟さが、この旅館の強みだ。",
+          "es": "La flexibilidad que da precisamente ser pequeño es el punto fuerte de este ryokan."
+        }
+      ],
+      "note": "接続: 普通形（なAdj／N + である）+ がゆえ（に）; がゆえの + N. Suele mostrar una paradoja (A, por eso mismo, B negativo)."
+    },
+    {
+      "id": "d006-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "Me sobra tiempo en el mini-simulacro. ¿Qué hago con él?",
+      "meaning": "Rutina de verificación: vuelve SOLO a las preguntas de opinión (筆者の考え／言いたいこと) y, para cada una, subraya la frase exacta del texto que justifica tu opción. Si no la encuentras, la opción es sospechosa: revisa las otras.",
+      "note": "Hazlo siempre, aunque estés seguro. Tus fallos del Día 1 fueron de precisión, no de velocidad."
+    },
+    {
+      "id": "d006-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "Una opción repite casi literalmente una frase del texto. ¿Es la correcta?",
+      "meaning": "No necesariamente. Comprueba si esa frase es del autor o de una voz que cita (〜とよく言われる), o si es solo un detalle (trampa b). La correcta suele PARAFRASEAR la conclusión, no copiar un fragmento."
+    },
+    {
+      "id": "d006-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "El texto dice 〜にすぎない o 〜というより. ¿Qué me indica?",
+      "meaning": "Son marcadores de postura: lo que va antes de というより y lo que se minimiza con にすぎない es lo que el autor RECHAZA o relativiza. Su opinión va después."
+    }
+  ]
+}
