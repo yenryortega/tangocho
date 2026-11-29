@@ -1,0 +1,321 @@
+{
+  "day": 7,
+  "title": "Grammar I: ばこそ, とあって, ではあるまいし, といえども",
+  "cards": [
+    {
+      "id": "d007-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "看過する",
+      "reading": "かんかする",
+      "meaning": "pasar por alto, dejar pasar (algo que no se debería tolerar)",
+      "example": "安全上の問題を看過することは、管理者として許されない。",
+      "exampleEs": "Como responsable, no es admisible pasar por alto un problema de seguridad.",
+      "examples": [
+        {
+          "jp": "政府の対応の遅れは、到底看過できるものではない。",
+          "es": "El retraso en la respuesta del gobierno no es algo que se pueda dejar pasar en absoluto."
+        },
+        {
+          "jp": "請求書の小さな誤りも、看過せずに必ず仕入先に確認してください。",
+          "es": "No dejes pasar ni siquiera los pequeños errores de las facturas: confírmalos siempre con el proveedor."
+        }
+      ],
+      "note": "Casi siempre en negativo o con crítica: 看過できない／看過しがたい／看過してはならない. Más formal que 見逃す."
+    },
+    {
+      "id": "d007-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "疲弊する",
+      "reading": "ひへいする",
+      "meaning": "agotarse, quedar exhausto (personas, organizaciones, regiones)",
+      "example": "人手不足が続き、現場は疲弊しきっている。",
+      "exampleEs": "Con la falta de personal que no cesa, el equipo de primera línea está completamente agotado.",
+      "examples": [
+        {
+          "jp": "過疎化によって地方経済は疲弊している。",
+          "es": "Por la despoblación, la economía regional está exhausta."
+        },
+        {
+          "jp": "繁忙期の長時間労働で、スタッフの疲弊が目立ってきた。",
+          "es": "Con las largas jornadas de la temporada alta, el agotamiento del personal empieza a notarse."
+        }
+      ],
+      "note": "Se usa para colectivos y sistemas (経済・地域・現場), no para el cansancio de un día (疲れる)."
+    },
+    {
+      "id": "d007-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "理不尽",
+      "reading": "りふじん",
+      "meaning": "irracional, injusto, sin razón",
+      "example": "理不尽な要求には、毅然とした態度で臨むべきだ。",
+      "exampleEs": "Ante exigencias irracionales hay que mantener una actitud firme.",
+      "examples": [
+        {
+          "jp": "努力が報われない理不尽さに、彼は声を上げた。",
+          "es": "Alzó la voz contra la injusticia de que el esfuerzo no se vea recompensado."
+        },
+        {
+          "jp": "お客様から理不尽なクレームを受けたら、一人で抱え込まずに上司に報告すること。",
+          "es": "Si recibes una queja irracional de un cliente, no te la quedes tú solo: informa a tu superior."
+        }
+      ],
+      "note": "Colocaciones: 理不尽な要求・理不尽な扱い・理不尽さ. Sinónimo culto: 不条理 (más filosófico)."
+    },
+    {
+      "id": "d007-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "尊厳",
+      "reading": "そんげん",
+      "meaning": "dignidad",
+      "example": "いかなる立場の人であっても、その尊厳は守られなければならない。",
+      "exampleEs": "Sea cual sea su posición, la dignidad de una persona debe ser protegida.",
+      "examples": [
+        {
+          "jp": "終末期医療では、患者の尊厳をどう守るかが問われる。",
+          "es": "En los cuidados al final de la vida se cuestiona cómo proteger la dignidad del paciente."
+        },
+        {
+          "jp": "従業員の尊厳を傷つけるような言動は、ハラスメントに当たる。",
+          "es": "Las palabras o actos que hieren la dignidad de un empleado constituyen acoso."
+        }
+      ],
+      "note": "尊厳を守る／傷つける／損なう. Trampa de lectura: げん, no ×ごん (como en 荘厳 そうごん)."
+    },
+    {
+      "id": "d007-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "苦言を呈する",
+      "reading": "くげんをていする",
+      "meaning": "hacer una crítica franca, dar un toque de atención (con buena intención)",
+      "example": "ベテラン記者が、最近の報道のあり方に苦言を呈した。",
+      "exampleEs": "Un periodista veterano criticó con franqueza la manera de informar de los últimos tiempos.",
+      "examples": [
+        {
+          "jp": "恩師はあえて苦言を呈してくれた。",
+          "es": "Mi antiguo profesor se tomó la molestia de decirme verdades incómodas."
+        },
+        {
+          "jp": "監査役は、承認手続きの形骸化に苦言を呈した。",
+          "es": "El auditor llamó la atención sobre el vaciamiento del procedimiento de aprobación."
+        }
+      ],
+      "note": "呈する también en 疑問を呈する (plantear dudas) y 活況を呈する (mostrar animación). 苦言 = consejo amargo, no insulto."
+    },
+    {
+      "id": "d007-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "手放しで",
+      "reading": "てばなしで",
+      "meaning": "sin reservas, incondicionalmente (alabar, alegrarse)",
+      "example": "その改革案を手放しで評価することはできない。",
+      "exampleEs": "No se puede valorar esa propuesta de reforma sin reservas.",
+      "examples": [
+        {
+          "jp": "売上が伸びたからといって、手放しで喜べる状況ではない。",
+          "es": "Que hayan subido las ventas no significa que la situación permita alegrarse sin reservas."
+        },
+        {
+          "jp": "専門家の多くは、新技術の導入を手放しで歓迎しているわけではない。",
+          "es": "Muchos expertos no acogen la nueva tecnología sin reservas."
+        }
+      ],
+      "note": "Marcador de postura: casi siempre con negación (手放しで〜できない／わけではない) = el autor matiza o critica."
+    },
+    {
+      "id": "d007-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "戒める",
+      "reading": "いましめる",
+      "meaning": "advertir, amonestar; (自らを〜) contenerse, imponerse disciplina",
+      "example": "慢心を戒め、基本に立ち返ることが大切だ。",
+      "exampleEs": "Es importante guardarse de la autocomplacencia y volver a lo básico.",
+      "examples": [
+        {
+          "jp": "社説は、楽観論に傾きがちな風潮を戒めている。",
+          "es": "El editorial advierte contra la tendencia social a inclinarse por el optimismo."
+        },
+        {
+          "jp": "監督は、勝って浮かれる選手たちを厳しく戒めた。",
+          "es": "El entrenador amonestó con dureza a los jugadores que estaban eufóricos tras ganar."
+        }
+      ],
+      "note": "Sustantivo: 戒め (いましめ). Tono escrito y moral; en editoriales aparece como 〜を戒める = el autor critica esa actitud."
+    },
+    {
+      "id": "d007-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "甘んじる",
+      "reading": "あまんじる",
+      "meaning": "conformarse con, resignarse a (una situación peor)",
+      "example": "現状に甘んじていては、競争に取り残されるだろう。",
+      "exampleEs": "Si nos conformamos con la situación actual, nos quedaremos atrás en la competencia.",
+      "examples": [
+        {
+          "jp": "彼は長年、裏方の役割に甘んじてきた。",
+          "es": "Durante años se resignó a un papel entre bastidores."
+        },
+        {
+          "jp": "批判を甘んじて受ける覚悟がある。",
+          "es": "Estoy dispuesto a aceptar las críticas sin protestar."
+        }
+      ],
+      "note": "Patrones: 〜に甘んじる (conformarse con algo inferior) y 甘んじて受ける (aceptar resignadamente). No confundir con 甘える (mimarse, aprovecharse de la bondad)."
+    },
+    {
+      "id": "d007-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "憂慮する",
+      "reading": "ゆうりょする",
+      "meaning": "preocuparse seriamente, ver con inquietud (registro formal)",
+      "example": "専門家は、若年層の読解力の低下を憂慮している。",
+      "exampleEs": "Los expertos ven con inquietud el descenso de la comprensión lectora entre los jóvenes.",
+      "examples": [
+        {
+          "jp": "事態は憂慮すべき段階に入った。",
+          "es": "La situación ha entrado en una fase preocupante."
+        },
+        {
+          "jp": "国際社会は、紛争の長期化を深く憂慮している。",
+          "es": "La comunidad internacional ve con honda preocupación la prolongación del conflicto."
+        }
+      ],
+      "note": "Más grave y formal que 心配する; similar a 懸念 (Día 1), pero 憂慮 suena más serio. 憂慮すべき＝preocupante."
+    },
+    {
+      "id": "d007-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "寛容",
+      "reading": "かんよう",
+      "meaning": "tolerante; tolerancia",
+      "example": "多様性を認める寛容な社会を目指すべきだ。",
+      "exampleEs": "Debemos aspirar a una sociedad tolerante que reconozca la diversidad.",
+      "examples": [
+        {
+          "jp": "失敗に寛容な組織ほど、新しい挑戦が生まれやすい。",
+          "es": "Cuanto más tolerante con el error es una organización, más fácil surgen nuevos retos."
+        },
+        {
+          "jp": "他人の小さなミスに寛容になれない人が増えている。",
+          "es": "Aumenta la gente incapaz de ser tolerante con los pequeños errores de los demás."
+        }
+      ],
+      "note": "〜に寛容だ (con に). Antónimo: 不寛容. No confundir con 寛大 (generoso al perdonar)."
+    },
+    {
+      "id": "d007-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜ばこそ",
+      "reading": "ばこそ",
+      "meaning": "precisamente porque…; justamente por… (causa que el hablante destaca, a menudo positiva)",
+      "example": "子どもの将来を思えばこそ、親は厳しいことも言うのだ。",
+      "exampleEs": "Es precisamente porque piensan en el futuro de sus hijos por lo que los padres también dicen cosas duras.",
+      "examples": [
+        {
+          "jp": "健康であればこそ、好きな仕事も続けられる。",
+          "es": "Solo porque se tiene salud se puede seguir con el trabajo que a uno le gusta."
+        },
+        {
+          "jp": "お客様を信頼していればこそ、率直なご意見をお願いしているのです。",
+          "es": "Es precisamente porque confiamos en nuestros clientes por lo que les pedimos su opinión franca."
+        }
+      ],
+      "note": "接続: V・イA ば形＋こそ／N・ナA であればこそ. Suele cerrar con 〜のだ／〜のである. Más escrito que からこそ; no se usa con resultados negativos. Matiz: el autor reinterpreta algo (p. ej. una crítica) como prueba de algo positivo."
+    },
+    {
+      "id": "d007-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜とあって",
+      "reading": "とあって",
+      "meaning": "como (se trata de una circunstancia especial)…, (por eso ocurre lo esperable)",
+      "example": "年末の連休とあって、空港は家族連れで混雑している。",
+      "exampleEs": "Como son las vacaciones de fin de año, el aeropuerto está lleno de familias.",
+      "examples": [
+        {
+          "jp": "人気作家の講演会とあって、会場は開始前から満席だった。",
+          "es": "Al tratarse de una conferencia de un autor famoso, la sala estaba llena antes de empezar."
+        },
+        {
+          "jp": "今季初の大雪とあって、リフト乗り場には早朝から長い列ができた。",
+          "es": "Como era la primera gran nevada de la temporada, desde primera hora se formaron largas colas en los remontes."
+        }
+      ],
+      "note": "接続: N／普通形＋とあって. La 2.ª parte describe un hecho observado (gente, ambiente), nunca la voluntad, una orden o una petición del hablante. Registro de noticias. No confundir con 〜とあれば (si es por X, estoy dispuesto a…)."
+    },
+    {
+      "id": "d007-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜ではあるまいし",
+      "reading": "ではあるまいし",
+      "meaning": "no es que sea…, así que… (reproche: lo obvio que se espera)",
+      "example": "子どもではあるまいし、自分の失敗くらい自分で責任を取りなさい。",
+      "exampleEs": "No eres un niño: al menos responsabilízate tú de tus propios errores.",
+      "examples": [
+        {
+          "jp": "新人ではあるまいし、こんな初歩的なミスを繰り返すのはどうかと思う。",
+          "es": "No es que seas un novato; me parece cuestionable repetir errores tan básicos."
+        },
+        {
+          "jp": "一生会えなくなるわけではあるまいし、そんなに泣かなくてもいいじゃないか。",
+          "es": "Tampoco es que no vayamos a vernos nunca más; no hace falta llorar tanto."
+        }
+      ],
+      "note": "接続: N＋ではあるまいし／V普通形＋わけではあるまいし (coloquial: じゃあるまいし). 2.ª parte: juicio, consejo, orden o crítica del hablante. Tono de reproche; no apto para keigo con superiores."
+    },
+    {
+      "id": "d007-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜といえども",
+      "reading": "といえども",
+      "meaning": "aunque sea…; por mucho que… (concesión formal: lo importante viene después)",
+      "example": "大企業といえども、変化に対応できなければ生き残れない。",
+      "exampleEs": "Por grande que sea una empresa, si no se adapta al cambio no sobrevivirá.",
+      "examples": [
+        {
+          "jp": "いかなる理由があったといえども、暴力は決して許されない。",
+          "es": "Haya la razón que haya, la violencia nunca es admisible."
+        },
+        {
+          "jp": "ベテランのシェフといえども、新しい食材の扱いには慎重になる。",
+          "es": "Incluso un chef veterano se vuelve cauteloso al tratar un ingrediente nuevo."
+        }
+      ],
+      "note": "接続: N／普通形＋といえども. Fija: いかなる〜といえども, 一瞬たりといえども. Es un 譲歩: la opinión del autor va DESPUÉS. Más formal que にしても／とはいえ."
+    },
+    {
+      "id": "d007-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Dónde está la opinión del autor en una frase con 〜といえども?",
+      "meaning": "Siempre después. 〜といえども concede (A es verdad / A es así) y la segunda mitad es lo que el autor afirma. En preguntas de 主張, la opción que repite solo la parte de antes suele ser la trampa (b) o (e)."
+    },
+    {
+      "id": "d007-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "〜ばこそ en un ensayo: ¿qué hace el autor?",
+      "meaning": "Reinterpreta un hecho (una crítica, una exigencia dura) como prueba de algo positivo: 厳しく言うのは期待していればこそだ. Si la pregunta pide la actitud del autor, busca una opción que valore positivamente esa causa."
+    },
+    {
+      "id": "d007-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Truco rápido para 文法形式の判断: ¿qué mirar primero?",
+      "meaning": "El final de la frase. とあって → hecho observado (混雑した); ではあるまいし → reproche/orden (〜しなさい, どうかと思う); といえども → afirmación general (〜ない, 許されない); ばこそ → 〜のだ. Muchas veces descartas 2 opciones sin traducir."
+    }
+  ]
+}
