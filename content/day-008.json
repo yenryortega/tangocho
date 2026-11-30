@@ -1,0 +1,449 @@
+{
+  "day": 8,
+  "title": "Vocab & kanji: essay words for systems and balance",
+  "cards": [
+    {
+      "id": "d008-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "均衡",
+      "reading": "きんこう",
+      "meaning": "equilibrio, balance (de fuerzas, oferta y demanda, presupuesto)",
+      "example": "需要と供給の均衡が崩れると、価格は急激に変動する。",
+      "exampleEs": "Cuando se rompe el equilibrio entre oferta y demanda, los precios fluctúan bruscamente.",
+      "examples": [
+        {
+          "jp": "財政の均衡を保つためには、歳出の見直しが避けられない。",
+          "es": "Para mantener el equilibrio fiscal es inevitable revisar el gasto."
+        },
+        {
+          "jp": "仕事と私生活の均衡を取るのは、繁忙期には特に難しい。",
+          "es": "Equilibrar trabajo y vida privada es especialmente difícil en temporada alta."
+        }
+      ],
+      "note": "Colocaciones: 均衡を保つ／均衡が崩れる／均衡を取る. Más formal que バランス."
+    },
+    {
+      "id": "d008-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "歪み",
+      "reading": "ひずみ",
+      "meaning": "distorsión, desajuste (en un sistema, economía o sociedad)",
+      "example": "急速な経済成長は、社会のさまざまな面に歪みをもたらした。",
+      "exampleEs": "El rápido crecimiento económico trajo desajustes en muchos aspectos de la sociedad.",
+      "examples": [
+        {
+          "jp": "制度の歪みを放置すれば、そのしわ寄せは弱い立場の人に向かう。",
+          "es": "Si se deja sin corregir la distorsión del sistema, las consecuencias recaen sobre los más débiles."
+        },
+        {
+          "jp": "長時間労働という歪みを是正しない限り、離職は止まらないだろう。",
+          "es": "Mientras no se corrija el desajuste de las jornadas largas, las bajas no se detendrán."
+        }
+      ],
+      "note": "También se lee ゆがみ (deformación física o del carácter). En prensa sobre sistemas/economía, la lectura típica es ひずみ."
+    },
+    {
+      "id": "d008-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "脆弱",
+      "reading": "ぜいじゃく",
+      "meaning": "frágil, vulnerable (estructuras, sistemas, finanzas)",
+      "example": "この地域の医療体制は、大規模な災害に対して脆弱だと指摘されている。",
+      "exampleEs": "Se ha señalado que el sistema sanitario de esta región es vulnerable ante grandes catástrofes.",
+      "examples": [
+        {
+          "jp": "社内システムの脆弱性を突かれ、顧客情報が流出した。",
+          "es": "Aprovecharon una vulnerabilidad del sistema interno y se filtraron datos de clientes."
+        },
+        {
+          "jp": "財務基盤が脆弱な中小企業ほど、円安の影響を受けやすい。",
+          "es": "Cuanto más frágil es la base financiera de una pyme, más le afecta la debilidad del yen."
+        }
+      ],
+      "note": "Trampa de lectura: 脆 se lee ぜい (no き). 脆弱性 = vulnerabilidad (informática). Sinónimo coloquial: もろい."
+    },
+    {
+      "id": "d008-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "担保",
+      "reading": "たんぽ",
+      "meaning": "garantía, aval; (〜を担保する) asegurar, garantizar",
+      "example": "品質を担保するために、出荷前の検査を二重にした。",
+      "exampleEs": "Para garantizar la calidad, duplicamos la inspección antes del envío.",
+      "examples": [
+        {
+          "jp": "銀行は土地を担保に融資を行った。",
+          "es": "El banco concedió el préstamo con el terreno como garantía."
+        },
+        {
+          "jp": "透明性が担保されなければ、制度への信頼は得られない。",
+          "es": "Si no se garantiza la transparencia, no se obtendrá la confianza en el sistema."
+        }
+      ],
+      "note": "Dos usos: financiero (担保に入れる, 無担保融資) y abstracto (公平性・安全性・品質を担保する). No confundir con 確保 (conseguir/reservar recursos)."
+    },
+    {
+      "id": "d008-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "頓挫",
+      "reading": "とんざ",
+      "meaning": "fracasar a medio camino, quedarse en nada (planes, proyectos)",
+      "example": "資金不足のため、新空港の建設計画は着工直前で頓挫した。",
+      "exampleEs": "Por falta de fondos, el plan de construcción del nuevo aeropuerto se vino abajo justo antes de empezar las obras.",
+      "examples": [
+        {
+          "jp": "住民の反対で再開発計画が頓挫し、跡地は空き地のままだ。",
+          "es": "Por la oposición vecinal, el plan de reurbanización se frustró y el solar sigue vacío."
+        },
+        {
+          "jp": "システム刷新のプロジェクトは、仕様の決定で頓挫しかけた。",
+          "es": "El proyecto de renovación del sistema estuvo a punto de naufragar al definir las especificaciones."
+        }
+      ],
+      "note": "Sujeto: 計画・交渉・事業・プロジェクト. No para personas (para personas: 挫折する)."
+    },
+    {
+      "id": "d008-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "逼迫",
+      "reading": "ひっぱく",
+      "meaning": "presión, escasez apremiante (recursos, finanzas, oferta)",
+      "example": "冬のピーク期には人手が逼迫し、各部署に応援を頼まざるを得ない。",
+      "exampleEs": "En la temporada alta de invierno escasea tanto el personal que hay que pedir refuerzos a cada departamento.",
+      "examples": [
+        {
+          "jp": "電力需給が逼迫しているため、政府は節電を呼びかけた。",
+          "es": "Como la oferta y demanda eléctrica está al límite, el gobierno pidió ahorrar energía."
+        },
+        {
+          "jp": "病床の逼迫が続き、救急の受け入れにも影響が出ている。",
+          "es": "La saturación de camas continúa y ya afecta a la admisión de urgencias."
+        }
+      ],
+      "note": "Colocaciones: 需給・財政・病床・人手が逼迫する. Diferencia: 切迫 (algo inminente), 緊迫 (situación tensa), 圧迫 (presionar algo: 経営を圧迫する)."
+    },
+    {
+      "id": "d008-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "弾力的",
+      "reading": "だんりょくてき",
+      "meaning": "flexible (aplicación de normas, precios, horarios)",
+      "example": "規則の趣旨を踏まえ、弾力的に運用することが求められる。",
+      "exampleEs": "Se requiere aplicar las normas con flexibilidad, teniendo en cuenta su propósito.",
+      "examples": [
+        {
+          "jp": "需要に応じて客室料金を弾力的に設定している。",
+          "es": "Fijamos las tarifas de las habitaciones de forma flexible según la demanda."
+        },
+        {
+          "jp": "勤務時間を弾力的に調整できる制度を導入した。",
+          "es": "Se introdujo un sistema que permite ajustar el horario laboral con flexibilidad."
+        }
+      ],
+      "note": "Muy de documentos oficiales: 弾力的な運用／弾力的に対応する. Sinónimo: 柔軟(な). Antónimo práctico: 画一的."
+    },
+    {
+      "id": "d008-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "画一的",
+      "reading": "かくいつてき",
+      "meaning": "uniforme, estandarizado (en sentido crítico: sin tener en cuenta la diversidad)",
+      "example": "画一的な教育では、子どもたちの多様な才能を伸ばせない。",
+      "exampleEs": "Con una educación uniforme no se pueden desarrollar los talentos diversos de los niños.",
+      "examples": [
+        {
+          "jp": "画一的なマニュアル対応に、不満を感じる客も少なくない。",
+          "es": "No son pocos los clientes que se sienten insatisfechos con una atención uniforme de manual."
+        },
+        {
+          "jp": "地域の実情を無視した画一的な規制は、かえって混乱を招く。",
+          "es": "Una regulación uniforme que ignora la realidad de cada región provoca, al contrario, confusión."
+        }
+      ],
+      "note": "Trampa de lectura: 画 aquí es かく (como en 計画 けいかく), y 一 es いつ (como en 統一). Casi siempre con matiz negativo."
+    },
+    {
+      "id": "d008-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "顕在化",
+      "reading": "けんざいか",
+      "meaning": "salir a la luz, hacerse patente (un problema latente)",
+      "example": "人口減少の影響が、地方の公共交通で顕在化しつつある。",
+      "exampleEs": "Los efectos del descenso de población empiezan a hacerse patentes en el transporte público rural.",
+      "examples": [
+        {
+          "jp": "コロナ禍で、サプライチェーンの脆弱さが一気に顕在化した。",
+          "es": "Con la pandemia, la fragilidad de las cadenas de suministro salió a la luz de golpe."
+        },
+        {
+          "jp": "問題が顕在化する前に手を打つのが、管理者の役割だ。",
+          "es": "Tomar medidas antes de que el problema se manifieste es la función del responsable."
+        }
+      ],
+      "note": "Pareja: 潜在（せんざい）的 = latente ⇄ 顕在化 = se manifiesta. 顕 ya lo viste en 顕著 (Día 1)."
+    },
+    {
+      "id": "d008-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "拮抗",
+      "reading": "きっこう",
+      "meaning": "estar igualados, rivalizar en igualdad de fuerzas",
+      "example": "与野党の勢力が拮抗しており、法案の行方は予断を許さない。",
+      "exampleEs": "Las fuerzas del gobierno y la oposición están igualadas y el destino del proyecto de ley es imprevisible.",
+      "examples": [
+        {
+          "jp": "賛成意見と反対意見が拮抗し、会議では結論が出なかった。",
+          "es": "Las opiniones a favor y en contra estaban igualadas y la reunión no llegó a una conclusión."
+        },
+        {
+          "jp": "両社の市場シェアは長年拮抗している。",
+          "es": "Las cuotas de mercado de ambas empresas llevan años igualadas."
+        }
+      ],
+      "note": "Se usa para dos fuerzas comparables: 勢力・実力・意見が拮抗する. 対抗する es 'enfrentarse a', sin la idea de igualdad."
+    },
+    {
+      "id": "d008-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "帰結",
+      "reading": "きけつ",
+      "meaning": "consecuencia lógica, desenlace, conclusión",
+      "example": "十分な議論を経ずに決めた以上、この混乱は当然の帰結だ。",
+      "exampleEs": "Ya que se decidió sin un debate suficiente, este caos es la consecuencia natural.",
+      "examples": [
+        {
+          "jp": "長年の投資不足が、今回の設備事故という形で帰結した。",
+          "es": "Años de inversión insuficiente desembocaron en este accidente de las instalaciones."
+        },
+        {
+          "jp": "筆者の主張は、最終的に教育の在り方の問題に帰結する。",
+          "es": "La tesis del autor desemboca finalmente en la cuestión de cómo debe ser la educación."
+        }
+      ],
+      "note": "Colocación clave: 当然の帰結／必然的な帰結／〜に帰結する. Más abstracto y lógico que 結果."
+    },
+    {
+      "id": "d008-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "相殺",
+      "reading": "そうさい",
+      "meaning": "compensar, neutralizar (dos cantidades o efectos que se anulan)",
+      "example": "仕入れ先への未払い金と、先方からの返金を相殺して処理した。",
+      "exampleEs": "Compensamos el importe pendiente con el proveedor con el reembolso que ellos nos debían.",
+      "examples": [
+        {
+          "jp": "円安による利益は、原材料費の高騰でほぼ相殺された。",
+          "es": "El beneficio por la debilidad del yen quedó prácticamente neutralizado por la subida de las materias primas."
+        },
+        {
+          "jp": "せっかくの減税効果も、物価上昇で相殺されてしまう。",
+          "es": "Incluso el efecto de la rebaja de impuestos se ve anulado por la subida de precios."
+        }
+      ],
+      "note": "Trampa de lectura: そうさい, NO そうさつ (殺 se lee さい solo en palabras como 相殺). Muy usado en contabilidad (売掛金と買掛金の相殺)."
+    },
+    {
+      "id": "d008-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "疎か",
+      "reading": "おろそか",
+      "meaning": "descuidado; 〜を疎かにする = descuidar, desatender",
+      "example": "忙しさを理由に、基本的な確認作業を疎かにしてはならない。",
+      "exampleEs": "No se debe descuidar el trabajo básico de verificación con la excusa de estar ocupado.",
+      "examples": [
+        {
+          "jp": "目先の利益を追うあまり、人材育成が疎かになっている。",
+          "es": "Por perseguir el beneficio inmediato, se está descuidando la formación del personal."
+        },
+        {
+          "jp": "語学の勉強に夢中で、本業を疎かにしては本末転倒だ。",
+          "es": "Si por estar absorto en los idiomas descuidas tu trabajo, estás poniendo el carro delante de los bueyes."
+        }
+      ],
+      "note": "Casi siempre 〜を疎かにする／〜が疎かになる. No confundir con 疎い (うとい: estar poco informado de algo)."
+    },
+    {
+      "id": "d008-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "目論む",
+      "reading": "もくろむ",
+      "meaning": "planear, tramar (a menudo con matiz de interés propio)",
+      "example": "その企業は、競合他社の買収を目論んでいるらしい。",
+      "exampleEs": "Parece que esa empresa está tramando la adquisición de un competidor.",
+      "examples": [
+        {
+          "jp": "観光客の増加を目論んで新しい空港線が計画されたが、利用者は伸び悩んでいる。",
+          "es": "Se planificó una nueva línea al aeropuerto con la mira puesta en aumentar turistas, pero los usuarios no acaban de crecer."
+        },
+        {
+          "jp": "当初の目論見は外れ、売上は予想を大きく下回った。",
+          "es": "Los cálculos iniciales fallaron y las ventas quedaron muy por debajo de lo previsto."
+        }
+      ],
+      "note": "Sustantivo: 目論見（もくろみ） → 目論見が外れる (fallar los cálculos). Parecido a たくらむ・企てる."
+    },
+    {
+      "id": "d008-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "際限",
+      "reading": "さいげん",
+      "meaning": "límite, fin; 際限なく／際限がない = sin fin",
+      "example": "要求に一度応じると、際限なくエスカレートするおそれがある。",
+      "exampleEs": "Si se cede una vez a las exigencias, existe el riesgo de que escalen sin fin.",
+      "examples": [
+        {
+          "jp": "人間の欲望には際限がない。",
+          "es": "La codicia humana no tiene límites."
+        },
+        {
+          "jp": "会議が際限なく長引き、肝心の結論は先送りになった。",
+          "es": "La reunión se alargó sin fin y la conclusión esencial se aplazó."
+        }
+      ],
+      "note": "Casi siempre en negativo: 際限がない／際限なく. Parecido a きりがない (más coloquial)."
+    },
+    {
+      "id": "d008-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "安易",
+      "reading": "あんい",
+      "meaning": "fácil e irreflexivo, simplista (crítica: sin pensar lo suficiente)",
+      "example": "数字だけを見て、安易に人員を削減すべきではない。",
+      "exampleEs": "No se debe recortar personal a la ligera mirando solo las cifras.",
+      "examples": [
+        {
+          "jp": "安易な値下げは、ブランドの価値を損なうことになりかねない。",
+          "es": "Una bajada de precios irreflexiva puede acabar dañando el valor de la marca."
+        },
+        {
+          "jp": "問題の原因を個人の努力不足に求めるのは、あまりに安易だ。",
+          "es": "Atribuir la causa del problema a la falta de esfuerzo individual es demasiado simplista."
+        }
+      ],
+      "note": "Siempre crítico. No confundir con 容易（ようい）= fácil (neutro/positivo): 容易な作業 ≠ 安易な判断."
+    },
+    {
+      "id": "d008-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "浸透",
+      "reading": "しんとう",
+      "meaning": "difundirse, calar, penetrar (ideas, costumbres, productos)",
+      "example": "キャッシュレス決済は、地方の小さな商店にも浸透しつつある。",
+      "exampleEs": "El pago sin efectivo está calando también en las pequeñas tiendas rurales.",
+      "examples": [
+        {
+          "jp": "新しい経費精算のルールが、まだ現場に浸透していない。",
+          "es": "Las nuevas normas de liquidación de gastos aún no han calado entre el personal."
+        },
+        {
+          "jp": "企業理念を社員一人ひとりに浸透させるのは容易ではない。",
+          "es": "No es fácil que la filosofía de la empresa cale en cada empleado."
+        }
+      ],
+      "note": "Colocaciones: 社会・現場に浸透する／〜を浸透させる. También físico (水が土に浸透する). Para empresas que se expanden a un lugar: 進出, no 浸透."
+    },
+    {
+      "id": "d008-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "趣旨",
+      "reading": "しゅし",
+      "meaning": "propósito, intención de fondo (de una norma, un texto, una propuesta)",
+      "example": "規則の趣旨に立ち返れば、例外を認めるべき場合もあるはずだ。",
+      "exampleEs": "Si volvemos al propósito de la norma, debería haber casos en los que se admitan excepciones.",
+      "examples": [
+        {
+          "jp": "本日の会議の趣旨をご説明いたします。",
+          "es": "Les explico el propósito de la reunión de hoy."
+        },
+        {
+          "jp": "筆者の発言の趣旨は、技術そのものの否定ではない。",
+          "es": "La intención de las palabras del autor no es negar la tecnología en sí."
+        }
+      ],
+      "note": "Muy frecuente en keigo de negocios (趣旨をご理解ください) y en preguntas de 読解 (筆者の発言の趣旨)."
+    },
+    {
+      "id": "d008-v19",
+      "type": "vocab",
+      "order": 19,
+      "front": "立ち返る",
+      "reading": "たちかえる",
+      "meaning": "volver (a un punto de partida, a lo esencial)",
+      "example": "迷ったときこそ、原点に立ち返ることが大切だ。",
+      "exampleEs": "Justamente cuando dudamos es importante volver al punto de partida.",
+      "examples": [
+        {
+          "jp": "議論が混乱したので、そもそもの目的に立ち返って考え直した。",
+          "es": "Como el debate se enredó, volvimos al objetivo original y lo repensamos."
+        },
+        {
+          "jp": "顧客満足という基本に立ち返り、サービスを見直した。",
+          "es": "Volvimos a lo básico, la satisfacción del cliente, y revisamos el servicio."
+        }
+      ],
+      "note": "Colocaciones: 原点・初心・基本・趣旨に立ち返る. Más abstracto que 戻る."
+    },
+    {
+      "id": "d008-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜と言えるだろうか／〜と言えるのだろうか",
+      "reading": "といえるだろうか／といえるのだろうか",
+      "meaning": "Pregunta retórica: «¿se puede decir que…?» = el autor opina que NO",
+      "example": "例外を一切認めない運用が、本当に公平と言えるのだろうか。",
+      "exampleEs": "¿Se puede decir de verdad que una aplicación que no admite ninguna excepción es justa? (= el autor cree que no lo es)",
+      "examples": [
+        {
+          "jp": "数字が改善したからといって、問題が解決したと言えるだろうか。",
+          "es": "¿Se puede decir que el problema está resuelto solo porque las cifras han mejorado? (= no)"
+        },
+        {
+          "jp": "客の要望をすべて受け入れることが、本当のおもてなしと言えるのだろうか。",
+          "es": "¿Aceptar todas las peticiones del cliente es realmente hospitalidad? (= no)"
+        }
+      ],
+      "note": "接続: 普通形／N(だ)＋と言えるだろうか. Matiz: duda retórica que equivale a 〜とは言えない. Va con 本当に／果たして. En 読解, la opción correcta dirá lo contrario de lo que se 'pregunta'."
+    },
+    {
+      "id": "d008-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Cómo ataco 漢字読み con palabras como 相殺 o 画一的?",
+      "meaning": "Sospecha de la lectura 'obvia': el examen pone como trampa la lectura más común del kanji (殺→さつ, 画→が). Piensa en otra palabra que conozcas con ese kanji y esa lectura rara (計画→かく, 統一→いつ).",
+      "note": "Trampa (i) lectura de kanji equivocada."
+    },
+    {
+      "id": "d008-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "¿Qué hago en 用法 (問題4)?",
+      "meaning": "No traduzcas la palabra: busca con qué sustantivo se combina en cada frase (浸透 → ideas/costumbres; 担保 → calidad/transparencia). La opción con la colocación natural es la correcta; las demás suelen ser (h).",
+      "note": "Lee las 4 frases enteras antes de decidir: ~40 s por pregunta."
+    },
+    {
+      "id": "d008-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "¿安易 y 容易 son lo mismo?",
+      "meaning": "No. 容易 = fácil (neutro). 安易 = hecho a la ligera, sin pensar (crítica). Si en un texto aparece 安易に〜すべきではない, es una opinión del autor."
+    }
+  ]
+}
