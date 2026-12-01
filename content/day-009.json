@@ -1,0 +1,407 @@
+{
+  "day": 9,
+  "title": "Reading I: real vs rhetorical questions + haste vocab",
+  "cards": [
+    {
+      "id": "d009-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "即座に",
+      "reading": "そくざに",
+      "meaning": "inmediatamente, en el acto",
+      "example": "問い合わせには即座に返答するよう、全スタッフに指示が出された。",
+      "exampleEs": "Se ordenó a todo el personal responder en el acto a las consultas.",
+      "examples": [
+        {
+          "jp": "ネットで調べれば、たいていの疑問は即座に解決する時代になった。",
+          "es": "Hemos llegado a una época en la que casi cualquier duda se resuelve al instante buscando en internet."
+        },
+        {
+          "jp": "彼は不当な要求を即座に断った。",
+          "es": "Rechazó en el acto la exigencia injusta."
+        }
+      ],
+      "note": "Más formal que すぐに. 即座の判断／即座に対応する. 即 = そく (即時, 即答)."
+    },
+    {
+      "id": "d009-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "苛立ち",
+      "reading": "いらだち",
+      "meaning": "irritación, impaciencia; 苛立つ = irritarse",
+      "example": "便利になったはずの社会で、人々の苛立ちはむしろ増している。",
+      "exampleEs": "En una sociedad que se supone más cómoda, la irritación de la gente, al contrario, está aumentando.",
+      "examples": [
+        {
+          "jp": "返信が遅いことに苛立つ人は少なくない。",
+          "es": "No son pocos los que se irritan porque una respuesta tarda."
+        },
+        {
+          "jp": "チェックインの列が長くなり、客の苛立ちが目に見えて高まった。",
+          "es": "La fila del check-in se alargó y la impaciencia de los clientes creció a ojos vista."
+        }
+      ],
+      "note": "苛立ちを覚える／苛立ちを募らせる. 苛 se lee いら solo en esta palabra; en 苛酷 es か."
+    },
+    {
+      "id": "d009-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "許容",
+      "reading": "きょよう",
+      "meaning": "tolerancia, admitir dentro de un margen",
+      "example": "待つことへの許容度が下がっていると筆者は考えている。",
+      "exampleEs": "El autor cree que la tolerancia a la espera está bajando.",
+      "examples": [
+        {
+          "jp": "この程度の誤差なら許容範囲内だ。",
+          "es": "Un error de este nivel está dentro del margen aceptable."
+        },
+        {
+          "jp": "社会が多様な生き方をどこまで許容できるかが問われている。",
+          "es": "Se cuestiona hasta qué punto la sociedad puede admitir formas de vida diversas."
+        }
+      ],
+      "note": "許容範囲／許容度／許容する. Distinto de 許可 (permiso formal)."
+    },
+    {
+      "id": "d009-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "見なす",
+      "reading": "みなす",
+      "meaning": "considerar, tratar como (aunque no lo sea)",
+      "example": "待つ時間は、取り除くべき無駄としか見なされなくなった。",
+      "exampleEs": "El tiempo de espera ha pasado a considerarse solo un desperdicio que hay que eliminar.",
+      "examples": [
+        {
+          "jp": "期限までに連絡がない場合は、欠席と見なします。",
+          "es": "Si no nos avisa antes de la fecha límite, lo consideraremos ausente."
+        },
+        {
+          "jp": "一度の失敗で、能力がないと見なすのは早計だ。",
+          "es": "Considerar a alguien incapaz por un solo fallo es precipitado."
+        }
+      ],
+      "note": "AをBと見なす. Tono de documento o norma. 見做す (kanji poco usado)."
+    },
+    {
+      "id": "d009-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "責務",
+      "reading": "せきむ",
+      "meaning": "deber, responsabilidad (que corresponde por el cargo)",
+      "example": "不要な待ち時間を減らすことは、サービスを提供する側の責務であろう。",
+      "exampleEs": "Reducir las esperas innecesarias es, probablemente, un deber de quien presta el servicio.",
+      "examples": [
+        {
+          "jp": "顧客の個人情報を守るのは、企業の当然の責務だ。",
+          "es": "Proteger los datos personales de los clientes es un deber evidente de la empresa."
+        },
+        {
+          "jp": "彼は管理職としての責務を果たそうと必死だった。",
+          "es": "Hacía todo lo posible por cumplir con sus deberes como directivo."
+        }
+      ],
+      "note": "責務を果たす／責務を負う. Más formal y moral que 責任."
+    },
+    {
+      "id": "d009-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "顧みる",
+      "reading": "かえりみる",
+      "meaning": "mirar atrás, reflexionar; prestar atención a (algo descuidado)",
+      "example": "待つことの価値を顧みないまま、即時性ばかりが求められている。",
+      "exampleEs": "Se busca solo la inmediatez, sin prestar atención al valor de esperar.",
+      "examples": [
+        {
+          "jp": "仕事に追われ、家庭を顧みる余裕がなかった。",
+          "es": "Absorbido por el trabajo, no tenía margen para ocuparse de la familia."
+        },
+        {
+          "jp": "危険を顧みず、彼は川に飛び込んで子どもを助けた。",
+          "es": "Sin reparar en el peligro, se lanzó al río y salvó al niño."
+        }
+      ],
+      "note": "Trampa (i): no es こころみる (試みる) ni かんがみる (鑑みる). 顧みず = sin tener en cuenta. Para «volver la cabeza» se usa 振り返る."
+    },
+    {
+      "id": "d009-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "育む",
+      "reading": "はぐくむ",
+      "meaning": "cultivar, criar, fomentar (cualidades, relaciones)",
+      "example": "答えの出ない問いと向き合う力は、待つ時間の中でこそ育まれる。",
+      "exampleEs": "La capacidad de enfrentarse a preguntas sin respuesta se cultiva precisamente en el tiempo de espera.",
+      "examples": [
+        {
+          "jp": "豊かな自然が、この地域独自の文化を育んできた。",
+          "es": "La rica naturaleza ha ido nutriendo una cultura propia de esta región."
+        },
+        {
+          "jp": "長年の取引を通じて、仕入れ先との信頼関係を育んできた。",
+          "es": "A lo largo de años de trato hemos ido cultivando una relación de confianza con los proveedores."
+        }
+      ],
+      "note": "Trampa (i): はぐくむ, no そだむ. Objetos típicos: 愛情・信頼・文化・感性. Más literario que 育てる."
+    },
+    {
+      "id": "d009-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "即時性",
+      "reading": "そくじせい",
+      "meaning": "inmediatez",
+      "example": "即時性を追い求めること自体が悪いわけではない。",
+      "exampleEs": "Buscar la inmediatez en sí no es algo malo.",
+      "examples": [
+        {
+          "jp": "SNSの即時性は、災害時の情報伝達に大きな力を発揮した。",
+          "es": "La inmediatez de las redes sociales demostró una gran utilidad para transmitir información en catástrofes."
+        },
+        {
+          "jp": "新聞は即時性ではネットに劣るが、検証の深さで勝負できる。",
+          "es": "El periódico pierde frente a internet en inmediatez, pero puede competir en profundidad de verificación."
+        }
+      ],
+      "note": "即時 = inmediato (即時払い, pago inmediato). Palabra típica de ensayos sobre medios y tecnología."
+    },
+    {
+      "id": "d009-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "巡らせる",
+      "reading": "めぐらせる",
+      "meaning": "hacer girar (la mente): 想像／思い／考えを巡らせる = darle vueltas",
+      "example": "答えがすぐに手に入らないからこそ、人は想像を巡らせてきた。",
+      "exampleEs": "Precisamente porque la respuesta no llegaba enseguida, la gente ha dejado volar la imaginación.",
+      "examples": [
+        {
+          "jp": "相手の真意について、あれこれと思いを巡らせた。",
+          "es": "Le di mil vueltas a cuáles serían las verdaderas intenciones de la otra persona."
+        },
+        {
+          "jp": "城の周りには堀が巡らされている。",
+          "es": "Un foso rodea el castillo."
+        }
+      ],
+      "note": "También 巡らす. Colocaciones fijas: 想像を巡らす／思いを巡らす／策を巡らす (tramar un plan)."
+    },
+    {
+      "id": "d009-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "猶予",
+      "reading": "ゆうよ",
+      "meaning": "plazo de gracia, aplazamiento, margen de tiempo",
+      "example": "支払いの猶予を一か月いただけないでしょうか。",
+      "exampleEs": "¿Podrían concedernos un mes de plazo para el pago?",
+      "examples": [
+        {
+          "jp": "事態は一刻の猶予も許されない。",
+          "es": "La situación no admite ni un minuto de demora."
+        },
+        {
+          "jp": "新制度の適用までには、二年間の猶予期間が設けられている。",
+          "es": "Se ha fijado un periodo de gracia de dos años hasta la aplicación del nuevo sistema."
+        }
+      ],
+      "note": "Trampa (i): ゆうよ (猶 = ゆう). 執行猶予 = libertad condicional (suspensión de condena). 一刻の猶予もない = no hay tiempo que perder."
+    },
+    {
+      "id": "d009-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "性急",
+      "reading": "せいきゅう",
+      "meaning": "precipitado, impaciente (crítica)",
+      "example": "十分な検討もせずに結論を出すのは性急すぎる。",
+      "exampleEs": "Sacar conclusiones sin un examen suficiente es demasiado precipitado.",
+      "examples": [
+        {
+          "jp": "性急な改革は、現場の混乱を招きかねない。",
+          "es": "Una reforma precipitada puede provocar confusión entre el personal."
+        },
+        {
+          "jp": "成果を性急に求めるあまり、基礎を疎かにしてはならない。",
+          "es": "No se deben descuidar las bases por exigir resultados con impaciencia."
+        }
+      ],
+      "note": "≈ 早計 (juicio precipitado). 迅速 es positivo (rápido y eficaz); 急速 es velocidad de un cambio (急速に普及する)."
+    },
+    {
+      "id": "d009-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "拙速",
+      "reading": "せっそく",
+      "meaning": "hecho deprisa y mal, chapucero por las prisas",
+      "example": "その法案は拙速だという批判を受け、審議がやり直された。",
+      "exampleEs": "El proyecto de ley recibió críticas por haberse hecho deprisa y mal, y se repitió el debate.",
+      "examples": [
+        {
+          "jp": "拙速な判断は避け、データを確認してから決めよう。",
+          "es": "Evitemos una decisión apresurada; decidamos tras revisar los datos."
+        },
+        {
+          "jp": "「巧遅は拙速に如かず」ということわざもある。",
+          "es": "También existe el refrán «más vale rápido e imperfecto que lento y perfecto»."
+        }
+      ],
+      "note": "拙 = torpe (拙い, つたない). Casi siempre crítica en prensa: 拙速な議論／拙速に進める."
+    },
+    {
+      "id": "d009-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "短絡的",
+      "reading": "たんらくてき",
+      "meaning": "simplista, que salta a conclusiones (une causa y efecto sin pensar)",
+      "example": "物事を短絡的に考えると、本当の原因を見誤る。",
+      "exampleEs": "Si piensas las cosas de forma simplista, te equivocas sobre la verdadera causa.",
+      "examples": [
+        {
+          "jp": "若者の読書離れをスマホのせいにするのは短絡的だ。",
+          "es": "Culpar al móvil de que los jóvenes lean menos es simplista."
+        },
+        {
+          "jp": "売上が落ちたからといって、すぐに値下げするのは短絡的な対応だ。",
+          "es": "Bajar precios enseguida solo porque cayeron las ventas es una respuesta simplista."
+        }
+      ],
+      "note": "No significa «corto» en el tiempo. 短絡 = cortocircuito. ≈ 安易, 単純に結びつける."
+    },
+    {
+      "id": "d009-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "煩わしい",
+      "reading": "わずらわしい",
+      "meaning": "engorroso, molesto (por complicado)",
+      "example": "毎回パスワードを入力するのは煩わしい。",
+      "exampleEs": "Introducir la contraseña cada vez es engorroso.",
+      "examples": [
+        {
+          "jp": "煩わしい手続きを簡素化するため、申請をオンラインに一本化した。",
+          "es": "Para simplificar los trámites engorrosos, se unificaron las solicitudes en línea."
+        },
+        {
+          "jp": "人間関係の煩わしさから逃れたくて、田舎に移り住んだ。",
+          "es": "Me mudé al campo porque quería escapar de lo engorroso de las relaciones humanas."
+        }
+      ],
+      "note": "煩わしさ (sustantivo). 煩う (わずらう, preocuparse) y お手を煩わせる (molestarle a usted, keigo)."
+    },
+    {
+      "id": "d009-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜（の）はなぜだろうか（問題提起）",
+      "reading": "〜はなぜだろうか",
+      "meaning": "pregunta REAL que el autor plantea para contestarla después (問題提起)",
+      "example": "便利になったのに人々の苛立ちが増しているのはなぜだろうか。その理由は〜にある。",
+      "exampleEs": "¿Por qué, si todo es más cómodo, la gente está cada vez más irritada? La razón está en…",
+      "examples": [
+        {
+          "jp": "日本の労働生産性が伸び悩んでいるのはなぜだろうか。まず考えられるのは、会議の多さである。",
+          "es": "¿Por qué se estanca la productividad laboral de Japón? Lo primero que se puede pensar es el exceso de reuniones."
+        },
+        {
+          "jp": "では、どうすればよいのだろうか。答えは意外なところにある。",
+          "es": "Entonces, ¿qué hay que hacer? La respuesta está en un lugar inesperado."
+        }
+      ],
+      "note": "Suele ir al FINAL del 1.er párrafo o al inicio de uno nuevo, con これは／では. Señal: la respuesta llega justo después (その理由は／〜からだ／〜にある). Pregunta de 理由 → busca ahí."
+    },
+    {
+      "id": "d009-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜ものだろうか（反語）",
+      "reading": "〜ものだろうか",
+      "meaning": "¿es acaso…? = el autor cree que NO (反語, pregunta retórica)",
+      "example": "数字だけで人の価値を測れるものだろうか。",
+      "exampleEs": "¿Acaso se puede medir el valor de una persona solo con números? (= no se puede)",
+      "examples": [
+        {
+          "jp": "一度の失敗で、すべてを諦めてよいものだろうか。",
+          "es": "¿Está bien rendirse del todo por un solo fracaso? (= no)"
+        },
+        {
+          "jp": "規則だからといって、例外を一切認めないのは正しいものだろうか。",
+          "es": "¿Es correcto no admitir ninguna excepción solo porque es la norma? (= no lo es)"
+        }
+      ],
+      "note": "接続: V辞書形／い形／な形＋な＋ものだろうか. もの añade tono de reflexión general. Variante más fuerte: 〜ものか (= de ninguna manera)."
+    },
+    {
+      "id": "d009-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜だろうか。いや、〜",
+      "reading": "〜だろうか。いや、〜",
+      "meaning": "¿…? No, (sino) …: el autor se pregunta y se responde negando",
+      "example": "待つ時間はすべて無駄なのだろうか。いや、そうではあるまい。",
+      "exampleEs": "¿Es todo el tiempo de espera un desperdicio? No, seguramente no.",
+      "examples": [
+        {
+          "jp": "技術の進歩は人を幸せにしただろうか。いや、必ずしもそうとは言えない。",
+          "es": "¿Ha hecho feliz a la gente el progreso técnico? No, no se puede decir necesariamente."
+        },
+        {
+          "jp": "これは個人の問題だろうか。いや、社会全体の問題である。",
+          "es": "¿Es esto un problema individual? No, es un problema de toda la sociedad."
+        }
+      ],
+      "note": "Estilo ensayo. Lo que va DESPUÉS de いや es la postura del autor; lo de antes es la idea que rechaza (trampa e)."
+    },
+    {
+      "id": "d009-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜と言っても過言ではない",
+      "reading": "〜といってもかごんではない",
+      "meaning": "no es exagerado decir que… (afirmación fuerte del autor)",
+      "example": "異論が出やすい場をつくることが、組織を強くすると言っても過言ではない。",
+      "exampleEs": "No es exagerado decir que crear un ambiente donde surjan objeciones fortalece a la organización.",
+      "examples": [
+        {
+          "jp": "この十年で、スマートフォンは生活のすべてを変えたと言っても過言ではない。",
+          "es": "No es exagerado decir que en esta década el móvil ha cambiado toda nuestra vida."
+        },
+        {
+          "jp": "冬のニセコの経済は、海外からの観光客に支えられていると言っても過言ではない。",
+          "es": "No es exagerado decir que la economía de Niseko en invierno se sostiene gracias al turismo extranjero."
+        }
+      ],
+      "note": "接続: 普通形／名詞（だ）＋と言っても過言ではない. 過言 = かごん (trampa i: ×かげん). Marca la opinión del autor con énfasis: candidata a tesis."
+    },
+    {
+      "id": "d009-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Cómo distingo una pregunta real (問題提起) de una retórica (反語) en un ensayo?",
+      "meaning": "Mira lo que viene detrás. Si después llega una respuesta (その理由は〜／〜からだ／答えは〜), era 問題提起 y ahí está la respuesta a la pregunta de 理由. Si después el autor sigue argumentando contra esa idea, era 反語 y significa lo contrario de lo que pregunta.",
+      "note": "〜と言えるだろうか／〜ものだろうか = NO. 〜のではないだろうか = SÍ (opinión suavizada)."
+    },
+    {
+      "id": "d009-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "En la pregunta «¿cuál es la causa según el autor?», ¿dónde busco?",
+      "meaning": "Busca el 問題提起 (〜はなぜだろうか) y lee la frase siguiente: suele empezar con その理由は／それは〜からだ. Luego verifica que la opción parafrasea esa frase y no un ejemplo.",
+      "note": "Si la opción copia palabras de un ejemplo (読み込み時間, 手紙…), sospecha de la trampa (b)."
+    },
+    {
+      "id": "d009-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Fallé 早計 dos veces. ¿Cómo lo fijo?",
+      "meaning": "Agrupa: 早計・性急・拙速・短絡的 son críticas a una decisión tomada sin pensar lo suficiente. 時期尚早 es otra cosa: «aún no es el momento». Pregúntate: ¿critica la CALIDAD del juicio (早計) o el CALENDARIO (時期尚早)?"
+    }
+  ]
+}
