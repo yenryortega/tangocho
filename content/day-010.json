@@ -1,0 +1,364 @@
+{
+ "day": 10,
+ "title": "Grammar II: までもない, ないまでも, に足る, ずにはおかない + text grammar",
+ "cards": [
+  {
+   "id": "d010-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "推奨",
+   "reading": "すいしょう",
+   "meaning": "recomendar oficialmente, promover",
+   "example": "当社では、部署を越えた雑談を推奨している。",
+   "exampleEs": "En nuestra empresa se fomenta la charla informal entre departamentos.",
+   "examples": [
+    {
+     "jp": "医師が推奨する一日の睡眠時間は、七時間前後だという。",
+     "es": "Al parecer, las horas de sueño diarias que recomiendan los médicos rondan las siete."
+    },
+    {
+     "jp": "このソフトは最新版へのアップデートが推奨されています。",
+     "es": "Se recomienda actualizar este software a la última versión."
+    }
+   ],
+   "note": "Más formal que 勧める; típico de instituciones: 推奨する／推奨される／推奨値. No confundir con 推薦 (recomendar a una persona o libro)."
+  },
+  {
+   "id": "d010-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "食い止める",
+   "reading": "くいとめる",
+   "meaning": "contener, frenar (antes de que se extienda)",
+   "example": "小さな違和感を共有することが、トラブルの拡大を食い止める。",
+   "exampleEs": "Compartir pequeñas incomodidades frena que los problemas se agranden.",
+   "examples": [
+    {
+     "jp": "感染の拡大を食い止めるため、政府は新たな措置を講じた。",
+     "es": "Para contener la propagación de la infección, el gobierno adoptó nuevas medidas."
+    },
+    {
+     "jp": "値上げの影響を最小限に食い止めようと、仕入れ先を見直した。",
+     "es": "Para frenar al mínimo el impacto de la subida de precios, revisamos los proveedores."
+    }
+   ],
+   "note": "Colocaciones: 被害／拡大／流出／赤字を食い止める. Siempre algo negativo que avanza."
+  },
+  {
+   "id": "d010-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "息抜き",
+   "reading": "いきぬき",
+   "meaning": "respiro, pausa para desconectar",
+   "example": "雑談は単なる息抜きではない。",
+   "exampleEs": "La charla informal no es un simple respiro.",
+   "examples": [
+    {
+     "jp": "繁忙期こそ、意識して息抜きの時間を作るべきだ。",
+     "es": "Precisamente en temporada alta hay que crear a conciencia momentos para desconectar."
+    },
+    {
+     "jp": "散歩は、在宅勤務中のちょうどいい息抜きになる。",
+     "es": "Pasear es una buena pausa mientras se teletrabaja."
+    }
+   ],
+   "note": "息抜きをする／息抜きになる. Similar a 気分転換 (cambiar de aires), pero más centrado en descansar de una tensión."
+  },
+  {
+   "id": "d010-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "基盤",
+   "reading": "きばん",
+   "meaning": "base, cimiento (de un sistema u organización)",
+   "example": "信頼関係は、組織を支える基盤の一つだ。",
+   "exampleEs": "La confianza es uno de los cimientos que sostienen una organización.",
+   "examples": [
+    {
+     "jp": "経営基盤を強化するため、新たな収益源を探している。",
+     "es": "Buscamos nuevas fuentes de ingresos para reforzar la base del negocio."
+    },
+    {
+     "jp": "地方の生活基盤が揺らいでいる。",
+     "es": "Las bases de la vida en las regiones se tambalean."
+    }
+   ],
+   "note": "経営基盤・生活基盤・基盤を固める／築く. 基礎 = fundamentos (conocimientos, obra); 基盤 = base de un sistema."
+  },
+  {
+   "id": "d010-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "真摯",
+   "reading": "しんし",
+   "meaning": "sincero y serio, con total honestidad",
+   "example": "彼女の真摯なスピーチは、聞く者の心を動かさずにはおかなかった。",
+   "exampleEs": "Su discurso sincero no pudo sino conmover a quienes lo escuchaban.",
+   "examples": [
+    {
+     "jp": "お客様のご意見に真摯に向き合い、サービスの改善に努めます。",
+     "es": "Atenderemos con toda seriedad las opiniones de los clientes y nos esforzaremos por mejorar el servicio."
+    },
+    {
+     "jp": "批判を真摯に受け止める姿勢が、信頼を取り戻す第一歩だ。",
+     "es": "Aceptar las críticas con seriedad es el primer paso para recuperar la confianza."
+    }
+   ],
+   "note": "Muy frecuente en disculpas empresariales: 真摯に受け止める／真摯に対応する. Lectura trampa: しんし (no しんせつ)."
+  },
+  {
+   "id": "d010-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "財源",
+   "reading": "ざいげん",
+   "meaning": "fuente de financiación, recursos fiscales",
+   "example": "地域の自然を守るための財源は必要だ。",
+   "exampleEs": "Hace falta una fuente de financiación para proteger la naturaleza de la región.",
+   "examples": [
+    {
+     "jp": "宿泊税は、観光振興の新たな財源として期待されている。",
+     "es": "El impuesto de alojamiento se espera como nueva fuente de financiación para promover el turismo."
+    },
+    {
+     "jp": "財源の裏付けのない政策は、実現性に乏しい。",
+     "es": "Una política sin respaldo financiero tiene poca viabilidad."
+    }
+   ],
+   "note": "財源を確保する／財源不足. Muy típico en editoriales sobre política y economía."
+  },
+  {
+   "id": "d010-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "楽観的",
+   "reading": "らっかんてき",
+   "meaning": "optimista",
+   "example": "料金を上げれば解決すると考えるのは楽観的にすぎる。",
+   "exampleEs": "Pensar que subiendo los precios se resuelve es demasiado optimista.",
+   "examples": [
+    {
+     "jp": "市場の見通しについて、経営陣はやや楽観的だ。",
+     "es": "La dirección es algo optimista sobre las perspectivas del mercado."
+    },
+    {
+     "jp": "楽観的な予測に基づいて在庫を増やすのは危険だ。",
+     "es": "Es peligroso aumentar el inventario basándose en previsiones optimistas."
+    }
+   ],
+   "note": "Antónimo: 悲観的 (ひかんてき). En ensayos suele ser crítica: 楽観的にすぎる／楽観視する."
+  },
+  {
+   "id": "d010-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "元を取る",
+   "reading": "もとをとる",
+   "meaning": "amortizar lo pagado, sacarle partido al dinero",
+   "example": "高い料金を払った観光客ほど、元を取ろうと長く滞在する。",
+   "exampleEs": "Cuanto más caro pagan los turistas, más se quedan para amortizarlo.",
+   "examples": [
+    {
+     "jp": "リフト券が高かったので、閉場まで滑って元を取った。",
+     "es": "Como el forfait era caro, esquié hasta el cierre para amortizarlo."
+    },
+    {
+     "jp": "この機械は高価だが、三年で元が取れる計算だ。",
+     "es": "Esta máquina es cara, pero según los cálculos se amortiza en tres años."
+    }
+   ],
+   "note": "元が取れる (se amortiza) / 元を取る (amortizarlo uno). 元 = もと, aquí el capital invertido."
+  },
+  {
+   "id": "d010-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "和らげる",
+   "reading": "やわらげる",
+   "meaning": "suavizar, aliviar",
+   "example": "地域の負担を和らげることはできるはずだ。",
+   "exampleEs": "Debería ser posible aliviar la carga de la región.",
+   "examples": [
+    {
+     "jp": "冗談で会議の緊張した空気を和らげた。",
+     "es": "Suavizó con una broma el ambiente tenso de la reunión."
+    },
+    {
+     "jp": "この薬は痛みを和らげる効果がある。",
+     "es": "Este medicamento tiene el efecto de aliviar el dolor."
+    }
+   ],
+   "note": "痛み／緊張／負担／表現を和らげる. Lectura trampa: やわらげる (no なごやげる; 和む = なごむ)."
+  },
+  {
+   "id": "d010-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "腕前",
+   "reading": "うでまえ",
+   "meaning": "habilidad, destreza (de un oficio)",
+   "example": "プロのような腕前とは言わないまでも、基本くらいは身につけたい。",
+   "exampleEs": "Aunque no sea una destreza profesional, quiero dominar al menos lo básico.",
+   "examples": [
+    {
+     "jp": "料理長の腕前は、海外の雑誌でも高く評価されている。",
+     "es": "La destreza del jefe de cocina está muy valorada incluso en revistas extranjeras."
+    },
+    {
+     "jp": "交渉の腕前を磨くには、場数を踏むしかない。",
+     "es": "Para pulir la habilidad negociadora no hay más remedio que acumular experiencia."
+    }
+   ],
+   "note": "腕前を磨く／腕前を披露する／なかなかの腕前. Coloquial: 腕がいい."
+  },
+  {
+   "id": "d010-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "曖昧",
+   "reading": "あいまい",
+   "meaning": "ambiguo, vago",
+   "example": "新入社員の三割以上が、上司の指示を曖昧だと感じている。",
+   "exampleEs": "Más del 30 % de los nuevos empleados sienten que las instrucciones de su jefe son vagas.",
+   "examples": [
+    {
+     "jp": "責任の所在が曖昧なままでは、同じ問題が繰り返される。",
+     "es": "Si la responsabilidad sigue sin estar clara, el mismo problema se repetirá."
+    },
+    {
+     "jp": "契約書の曖昧な表現は、後のトラブルの原因になりかねない。",
+     "es": "Las expresiones ambiguas en un contrato pueden causar problemas más adelante."
+    }
+   ],
+   "note": "曖昧な表現／態度／記憶. 曖昧にする = dejar sin aclarar (a veces a propósito)."
+  },
+  {
+   "id": "d010-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "分散",
+   "reading": "ぶんさん",
+   "meaning": "dispersión, distribuir, repartir",
+   "example": "訪問の時期や時間を分散させる仕組みが必要だ。",
+   "exampleEs": "Hace falta un sistema que reparta las visitas en distintas fechas y horas.",
+   "examples": [
+    {
+     "jp": "リスクを分散するため、仕入れ先を複数に分けている。",
+     "es": "Para repartir el riesgo, dividimos las compras entre varios proveedores."
+    },
+    {
+     "jp": "観光客が特定の地域に集中せず、分散するのが理想だ。",
+     "es": "Lo ideal es que los turistas no se concentren en una zona concreta, sino que se dispersen."
+    }
+   ],
+   "note": "分散する／分散させる; antónimo 集中. リスク分散 = diversificación del riesgo."
+  },
+  {
+   "id": "d010-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜までもない／言うまでもなく",
+   "reading": "〜までもない／いうまでもなく",
+   "meaning": "no hace falta ~ / ni que decir tiene",
+   "example": "このホテルの眺めの美しさは、改めて説明するまでもない。",
+   "exampleEs": "No hace falta volver a explicar lo bonitas que son las vistas de este hotel.",
+   "examples": [
+    {
+     "jp": "言うまでもなく、安全はすべてに優先する。しかし、安全のために客の自由を奪ってよいわけではない。",
+     "es": "Ni que decir tiene que la seguridad es lo primero. Pero eso no significa que se pueda privar al cliente de su libertad en nombre de la seguridad."
+    },
+    {
+     "jp": "その程度の確認なら、部長に聞くまでもないだろう。",
+     "es": "Para una comprobación así no hace falta preguntar al director."
+    }
+   ],
+   "note": "接続: V辞書形＋までもない. 言うまでもなく al inicio = concesión obvia; la opinión del autor suele venir después (しかし／だが). Parecidos: 〜には及ばない (más cortés), 〜ことはない (coloquial)."
+  },
+  {
+   "id": "d010-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜ないまでも",
+   "reading": "〜ないまでも",
+   "meaning": "aunque no llegue a ~, al menos…",
+   "example": "毎日とは言わないまでも、週に一度は家族と食事をしたい。",
+   "exampleEs": "Aunque no sea a diario, al menos una vez por semana quiero cenar con mi familia.",
+   "examples": [
+    {
+     "jp": "完全な解決とはいかないまでも、地域の負担を和らげることはできるはずだ。",
+     "es": "Aunque no sea una solución completa, debería poder aliviarse la carga de la región."
+    },
+    {
+     "jp": "謝罪はしないまでも、せめて事情くらいは説明すべきだ。",
+     "es": "Aunque no pida disculpas, al menos debería explicar las circunstancias."
+    }
+   ],
+   "note": "接続: Vない形＋までも. Delante, el nivel alto que se descarta; detrás, el mínimo que se exige (せめて／〜くらいは／〜べきだ／〜たい). No confundir con までもない (forma parecida, significado distinto)."
+  },
+  {
+   "id": "d010-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜に足る／〜に足りない（取るに足らない）",
+   "reading": "〜にたる／〜にたりない（とるにたらない）",
+   "meaning": "digno de ~, que merece ~ / insignificante",
+   "example": "現時点では、仮説を裏付けるに足るデータは得られていない。",
+   "exampleEs": "Por ahora no se han obtenido datos suficientes para respaldar la hipótesis.",
+   "examples": [
+    {
+     "jp": "彼は信頼するに足る人物だ。",
+     "es": "Es una persona digna de confianza."
+    },
+    {
+     "jp": "取るに足らないミスだと放置したことが、大きな損失につながった。",
+     "es": "Dejar pasar un error considerándolo insignificante acabó en una gran pérdida."
+    }
+   ],
+   "note": "接続: V辞書形／Nする＋に足る. Muy formal y evaluativo: 信頼／検討／注目に足る. Fijas: 取るに足らない, 恐るるに足りない. Parecido: 〜に値する (あたいする; 一読に値する)."
+  },
+  {
+   "id": "d010-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜ずにはおかない／〜ずにはすまない",
+   "reading": "〜ずにはおかない／〜ずにはすまない",
+   "meaning": "provoca inevitablemente ~ / no se libra de tener que ~",
+   "example": "彼女の真摯なスピーチは、聞く者の心を動かさずにはおかなかった。",
+   "exampleEs": "Su discurso sincero no pudo sino conmover a quienes lo escuchaban.",
+   "examples": [
+    {
+     "jp": "今回の不祥事は、業界全体の信頼を揺るがさずにはおかないだろう。",
+     "es": "Este escándalo sacudirá inevitablemente la confianza en todo el sector."
+    },
+    {
+     "jp": "これほどの損害を出した以上、責任者が謝罪せずにはすまない。",
+     "es": "Tras causar un daño así, el responsable no podrá librarse de pedir disculpas."
+    }
+   ],
+   "note": "接続: Vない形 sin ない＋ずに (する→せずに). ずにはおかない: el sujeto es una cosa/obra que causa un efecto inevitable. ずにはすまない: obligación social. ≠ ずにはいられない (sentimiento propio que no puedo contener)."
+  },
+  {
+   "id": "d010-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "¿Qué hago cuando un párrafo empieza con 言うまでもなく〜?",
+   "meaning": "Trátalo como 確かに: es una concesión obvia. La opinión del autor llega después de しかし／だが. Si una opción solo repite lo de 言うまでもなく, probablemente es trampa (e) o (b)."
+  },
+  {
+   "id": "d010-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "¿Cómo distingo 〜までもない de 〜ないまでも en 文法形式の判断?",
+   "meaning": "Mira el 接続: までもない va tras el diccionario (説明するまでもない); ないまでも tras la forma ない (言わないまでも). Y mira lo que sigue: ないまでも siempre va seguido de un mínimo (せめて／〜くらいは／〜べきだ)."
+  },
+  {
+   "id": "d010-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "En una pregunta de causa (〜とあるが、なぜか), ¿qué compruebo antes de elegir?",
+   "meaning": "1) Si la causa obvia aparece como opinión ajena (〜と考える人は少なくない) y luego しかし, esa causa es trampa (e). 2) Busca la frase con 〜からだ／〜のではないか／その理由は. 3) Compara las palabras de cantidad (少なくない = muchos; 三割以上 ≠ ごく一部).",
+   "note": "Te costó 446 s y 583 s fallar dos preguntas de causa: aplica estos 3 pasos."
+  }
+ ]
+}
