@@ -1,0 +1,387 @@
+{
+  "day": 11,
+  "title": "Reading II: integrated A/B texts + stance markers",
+  "cards": [
+    {
+      "id": "d011-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "一律",
+      "reading": "いちりつ",
+      "meaning": "uniforme, por igual para todos (sin distinguir casos)",
+      "example": "週休三日制を一律に導入するのではなく、職場ごとに働き方を設計し直すべきだ。",
+      "exampleEs": "En lugar de implantar la semana de cuatro días por igual en todas partes, habría que rediseñar la forma de trabajar en cada lugar.",
+      "examples": [
+        {
+          "jp": "全商品を一律一割引きで販売する。",
+          "es": "Se venden todos los productos con un 10 % de descuento uniforme."
+        },
+        {
+          "jp": "事情を考慮せず一律に罰則を科すのは、かえって不公平だ。",
+          "es": "Imponer sanciones por igual sin considerar las circunstancias es, al contrario, injusto."
+        }
+      ],
+      "note": "Colocaciones: 一律に〜する, 一律〇円, 一律の基準. Cercano a 画一的 (Día 8), pero 一律 es neutro (mismo trato/importe) y 画一的 critica la falta de variedad."
+    },
+    {
+      "id": "d011-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "しわ寄せ",
+      "reading": "しわよせ",
+      "meaning": "carga que acaba recayendo (injustamente) en otro",
+      "example": "業務量が変わらないまま休日だけを増やせば、残りの四日間にしわ寄せが来る。",
+      "exampleEs": "Si solo se aumentan los días libres sin cambiar el volumen de trabajo, la carga recaerá en los cuatro días restantes.",
+      "examples": [
+        {
+          "jp": "人手不足のしわ寄せが、現場の若手社員に及んでいる。",
+          "es": "Las consecuencias de la falta de personal están recayendo sobre los empleados jóvenes de primera línea."
+        },
+        {
+          "jp": "コスト削減のしわ寄せを受けるのは、いつも取引先の中小企業だ。",
+          "es": "Quienes sufren el peso de los recortes de costes son siempre las pymes proveedoras."
+        }
+      ],
+      "note": "Colocaciones: 〜にしわ寄せが来る／及ぶ, しわ寄せを受ける. Siempre negativo."
+    },
+    {
+      "id": "d011-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "本末転倒",
+      "reading": "ほんまつてんとう",
+      "meaning": "poner el carro delante de los bueyes; confundir lo esencial con lo accesorio",
+      "example": "休みを増やしたのに疲れがたまるのでは、本末転倒だ。",
+      "exampleEs": "Si después de aumentar los días libres uno acaba más cansado, es poner el carro delante de los bueyes.",
+      "examples": [
+        {
+          "jp": "書類を整えることに追われて、肝心の接客がおろそかになっては本末転倒だ。",
+          "es": "Si por estar ocupados con el papeleo se descuida la atención al cliente, que es lo esencial, se pierde el sentido."
+        },
+        {
+          "jp": "節約のために遠くの店まで車で行くのは、ガソリン代を考えると本末転倒かもしれない。",
+          "es": "Ir en coche a una tienda lejana para ahorrar quizá sea absurdo si se piensa en la gasolina."
+        }
+      ],
+      "note": "Típico de ensayos para criticar un resultado contrario al objetivo: 〜では本末転倒だ／本末転倒な結果になりかねない. Lectura: てんとう (no てんどう)."
+    },
+    {
+      "id": "d011-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "形骸化",
+      "reading": "けいがいか",
+      "meaning": "quedarse en algo vacío, en pura formalidad",
+      "example": "制度の名前だけが先行し、中身が伴わなければ、形骸化は避けられない。",
+      "exampleEs": "Si solo avanza el nombre del sistema y el contenido no lo acompaña, que se quede en papel mojado es inevitable.",
+      "examples": [
+        {
+          "jp": "毎週の定例会議が形骸化し、誰も発言しなくなった。",
+          "es": "La reunión semanal se ha vuelto un puro trámite y ya nadie habla."
+        },
+        {
+          "jp": "チェックリストが形骸化すると、確認したことにするだけの作業になる。",
+          "es": "Cuando una checklist se vuelve mera formalidad, se convierte en hacer como que se ha comprobado."
+        }
+      ],
+      "note": "Lectura difícil: 骸 = がい. Colocaciones: 制度／ルール／会議が形骸化する, 形骸化を防ぐ."
+    },
+    {
+      "id": "d011-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "先行する",
+      "reading": "せんこうする",
+      "meaning": "ir por delante, adelantarse (a menudo: la imagen va por delante del contenido)",
+      "example": "制度の名前だけが先行し、議論が追いついていない。",
+      "exampleEs": "Solo el nombre del sistema va por delante y el debate no lo alcanza.",
+      "examples": [
+        {
+          "jp": "イメージが先行して、実態がよく知られていない。",
+          "es": "La imagen se ha adelantado y la realidad no se conoce bien."
+        },
+        {
+          "jp": "この地域は、他の自治体に先行して宿泊税を導入した。",
+          "es": "Esta zona introdujo el impuesto de alojamiento antes que otros municipios."
+        }
+      ],
+      "note": "〜が先行する (crítica: 名前／イメージ／期待が先行する) vs 先行して〜する (neutro: adelantarse a otros). 先行研究 = estudios previos."
+    },
+    {
+      "id": "d011-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "実質的",
+      "reading": "じっしつてき",
+      "meaning": "en la práctica, de hecho (frente a lo nominal)",
+      "example": "労働時間に応じて給与を減らすのであれば、それは実質的な賃下げだ。",
+      "exampleEs": "Si se reduce el sueldo en proporción a las horas, eso es en la práctica una bajada salarial.",
+      "examples": [
+        {
+          "jp": "値段は据え置きだが、量が減ったので実質的には値上げだ。",
+          "es": "El precio se mantiene, pero como la cantidad ha bajado, en realidad es una subida."
+        },
+        {
+          "jp": "会長が退いた後も、実質的な決定権は彼が握っている。",
+          "es": "Incluso tras dejar la presidencia, el poder de decisión real sigue en sus manos."
+        }
+      ],
+      "note": "Pareja: 名目（めいもく）↔ 実質. 実質賃金 = salario real. En 読解, 実質的には〜 suele desvelar la verdad que el autor quiere señalar."
+    },
+    {
+      "id": "d011-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "人員配置",
+      "reading": "じんいんはいち",
+      "meaning": "distribución / asignación del personal",
+      "example": "それは制度の問題というより、人員配置の問題である。",
+      "exampleEs": "Más que un problema del sistema, es un problema de distribución del personal.",
+      "examples": [
+        {
+          "jp": "繁忙期に合わせて、フロントの人員配置を見直した。",
+          "es": "Revisamos la asignación de personal de recepción para adaptarla a la temporada alta."
+        },
+        {
+          "jp": "適切な人員配置ができていないと、特定の社員に負担が集中する。",
+          "es": "Si el personal no está bien distribuido, la carga se concentra en ciertos empleados."
+        }
+      ],
+      "note": "配置 = colocar en su puesto (配置転換 = traslado de puesto). Útil en hotelería: シフト・人員配置・人手不足."
+    },
+    {
+      "id": "d011-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "賃下げ",
+      "reading": "ちんさげ",
+      "meaning": "bajada salarial",
+      "example": "休日を増やす代わりに賃下げをするのでは、働く人は納得しないだろう。",
+      "exampleEs": "Si a cambio de más días libres se baja el sueldo, los trabajadores no lo aceptarán.",
+      "examples": [
+        {
+          "jp": "業績悪化を理由に、会社は一律の賃下げに踏み切った。",
+          "es": "Alegando el deterioro de resultados, la empresa se decidió a aplicar una bajada salarial general."
+        },
+        {
+          "jp": "物価が上がり続ける中、賃金が据え置かれれば実質的な賃下げになる。",
+          "es": "Con los precios subiendo sin parar, congelar los salarios equivale a una bajada salarial real."
+        }
+      ],
+      "note": "賃 = salario (賃金, 賃上げ ↔ 賃下げ, 家賃). Lectura ちん."
+    },
+    {
+      "id": "d011-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "副業",
+      "reading": "ふくぎょう",
+      "meaning": "trabajo secundario, pluriempleo",
+      "example": "給与が減れば、副業をしなければ生活できない人も出てくる。",
+      "exampleEs": "Si baja el sueldo, habrá gente que no podrá vivir sin un segundo trabajo.",
+      "examples": [
+        {
+          "jp": "副業を認める企業が増え、働き方の選択肢が広がった。",
+          "es": "Aumentan las empresas que permiten el pluriempleo, y se han ampliado las opciones de trabajo."
+        },
+        {
+          "jp": "副業で始めたウェブ制作が、今では本業より収入が多い。",
+          "es": "El diseño web que empecé como trabajo secundario ahora me da más ingresos que el principal."
+        }
+      ],
+      "note": "↔ 本業 (trabajo principal). 副業を解禁する／認める／禁止する."
+    },
+    {
+      "id": "d011-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "嘆く",
+      "reading": "なげく",
+      "meaning": "lamentarse, quejarse con pena",
+      "example": "「最近の若者は電話をかけたがらない」と嘆く声をよく聞く。",
+      "exampleEs": "A menudo se oyen voces que se lamentan de que «los jóvenes de hoy no quieren llamar por teléfono».",
+      "examples": [
+        {
+          "jp": "読書離れを嘆くだけでは、何も変わらない。",
+          "es": "Con solo lamentar que la gente ya no lee no cambia nada."
+        },
+        {
+          "jp": "彼は自分の不運を嘆いてばかりいる。",
+          "es": "Se pasa el día lamentando su mala suerte."
+        }
+      ],
+      "note": "En 読解, 〜と嘆く声がある／〜と嘆く人は多い suele introducir una opinión ajena que el autor matiza o rebate después (trampa e)."
+    },
+    {
+      "id": "d011-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "配慮",
+      "reading": "はいりょ",
+      "meaning": "consideración, atención (hacia otros)",
+      "example": "都合のよいときに読めるメールを選ぶのは、むしろ相手への配慮だとも言える。",
+      "exampleEs": "Elegir un correo, que se puede leer cuando convenga, también puede considerarse una muestra de consideración hacia el otro.",
+      "examples": [
+        {
+          "jp": "アレルギーのあるお客様には、特別な配慮が必要だ。",
+          "es": "Los clientes con alergias requieren una atención especial."
+        },
+        {
+          "jp": "環境に配慮した製品を優先して仕入れている。",
+          "es": "Damos prioridad a comprar productos respetuosos con el medio ambiente."
+        }
+      ],
+      "note": "Colocaciones: 〜に配慮する, 〜への配慮, 配慮に欠ける, 環境に配慮した. Más formal que 気を遣う."
+    },
+    {
+      "id": "d011-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "優劣",
+      "reading": "ゆうれつ",
+      "meaning": "superioridad o inferioridad; cuál es mejor",
+      "example": "大切なのは、手段の優劣ではなく、用件に応じて使い分けることだ。",
+      "exampleEs": "Lo importante no es qué medio es mejor, sino usarlos según el asunto.",
+      "examples": [
+        {
+          "jp": "二つの案は一長一短で、優劣をつけがたい。",
+          "es": "Las dos propuestas tienen sus pros y contras; es difícil decir cuál es mejor."
+        },
+        {
+          "jp": "文化に優劣はないという考え方が広まっている。",
+          "es": "Se extiende la idea de que no hay culturas superiores ni inferiores."
+        }
+      ],
+      "note": "Colocaciones: 優劣をつける, 優劣をつけがたい, 優劣を競う. 劣 = れつ (劣る おとる)."
+    },
+    {
+      "id": "d011-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "使い分ける",
+      "reading": "つかいわける",
+      "meaning": "usar cada cosa según el caso, alternar adecuadamente",
+      "example": "電話とメールは、用件に応じて使い分けることが大切だ。",
+      "exampleEs": "Es importante usar el teléfono o el correo según el asunto.",
+      "examples": [
+        {
+          "jp": "彼は、相手によって敬語と普通の言葉を上手に使い分けている。",
+          "es": "Sabe alternar bien el keigo y el lenguaje normal según con quién habla."
+        },
+        {
+          "jp": "仕入れ先を価格重視と品質重視で使い分けている。",
+          "es": "Usamos unos proveedores u otros según priorizamos precio o calidad."
+        }
+      ],
+      "note": "Sustantivo: 使い分け (状況に応じた使い分け). Muy típico en tesis de ensayo: AかBかではなく、使い分けることが大切だ."
+    },
+    {
+      "id": "d011-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜に限ったことではない",
+      "reading": "〜にかぎったことではない",
+      "meaning": "no es exclusivo de ~; no solo pasa con ~",
+      "example": "人手不足は、何も観光業に限ったことではない。",
+      "exampleEs": "La falta de personal no es algo exclusivo del turismo.",
+      "examples": [
+        {
+          "jp": "電話を避ける傾向は、若者に限ったことではない。",
+          "es": "La tendencia a evitar el teléfono no es exclusiva de los jóvenes."
+        },
+        {
+          "jp": "彼の遅刻は今日に限ったことではないので、もう誰も驚かない。",
+          "es": "Sus retrasos no son cosa de hoy, así que ya nadie se sorprende."
+        }
+      ],
+      "note": "接続: N＋に限ったことではない (a menudo con 何も…). Matiz: el autor GENERALIZA; rechaza que el problema sea de un grupo concreto. En 読解 suele corregir una opinión ajena (〜と嘆く声 → だが〜に限ったことではない)."
+    },
+    {
+      "id": "d011-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜かというと、そうとも言い切れない",
+      "reading": "〜かというと、そうともいいきれない",
+      "meaning": "¿quiere decir eso que ~? No necesariamente",
+      "example": "便利な道具が増えれば、必ず生活が豊かになるかというと、そうとも言い切れない。",
+      "exampleEs": "¿Quiere decir que, si aumentan las herramientas útiles, la vida será necesariamente más rica? No se puede afirmar.",
+      "examples": [
+        {
+          "jp": "値段が高ければ品質も高いかというと、必ずしもそうではない。",
+          "es": "¿Más caro significa mejor calidad? No necesariamente."
+        },
+        {
+          "jp": "経験が長いから判断が正しいかというと、そうとも限らない。",
+          "es": "¿Tener más experiencia garantiza juzgar bien? No siempre."
+        }
+      ],
+      "note": "接続: 普通形＋かというと（〜かといえば）＋そうとも言い切れない／必ずしもそうではない／そうとは限らない. Matiz: negación PARCIAL (no 'nunca'). Una opción que diga 'nunca / en absoluto' es trampa (a)."
+    },
+    {
+      "id": "d011-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜はともかく（として）",
+      "reading": "〜はともかく（として）",
+      "meaning": "dejando aparte ~; sea como sea ~",
+      "example": "週休三日制を導入するかどうかはともかく、まずは無駄な業務を減らすべきだ。",
+      "exampleEs": "Dejando aparte si se implanta o no la semana de cuatro días, primero habría que reducir el trabajo inútil.",
+      "examples": [
+        {
+          "jp": "味はともかく、この店は値段が安くて量が多い。",
+          "es": "El sabor aparte, este local es barato y sirve mucho."
+        },
+        {
+          "jp": "結果はともかくとして、最後まで挑戦したことを評価したい。",
+          "es": "Sea cual sea el resultado, quiero valorar que lo intentaste hasta el final."
+        }
+      ],
+      "note": "接続: N／〜かどうか＋はともかく. Matiz: el autor aparca un punto; lo IMPORTANTE para él va detrás. Parecidos: 〜はさておき (más escrito), 〜はもとより (≠: 'por supuesto ~, y además')."
+    },
+    {
+      "id": "d011-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜ものではない",
+      "reading": "〜ものではない",
+      "meaning": "no es algo que se pueda/deba ~ (verdad general, consejo)",
+      "example": "人の価値は、収入だけで測れるものではない。",
+      "exampleEs": "El valor de una persona no es algo que pueda medirse solo por sus ingresos.",
+      "examples": [
+        {
+          "jp": "信頼は、一朝一夕に築けるものではない。",
+          "es": "La confianza no es algo que se construya de la noche a la mañana."
+        },
+        {
+          "jp": "人の悪口を言うものではない。",
+          "es": "No se debe hablar mal de los demás."
+        }
+      ],
+      "note": "接続: V辞書形（可能形）＋ものではない. Dos usos: ① verdad general (〜できるものではない) ② consejo moral (〜するものではない = no se debe). Es una opinión firme del autor, no una pregunta."
+    },
+    {
+      "id": "d011-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Cómo leo un 統合理解 (textos A y B) sin perderme?",
+      "meaning": "Lee primero las preguntas. Después de A, escribe en una línea su postura (a favor / en contra / con condiciones) y su propuesta; haz lo mismo con B. Responde con esa mini-tabla, no releyendo todo.",
+      "note": "Las 2–3 preguntas suelen ser: punto común, cómo opinan A y B, y qué dice uno de ellos."
+    },
+    {
+      "id": "d011-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "Una opción dice 'Aは〜、Bは〜'. ¿Cómo la compruebo?",
+      "meaning": "Parte la opción en dos y comprueba cada mitad por separado con su texto. Si una mitad falla (o atribuye a A lo que dice B), toda la opción es falsa.",
+      "note": "Trampa típica: la mitad de A es correcta y la de B no aparece (d) o es lo contrario (c)."
+    },
+    {
+      "id": "d011-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "¿Dónde se esconde el 'punto común' de A y B?",
+      "meaning": "A menudo en la CONCESIÓN de uno de ellos (もちろん〜わけではない / 確かに〜) que coincide con la crítica principal del otro. No busques solo en las tesis.",
+      "note": "Ej. del Día 11: A concede que en la hostelería alguien tiene que cubrir los días libres; B critica la しわ寄せ. Punto común = la carga se traslada."
+    }
+  ]
+}
