@@ -1,0 +1,280 @@
+{
+  "day": 12,
+  "title": "Listening + double short reading: spoken stance markers",
+  "cards": [
+    {
+      "id": "d012-v01", "type": "vocab", "order": 1,
+      "front": "持て余す", "reading": "もてあます",
+      "meaning": "no saber qué hacer con algo (tiempo, energía, una situación)",
+      "example": "スマートフォンの普及で、待ち時間の数分さえ持て余すことはなくなった。",
+      "exampleEs": "Con la difusión del smartphone, ya ni siquiera unos minutos de espera se nos hacen largos.",
+      "examples": [
+        {"jp": "定年後、暇を持て余して地域のボランティアを始めた。", "es": "Tras jubilarse, no sabía qué hacer con tanto tiempo libre y empezó a hacer voluntariado en el barrio."},
+        {"jp": "シーズンオフのリゾートでは、スタッフが時間を持て余す日もある。", "es": "En el resort fuera de temporada hay días en que el personal no sabe qué hacer con el tiempo."}
+      ],
+      "note": "Colocaciones: 暇／時間を持て余す, 力を持て余す, 〜を持て余し気味だ. Matiz de 'sobra que incomoda'."
+    },
+    {
+      "id": "d012-v02", "type": "vocab", "order": 2,
+      "front": "余白", "reading": "よはく",
+      "meaning": "margen, espacio en blanco; (fig.) holgura, espacio libre",
+      "example": "忙しさの中では、自分に問いを立てる余白がない。",
+      "exampleEs": "En medio del ajetreo no queda espacio para hacerse preguntas.",
+      "examples": [
+        {"jp": "メモは資料の余白に書き込んでください。", "es": "Escriban las notas en el margen del documento."},
+        {"jp": "予定を詰め込みすぎず、一日に少し余白を残しておくことが大切だ。", "es": "Es importante no sobrecargar la agenda y dejar algo de margen cada día."}
+      ],
+      "note": "Uso figurado frecuente en ensayos: 心の余白, 時間の余白. Cercano a 余裕 y 余地 (Día 5), pero 余白 evoca 'espacio vacío'."
+    },
+    {
+      "id": "d012-v03", "type": "vocab", "order": 3,
+      "front": "自問する", "reading": "じもんする",
+      "meaning": "preguntarse a uno mismo",
+      "example": "退屈を感じたとき、人は初めて自分は本当は何がしたいのかと自問する。",
+      "exampleEs": "Solo cuando siente aburrimiento se pregunta la persona qué es lo que de verdad quiere hacer.",
+      "examples": [
+        {"jp": "この仕事を続ける意味は何か、何度も自問した。", "es": "Me pregunté muchas veces qué sentido tenía seguir en este trabajo."},
+        {"jp": "自問自答を繰り返すうちに、答えが見えてきた。", "es": "A fuerza de preguntarme y responderme, empecé a ver la respuesta."}
+      ],
+      "note": "Expresión fija: 自問自答する (preguntarse y responderse uno mismo)."
+    },
+    {
+      "id": "d012-v04", "type": "vocab", "order": 4,
+      "front": "見過ごす", "reading": "みすごす",
+      "meaning": "pasar por alto, dejar pasar (sin darse cuenta o sin actuar)",
+      "example": "退屈には、見過ごされがちな働きがある。",
+      "exampleEs": "El aburrimiento tiene una función que suele pasarse por alto.",
+      "examples": [
+        {"jp": "請求書の小さな誤りを見過ごしたせいで、後で大きな手間になった。", "es": "Por pasar por alto un pequeño error en la factura, luego costó mucho trabajo."},
+        {"jp": "不正を知りながら見過ごすことは、加担するのと同じだ。", "es": "Dejar pasar una irregularidad sabiendo de ella es lo mismo que participar en ella."}
+      ],
+      "note": "Cercano a 看過する (Día 7, más formal y casi siempre negado: 看過できない). 見過ごされがちだ es muy típico de ensayo."
+    },
+    {
+      "id": "d012-v05", "type": "vocab", "order": 5,
+      "front": "割高", "reading": "わりだか",
+      "meaning": "relativamente caro (en proporción a la calidad o cantidad)",
+      "example": "B社は納期は問題ないが、A社より二割ほど割高だ。",
+      "exampleEs": "La empresa B no tiene problemas de plazo, pero es un 20 % más cara que la A.",
+      "examples": [
+        {"jp": "少量ずつ購入すると、どうしても単価が割高になる。", "es": "Si se compra en pequeñas cantidades, el precio unitario sale inevitablemente más caro."},
+        {"jp": "国産品は割高だが、品質の安定を考えれば妥当な価格だ。", "es": "El producto nacional es más caro, pero si se piensa en la estabilidad de calidad, el precio es razonable."}
+      ],
+      "note": "Antónimo: 割安 (わりやす). Trampa de lectura: わりだか, no わりたか."
+    },
+    {
+      "id": "d012-v06", "type": "vocab", "order": 6,
+      "front": "打診する", "reading": "だしんする",
+      "meaning": "sondear, tantear (la disposición de alguien antes de pedir formalmente)",
+      "example": "B社に値引きの余地がないか打診してみてください。",
+      "exampleEs": "Tantee a la empresa B a ver si hay margen para un descuento.",
+      "examples": [
+        {"jp": "海外支社への異動を打診されたが、まだ返事をしていない。", "es": "Me sondearon sobre un traslado a la filial extranjera, pero aún no he respondido."},
+        {"jp": "政府は野党に協力を打診したものの、色よい返事は得られなかった。", "es": "El gobierno tanteó a la oposición para pedir su cooperación, pero no obtuvo una respuesta favorable."}
+      ],
+      "note": "Colocaciones: 〜に〜を打診する, 意向を打診する, 打診を受ける. No es una petición formal todavía."
+    },
+    {
+      "id": "d012-v07", "type": "vocab", "order": 7,
+      "front": "前倒し", "reading": "まえだおし",
+      "meaning": "adelantar (un plazo, un plan, un gasto)",
+      "example": "A社に納期を前倒しできないか聞いてみましょうか。",
+      "exampleEs": "¿Le pregunto a la empresa A si puede adelantar el plazo de entrega?",
+      "examples": [
+        {"jp": "景気対策として、公共事業の予算が前倒しで執行された。", "es": "Como medida económica, el presupuesto de obras públicas se ejecutó por adelantado."},
+        {"jp": "繁忙期に備えて、発注を一週間前倒しにした。", "es": "Para prepararnos para la temporada alta, adelantamos los pedidos una semana."}
+      ],
+      "note": "Antónimo: 先送り／後ろ倒し. Colocaciones: 前倒しする, 前倒しで実施する."
+    },
+    {
+      "id": "d012-v08", "type": "vocab", "order": 8,
+      "front": "納期", "reading": "のうき",
+      "meaning": "plazo de entrega",
+      "example": "一番安いA社は、納期が改装の一週間後になってしまう。",
+      "exampleEs": "La empresa A, la más barata, tiene un plazo de entrega de una semana después de la reforma.",
+      "examples": [
+        {"jp": "納期に間に合わない場合は、早めにご連絡ください。", "es": "Si no llegan al plazo de entrega, avísennos con antelación."},
+        {"jp": "納期厳守を条件に、価格面で多少譲歩した。", "es": "A condición de que se cumpla estrictamente el plazo, cedimos un poco en el precio."}
+      ],
+      "note": "Colocaciones: 納期を守る／厳守する, 納期が遅れる, 短納期."
+    },
+    {
+      "id": "d012-v09", "type": "vocab", "order": 9,
+      "front": "相見積もり", "reading": "あいみつもり",
+      "meaning": "pedir presupuesto a varios proveedores para comparar",
+      "example": "公平を期すため、三社から相見積もりを取った。",
+      "exampleEs": "Para garantizar la equidad, pedimos presupuestos comparativos a tres empresas.",
+      "examples": [
+        {"jp": "一定額を超える購入には、相見積もりが義務づけられている。", "es": "Para las compras que superan cierto importe es obligatorio pedir varios presupuestos."},
+        {"jp": "相見積もりだと伝えたところ、先方が価格を見直してきた。", "es": "Al decirles que estábamos comparando presupuestos, la otra parte revisó su precio."}
+      ],
+      "note": "En la oficina se abrevia 相見積（あいみつ）. Colocación: 相見積もりを取る."
+    },
+    {
+      "id": "d012-v10", "type": "vocab", "order": 10,
+      "front": "盾にする", "reading": "たてにする",
+      "meaning": "escudarse en (algo) para justificar lo propio",
+      "example": "この言葉を盾に理不尽な要求を通そうとする客もいる。",
+      "exampleEs": "Hay clientes que se escudan en esta frase para imponer exigencias irrazonables.",
+      "examples": [
+        {"jp": "規則を盾にして、例外的な対応を一切拒むのはいかがなものか。", "es": "¿Es apropiado escudarse en el reglamento para negarse a cualquier trato excepcional?"},
+        {"jp": "彼は多忙を盾に、面倒な仕事から逃げてばかりいる。", "es": "Él se escuda en que está muy ocupado para escaquearse siempre de los trabajos pesados."}
+      ],
+      "note": "Formas: 〜を盾に（して）〜する. Siempre con matiz crítico. Cercano a 口実にする."
+    },
+    {
+      "id": "d012-v11", "type": "vocab", "order": 11,
+      "front": "横暴", "reading": "おうぼう",
+      "meaning": "arbitrario, despótico, abusivo",
+      "example": "客に敬意を払うことと、客の横暴を許すことは別の話だ。",
+      "exampleEs": "Respetar al cliente y tolerar sus abusos son cosas distintas.",
+      "examples": [
+        {"jp": "大企業の横暴な取引条件に、下請け企業は泣き寝入りするしかなかった。", "es": "Ante las condiciones abusivas de la gran empresa, los subcontratistas no tuvieron más remedio que aguantarse."},
+        {"jp": "上司の横暴なふるまいが、ついに問題になった。", "es": "El comportamiento despótico del jefe acabó convirtiéndose en un problema."}
+      ],
+      "note": "Colocaciones: 横暴なふるまい／態度, 〜の横暴を許す. Trampa de lectura: おうぼう (横 = おう, como 横断)."
+    },
+    {
+      "id": "d012-v12", "type": "vocab", "order": 12,
+      "front": "服従", "reading": "ふくじゅう",
+      "meaning": "sumisión, obediencia",
+      "example": "一方だけが敬意を払い続ける関係は、もてなしではなく単なる服従だ。",
+      "exampleEs": "Una relación en la que solo una parte sigue mostrando respeto no es hospitalidad, sino mera sumisión.",
+      "examples": [
+        {"jp": "命令への絶対服従を求める組織は、変化に弱い。", "es": "Las organizaciones que exigen obediencia absoluta a las órdenes son débiles ante el cambio."},
+        {"jp": "協調と服従は、似ているようでまったく異なる。", "es": "Cooperar y someterse parecen similares, pero son totalmente distintos."}
+      ],
+      "note": "Antónimo: 反抗. Trampa: ふくじゅう (従 = じゅう aquí, no しょう)."
+    },
+    {
+      "id": "d012-v13", "type": "vocab", "order": 13,
+      "front": "前例踏襲", "reading": "ぜんれいとうしゅう",
+      "meaning": "seguir los precedentes (hacer lo de siempre)",
+      "example": "前例踏襲を続ける組織からは、新しい発想は生まれにくい。",
+      "exampleEs": "De una organización que se limita a seguir los precedentes difícilmente nacen ideas nuevas.",
+      "examples": [
+        {"jp": "前例踏襲の予算編成が、無駄な支出を温存させている。", "es": "Elaborar el presupuesto siguiendo siempre lo del año anterior perpetúa gastos innecesarios."},
+        {"jp": "新社長は前例踏襲から脱却すると宣言した。", "es": "El nuevo presidente declaró que romperían con la costumbre de seguir los precedentes."}
+      ],
+      "note": "踏襲（とうしゅう）= heredar y seguir un método. Suele ser crítico: 前例踏襲主義. Trampa de lectura: とうしゅう, no ふしゅう."
+    },
+    {
+      "id": "d012-v14", "type": "vocab", "order": 14,
+      "front": "退ける", "reading": "しりぞける",
+      "meaning": "rechazar (una propuesta, una petición); repeler",
+      "example": "「前例がない」という理由で、新しい提案が退けられることは珍しくない。",
+      "exampleEs": "No es raro que una propuesta nueva sea rechazada con el argumento de que «no hay precedentes».",
+      "examples": [
+        {"jp": "裁判所は原告の訴えを退けた。", "es": "El tribunal desestimó la demanda del demandante."},
+        {"jp": "反対意見を頭から退けるのではなく、まず耳を傾けるべきだ。", "es": "En lugar de rechazar de entrada las opiniones contrarias, habría que escucharlas primero."}
+      ],
+      "note": "Colocaciones: 提案／要求／訴えを退ける. Trampa de lectura: しりぞける (退く = しりぞく), no たいける."
+    },
+    {
+      "id": "d012-v15", "type": "vocab", "order": 15,
+      "front": "惰性", "reading": "だせい",
+      "meaning": "inercia, rutina sin pensar",
+      "example": "形だけをなぞり続けることは、惰性と何が違うのだろう。",
+      "exampleEs": "Seguir calcando solo la forma, ¿en qué se diferencia de la inercia?",
+      "examples": [
+        {"jp": "惰性で続けている定例会議は、一度見直したほうがいい。", "es": "Las reuniones periódicas que se mantienen por inercia conviene revisarlas alguna vez."},
+        {"jp": "惰性でテレビをつけたまま、夜が更けていった。", "es": "Con la tele encendida por pura inercia, la noche fue avanzando."}
+      ],
+      "note": "Colocación: 惰性で〜する／続ける. Trampa de lectura: だせい (惰 se parece a 情 じょう)."
+    },
+    {
+      "id": "d012-v16", "type": "vocab", "order": 16,
+      "front": "なぞる", "reading": "なぞる",
+      "meaning": "calcar, repasar (un trazo); (fig.) repetir mecánicamente lo hecho por otros",
+      "example": "前例の形だけをなぞっても、前例を尊重したことにはならない。",
+      "exampleEs": "Calcar solo la forma de un precedente no equivale a respetarlo.",
+      "examples": [
+        {"jp": "子どもが手本の文字を鉛筆でなぞっている。", "es": "El niño repasa con lápiz las letras del modelo."},
+        {"jp": "成功例をなぞるだけの企画では、客の心は動かない。", "es": "Un proyecto que solo copia casos de éxito no conmueve al cliente."}
+      ],
+      "note": "Normalmente en kana. Uso figurado crítico frecuente en ensayos."
+    },
+    {
+      "id": "d012-v17", "type": "vocab", "order": 17,
+      "front": "お詫びのしようもございません", "reading": "おわびのしようもございません",
+      "meaning": "no sé cómo disculparme (disculpa muy formal)",
+      "example": "このたびはご迷惑をおかけしまして、お詫びのしようもございません。",
+      "exampleEs": "Le hemos causado molestias en esta ocasión y no sé cómo disculparme.",
+      "examples": [
+        {"jp": "大切なご予約を取り違えてしまい、お詫びのしようもございません。", "es": "Confundimos su importante reserva; no tengo palabras para disculparme."},
+        {"jp": "私の確認不足で、お詫びのしようもありません。", "es": "Ha sido por no comprobarlo bien; no sé cómo pedir perdón."}
+      ],
+      "note": "Estructura: V-ます語幹＋ようもない = no hay manera de V. Respuesta natural: いえ、そこまでおっしゃらなくても… (no proponer 'cómo disculparse')."
+    },
+    {
+      "id": "d012-g01", "type": "grammar", "order": 20,
+      "front": "〜ならまだしも",
+      "reading": "ならまだしも",
+      "meaning": "si fuera X, todavía (se podría aceptar), pero… (crítica de lo que sí ocurre)",
+      "example": "新人ならまだしも、入社十年目の社員がこんな初歩的なミスをするとは。",
+      "exampleEs": "Si fuera un novato, pase; pero que un empleado con diez años en la empresa cometa un error tan básico…",
+      "examples": [
+        {"jp": "一度や二度納期が遅れるのならまだしも、毎月では取引を見直さざるを得ない。", "es": "Que el plazo se retrase una o dos veces, pase; pero si es cada mes, no queda más remedio que revisar la relación comercial."},
+        {"jp": "神様扱いをするならまだしも、客が神様のようにふるまうのを許すのは別の話だ。", "es": "Tratar al cliente como a un dios, todavía; pero permitir que se comporte como un dios es otra cosa."}
+      ],
+      "note": "接続: N／普通形(の)＋ならまだしも. Lo concedido (X) es un caso más leve; la opinión real (crítica) viene después. Sinónimo formal: 〜ならいざしらず. En 読解, la parte tras ならまだしも es la postura del autor."
+    },
+    {
+      "id": "d012-g02", "type": "grammar", "order": 21,
+      "front": "要は（話し言葉）",
+      "reading": "ようは",
+      "meaning": "en resumen, lo esencial es… (señala la conclusión al hablar)",
+      "example": "要は、退屈を感じたとき、人は初めて自分に問いを立てるんです。",
+      "exampleEs": "En resumen, solo cuando sentimos aburrimiento nos hacemos preguntas.",
+      "examples": [
+        {"jp": "いろいろ言いましたけど、要は予算内に収まればいいんです。", "es": "He dicho muchas cosas, pero lo que importa es que quede dentro del presupuesto."},
+        {"jp": "要は、やる気の問題ではなく仕組みの問題なのだ。", "es": "En definitiva, no es cuestión de motivación, sino del sistema."}
+      ],
+      "note": "接続: al inicio de frase. Más coloquial que 要するに. En 聴解, lo que va tras 要は suele ser la respuesta de ポイント理解／概要理解."
+    },
+    {
+      "id": "d012-g03", "type": "grammar", "order": 22,
+      "front": "〜じゃないですか（確認）",
+      "reading": "じゃないですか",
+      "meaning": "¿verdad que…? / ya sabes que… (premisa que se da por compartida, no pregunta real)",
+      "example": "田中さんって、仕事が早いじゃないですか。",
+      "exampleEs": "Tanaka trabaja rápido, ¿verdad? (premisa para lo que voy a decir)",
+      "examples": [
+        {"jp": "最近、円安じゃないですか。だから輸入食材の仕入れ値が上がっていて。", "es": "Últimamente el yen está débil, ¿no? Por eso ha subido el precio de compra de los alimentos importados."},
+        {"jp": "冬のニセコって外国人客が多いじゃないですか。それで英語の案内を増やしたんです。", "es": "En Niseko en invierno hay muchos clientes extranjeros, ¿verdad? Por eso aumentamos la información en inglés."}
+      ],
+      "note": "接続: 普通形（な形・名詞は だ を取る）＋じゃないですか, con entonación descendente. No espera respuesta sí/no: introduce un tema. En 即時応答, la respuesta correcta suele adelantar lo que viene después."
+    },
+    {
+      "id": "d012-g04", "type": "grammar", "order": 23,
+      "front": "〜と言うつもりはない",
+      "reading": "というつもりはない",
+      "meaning": "no pretendo decir que… (concesión: aclara lo que NO opina antes de su opinión)",
+      "example": "それ自体を悪いと言うつもりはないんです。ただ、退屈には見過ごされがちな働きがある。",
+      "exampleEs": "No pretendo decir que eso en sí sea malo. Pero el aburrimiento tiene una función que se suele pasar por alto.",
+      "examples": [
+        {"jp": "効率化が不要だと言うつもりはない。問題は、何のための効率化かということだ。", "es": "No digo que la eficiencia sea innecesaria. La cuestión es para qué se busca."},
+        {"jp": "前例に従うことが間違いだと言うつもりはありませんが、理由は説明すべきです。", "es": "No pretendo decir que seguir los precedentes esté mal, pero habría que explicar el motivo."}
+      ],
+      "note": "接続: 普通形＋と言うつもりはない. Funciona como 譲歩: tras ただ／しかし／が viene la tesis. Las opciones que dicen 'el autor critica X' cuando dijo X〜と言うつもりはない son trampa (c)."
+    },
+    {
+      "id": "d012-t01", "type": "tip", "order": 50,
+      "front": "聴解 ポイント理解: el hablante dice «よく〜と言われますが». ¿Es su respuesta?",
+      "meaning": "No. Es una opinión ajena (trampa e). Espera a 要は／つまり／ただ: lo que viene después es su punto.",
+      "note": "Igual que en 読解 con 〜と言われて久しい."
+    },
+    {
+      "id": "d012-t02", "type": "tip", "order": 51,
+      "front": "聴解 課題理解: «¿qué tiene que hacer PRIMERO el hombre?» ¿Qué descarto?",
+      "meaning": "1) lo que ya está hecho (さっき確認した), 2) lo que hará OTRA persona (私が見ておく), 3) lo que se propone y se rechaza (それはいいわ). Lo que queda es la respuesta.",
+      "note": "Anota cada tarea con quién y cuándo: ✓ hecho / yo / él."
+    },
+    {
+      "id": "d012-t03", "type": "tip", "order": 52,
+      "front": "用法 (問題4): fallo mucho con trampa (h). ¿Cómo verifico?",
+      "meaning": "Antes de elegir, di la colocación típica de la palabra (担保→品質を担保する) y comprueba que la opción tiene ese objeto y ese contexto. Si la palabra se puede cambiar por otra más común (保証, 持参, 確保) sin perder nada, sospecha.",
+      "note": "No respondas en menos de 20 s: tus fallos de vocabulario fueron casi todos rápidos."
+    }
+  ]
+}
