@@ -1,0 +1,343 @@
+{
+  "day": 13,
+  "title": "Mini-mock #3 + week 2 spaced review",
+  "cards": [
+    {
+      "id": "d013-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "二の次",
+      "reading": "にのつぎ",
+      "meaning": "secundario, algo que pasa a segundo plano",
+      "example": "撮った写真を見返すかどうかは、もはや二の次なのだ。",
+      "exampleEs": "Si luego volvemos a mirar las fotos o no, ya es secundario.",
+      "examples": [
+        {
+          "jp": "利益を優先するあまり、安全対策が二の次にされていた。",
+          "es": "Por dar prioridad al beneficio, las medidas de seguridad se dejaban en segundo plano."
+        },
+        {
+          "jp": "味は二の次で、写真映えばかり気にする客もいる。",
+          "es": "Hay clientes a los que el sabor les da igual y solo les importa que quede bien en la foto."
+        }
+      ],
+      "note": "Colocaciones: 〜は二の次だ, 〜を二の次にする. Sinónimo: 後回し (Día 6)."
+    },
+    {
+      "id": "d013-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "手応え",
+      "reading": "てごたえ",
+      "meaning": "sensación tangible de resultado; respuesta (de algo que se hace)",
+      "example": "写真は、体験を確かに手に入れたという手応えを与えてくれる。",
+      "exampleEs": "La foto nos da la sensación tangible de haber obtenido de verdad la experiencia.",
+      "examples": [
+        {
+          "jp": "新メニューの評判は上々で、確かな手応えを感じている。",
+          "es": "El nuevo menú tiene muy buena acogida y notamos una respuesta clara."
+        },
+        {
+          "jp": "面接では手応えがあったのに、結果は不採用だった。",
+          "es": "En la entrevista sentí que había ido bien, pero no me cogieron."
+        }
+      ],
+      "note": "Colocaciones: 手応えを感じる／得る, 手応えがある／ない, 確かな手応え."
+    },
+    {
+      "id": "d013-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "窮屈",
+      "reading": "きゅうくつ",
+      "meaning": "asfixiante, rígido; (físicamente) estrecho, apretado",
+      "example": "一度の就職活動で人生が決まるかのような仕組みは、確かに窮屈だ。",
+      "exampleEs": "Un sistema en el que parece que la vida se decide en una sola búsqueda de empleo es, sin duda, asfixiante.",
+      "examples": [
+        {
+          "jp": "規則が多すぎて、窮屈に感じる職場だ。",
+          "es": "Es un lugar de trabajo que agobia por tener demasiadas reglas."
+        },
+        {
+          "jp": "この靴は少し窮屈なので、ワンサイズ上に替えてもらった。",
+          "es": "Estos zapatos me apretaban un poco, así que me los cambiaron por una talla más."
+        }
+      ],
+      "note": "Uso figurado (reglas, ambiente) y físico (ropa, espacio). 窮屈な思いをする = sentirse incómodo/coartado."
+    },
+    {
+      "id": "d013-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "圧迫する",
+      "reading": "あっぱくする",
+      "meaning": "presionar, oprimir; estrangular (presupuesto, espacio)",
+      "example": "在学中の就職活動が学業を圧迫しているという声も根強い。",
+      "exampleEs": "Persiste la queja de que la búsqueda de empleo durante la carrera presiona los estudios.",
+      "examples": [
+        {
+          "jp": "円安が仕入れコストを圧迫し、利益が減っている。",
+          "es": "La debilidad del yen presiona los costes de compra y los beneficios bajan."
+        },
+        {
+          "jp": "在庫が倉庫のスペースを圧迫している。",
+          "es": "El inventario está ahogando el espacio del almacén."
+        }
+      ],
+      "note": "Colocaciones de prensa: 財政／経営／家計を圧迫する, 圧迫感 (sensación de agobio)."
+    },
+    {
+      "id": "d013-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "慣行",
+      "reading": "かんこう",
+      "meaning": "práctica establecida, costumbre (de un sector o institución)",
+      "example": "新卒一括採用は、日本の雇用慣行の象徴として批判されることが多い。",
+      "exampleEs": "La contratación en bloque de recién graduados se critica a menudo como símbolo de las prácticas laborales japonesas.",
+      "examples": [
+        {
+          "jp": "業界の慣行にとらわれず、取引条件を見直した。",
+          "es": "Revisamos las condiciones comerciales sin atarnos a las costumbres del sector."
+        },
+        {
+          "jp": "長年の商慣行が、新規参入を妨げている。",
+          "es": "Las prácticas comerciales de hace años impiden la entrada de nuevos competidores."
+        }
+      ],
+      "note": "雇用慣行, 商慣行, 慣行に従う. Diferencia: 慣習 = costumbre social; 慣行 = práctica institucional/de negocio."
+    },
+    {
+      "id": "d013-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "左右する",
+      "reading": "さゆうする",
+      "meaning": "condicionar, influir de forma decisiva",
+      "example": "一度きりの入り口に人生が左右される仕組みは、今の社会に合っているとは言い難い。",
+      "exampleEs": "Difícilmente encaja en la sociedad actual un sistema en el que una única puerta de entrada condiciona la vida.",
+      "examples": [
+        {
+          "jp": "リゾートの売上は、雪の量に大きく左右される。",
+          "es": "Las ventas del resort dependen mucho de la cantidad de nieve."
+        },
+        {
+          "jp": "第一印象が交渉の結果を左右することもある。",
+          "es": "A veces la primera impresión decide el resultado de una negociación."
+        }
+      ],
+      "note": "Muy común en pasiva: 〜に左右される (depender de, estar a merced de)."
+    },
+    {
+      "id": "d013-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "撮りためる",
+      "reading": "とりためる",
+      "meaning": "ir acumulando fotos o grabaciones",
+      "example": "撮りためた写真を後で見返す人は意外に少ないという。",
+      "exampleEs": "Dicen que sorprendentemente poca gente vuelve a mirar las fotos que ha ido acumulando.",
+      "examples": [
+        {
+          "jp": "撮りためた写真を整理するのに丸一日かかった。",
+          "es": "Tardé un día entero en ordenar las fotos acumuladas."
+        },
+        {
+          "jp": "録画を撮りためたまま、ほとんど見ていない。",
+          "es": "Tengo grabaciones acumuladas que casi no he visto."
+        }
+      ],
+      "note": "Verbo＋ためる = acumular haciendo algo: 書きためる, 貯めた (dinero) ≠."
+    },
+    {
+      "id": "d013-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "見返す",
+      "reading": "みかえす",
+      "meaning": "volver a mirar, repasar; (otro sentido) demostrar su valía a quien te despreció",
+      "example": "撮りためた写真を後で見返す人は少ない。",
+      "exampleEs": "Poca gente vuelve a mirar después las fotos acumuladas.",
+      "examples": [
+        {
+          "jp": "送信する前にメールを見返す習慣をつけよう。",
+          "es": "Acostúmbrate a releer el correo antes de enviarlo."
+        },
+        {
+          "jp": "いつか自分を馬鹿にした人たちを見返してやりたい。",
+          "es": "Algún día quiero demostrar lo que valgo a quienes se burlaron de mí."
+        }
+      ],
+      "note": "Dos sentidos: 'repasar' y 'dar una lección a alguien con el éxito'. El contexto decide."
+    },
+    {
+      "id": "d013-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "目に焼き付ける",
+      "reading": "めにやきつける",
+      "meaning": "grabar en la memoria (algo visto)",
+      "example": "写真を撮るより、まず景色を目に焼き付けたい。",
+      "exampleEs": "Antes que hacer fotos, quiero grabarme el paisaje en la memoria.",
+      "examples": [
+        {
+          "jp": "シーズン最後の滑走で、羊蹄山の姿を目に焼き付けた。",
+          "es": "En la última bajada de la temporada me grabé en la memoria la silueta del monte Yōtei."
+        },
+        {
+          "jp": "あの日の光景は、今も目に焼き付いている。",
+          "es": "La escena de aquel día sigue grabada en mi memoria."
+        }
+      ],
+      "note": "Transitivo 目に焼き付ける / intransitivo 目に焼き付く."
+    },
+    {
+      "id": "d013-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "経路",
+      "reading": "けいろ",
+      "meaning": "vía, ruta, canal (por donde pasa algo)",
+      "example": "採用の時期や経路を、もっと開かれたものにしていくべきだ。",
+      "exampleEs": "Habría que abrir más los momentos y las vías de contratación.",
+      "examples": [
+        {
+          "jp": "感染経路の特定が急がれている。",
+          "es": "Urge identificar la vía de contagio."
+        },
+        {
+          "jp": "仕入れ経路を見直したことで、コストが一割下がった。",
+          "es": "Al revisar los canales de abastecimiento, los costes bajaron un 10 %."
+        }
+      ],
+      "note": "Colocaciones: 感染経路, 入手経路, 流通経路, 経路を特定する."
+    },
+    {
+      "id": "d013-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "繰り上げる",
+      "reading": "くりあげる",
+      "meaning": "adelantar (fecha, plazo, turno)",
+      "example": "移行期間中は、発注締切を二営業日前の正午に繰り上げさせていただきます。",
+      "exampleEs": "Durante la migración, adelantaremos el plazo de pedido al mediodía de dos días hábiles antes.",
+      "examples": [
+        {
+          "jp": "台風の接近に伴い、閉館時間を一時間繰り上げた。",
+          "es": "Por la llegada del tifón, adelantamos una hora el cierre."
+        },
+        {
+          "jp": "欠員が出たため、補欠の候補者が繰り上げ合格となった。",
+          "es": "Al quedar una plaza libre, el candidato en reserva fue admitido."
+        }
+      ],
+      "note": "Opuesto: 繰り下げる (retrasar). Diferencia con 前倒し (Día 12): 前倒し = adelantar un plan/gasto entero."
+    },
+    {
+      "id": "d013-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "事後",
+      "reading": "じご",
+      "meaning": "después del hecho, a posteriori",
+      "example": "緊急の発注も、必ず事後にシステムへの入力をお願いいたします。",
+      "exampleEs": "También en pedidos urgentes, les rogamos que los introduzcan después en el sistema sin falta.",
+      "examples": [
+        {
+          "jp": "緊急時は事後報告でも構わない。",
+          "es": "En una urgencia, vale con informar a posteriori."
+        },
+        {
+          "jp": "事前の説明がなく、事後に知らされたことに不満が出た。",
+          "es": "Hubo quejas porque no se explicó antes y se informó después."
+        }
+      ],
+      "note": "Pareja: 事前 ↔ 事後. 事後承諾 = aprobación a posteriori."
+    },
+    {
+      "id": "d013-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "若年層",
+      "reading": "じゃくねんそう",
+      "meaning": "población joven, franja de los jóvenes",
+      "example": "日本の若年層の失業率は、諸外国に比べて低く抑えられてきた。",
+      "exampleEs": "La tasa de paro de los jóvenes en Japón se ha mantenido baja frente a otros países.",
+      "examples": [
+        {
+          "jp": "若年層の投票率の低さが課題となっている。",
+          "es": "La baja participación electoral de los jóvenes es un problema."
+        },
+        {
+          "jp": "若年層を取り込むため、SNSでの発信を強化した。",
+          "es": "Para atraer al público joven, reforzamos la presencia en redes."
+        }
+      ],
+      "note": "Serie: 若年層, 中高年層, 高齢層, 富裕層. 若年 suena a prensa/estadística."
+    },
+    {
+      "id": "d013-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜とは言い難い",
+      "reading": "とはいいがたい",
+      "meaning": "difícilmente puede decirse que… (veredicto negativo, cortés)",
+      "example": "現在の制度が、利用者の声を十分に反映しているとは言い難い。",
+      "exampleEs": "Difícilmente puede decirse que el sistema actual refleje lo suficiente la voz de los usuarios.",
+      "examples": [
+        {
+          "jp": "新サービスは、成功したとは言い難い。",
+          "es": "No puede decirse que el nuevo servicio haya tenido éxito."
+        },
+        {
+          "jp": "現行の発注フローは効率的とは言い難いため、見直しを提案いたします。",
+          "es": "Como el flujo de pedidos actual difícilmente puede considerarse eficiente, propongo revisarlo."
+        }
+      ],
+      "note": "接続: forma simple／sustantivo (だ)＋とは言い難い. Opinión del autor = NO. Más fuerte que 〜とは限らない (no siempre)."
+    },
+    {
+      "id": "d013-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜のも無理はない",
+      "reading": "のもむりはない",
+      "meaning": "es comprensible / lógico que… (concesión)",
+      "example": "忙しい現代人が要約サービスに頼るのも無理はない。しかし…",
+      "exampleEs": "Es comprensible que la gente ocupada recurra a resúmenes. Sin embargo…",
+      "examples": [
+        {
+          "jp": "あれだけ待たされたら、客が怒るのも無理はない。",
+          "es": "Después de hacerle esperar tanto, es lógico que el cliente se enfade."
+        },
+        {
+          "jp": "初めての冬に雪道で迷うのも無理はない。",
+          "es": "Es normal perderse en la nieve el primer invierno."
+        }
+      ],
+      "note": "接続: forma simple＋のも無理はない. En ensayos es concesión: la tesis va tras しかし／だが. Variantes: 〜のも当然だ, 〜のもうなずける."
+    },
+    {
+      "id": "d013-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "情報検索: ¿cómo no caer en la trampa (f) de las condiciones?",
+      "meaning": "Lee primero la pregunta y apunta las condiciones de la persona (nivel, día, dónde vive o trabaja). En el aviso rodea cada ※, ただし, 別途 y 以上. Si las opciones son cantidades, haz la suma completa antes de mirarlas.",
+      "note": "在住・在勤: basta con trabajar allí para el descuento."
+    },
+    {
+      "id": "d013-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "文の組み立て (★): ¿por dónde empiezo?",
+      "meaning": "Busca primero la pieza que solo puede ir en un sitio (la que conecta con lo de después del hueco, p. ej. まだしも antes de la coma, 足る antes de もの). Construye la cadena de atrás hacia delante y di la frase entera antes de marcar. Nunca respondas en menos de 25 s."
+    },
+    {
+      "id": "d013-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Semana 3: ¿en qué me concentro?",
+      "meaning": "Vocabulario: colocaciones en 用法 y 言い換え (trampa h, la más frecuente). Gramática: 接続 en ★ (trampa g). 読解: preguntas de causa tras 問題提起 y condiciones en 情報検索. La postura del autor ya va bien (9/9 desde el Día 10): mantén la rutina de verificación."
+    }
+  ]
+}
