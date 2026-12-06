@@ -1,0 +1,331 @@
+{
+  "day": 14,
+  "title": "Grammar I: いかん, とて, ものを, はおろか",
+  "cards": [
+    {
+      "id": "d014-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "万能",
+      "reading": "ばんのう",
+      "meaning": "omnipotente, que sirve para todo; infalible",
+      "example": "AIとて万能ではない。",
+      "exampleEs": "Ni siquiera la IA es omnipotente.",
+      "examples": [
+        {
+          "jp": "どんな制度も万能ではなく、運用次第で長所にも短所にもなる。",
+          "es": "Ningún sistema es infalible: según cómo se aplique, puede ser una ventaja o un inconveniente."
+        },
+        {
+          "jp": "この洗剤は万能だと宣伝されているが、油汚れには弱い。",
+          "es": "Anuncian este detergente como multiusos, pero no funciona bien con la grasa."
+        }
+      ],
+      "note": "Colocaciones: 万能ではない, 万能薬 (remedio universal), 〜を万能視する. En ensayos casi siempre aparece negado."
+    },
+    {
+      "id": "d014-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "是非",
+      "reading": "ぜひ",
+      "meaning": "lo acertado o no; la conveniencia de algo (pros y contras)",
+      "example": "導入の是非は、判断の過程をどこまで検証できるかいかんだ。",
+      "exampleEs": "La conveniencia de introducirlo depende de hasta qué punto se pueda verificar el proceso de decisión.",
+      "examples": [
+        {
+          "jp": "夜間営業の是非をめぐって、議論が続いている。",
+          "es": "Sigue el debate sobre si conviene o no abrir por la noche."
+        },
+        {
+          "jp": "住民投票で、原発再稼働の是非が問われた。",
+          "es": "En el referéndum se preguntó si era conveniente reactivar la central nuclear."
+        }
+      ],
+      "note": "Trampa: el mismo kanji que ぜひ (= sin falta, por favor). En prensa: 〜の是非を問う／〜の是非をめぐって."
+    },
+    {
+      "id": "d014-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "適性",
+      "reading": "てきせい",
+      "meaning": "aptitud, idoneidad",
+      "example": "人間の目では見落としがちな適性を拾い上げられる。",
+      "exampleEs": "Puede detectar aptitudes que al ojo humano se le suelen escapar.",
+      "examples": [
+        {
+          "jp": "採用の際は、経歴だけでなく接客への適性も見ている。",
+          "es": "Al contratar no solo miramos la trayectoria, sino también la aptitud para atender al cliente."
+        },
+        {
+          "jp": "適性検査の結果だけで配属を決めるのは乱暴だ。",
+          "es": "Decidir el destino de alguien solo por un test de aptitud es una barbaridad."
+        }
+      ],
+      "note": "Colocaciones: 適性がある／〜への適性, 適性を見極める, 適性検査. ≠ 適正 (adecuado, justo: 適正価格)."
+    },
+    {
+      "id": "d014-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "拾い上げる",
+      "reading": "ひろいあげる",
+      "meaning": "recoger, rescatar (opiniones o datos que pasan desapercibidos)",
+      "example": "現場の小さな声を拾い上げる仕組みが必要だ。",
+      "exampleEs": "Hace falta un sistema que recoja las pequeñas voces de primera línea.",
+      "examples": [
+        {
+          "jp": "アンケートの自由記述から、改善のヒントを拾い上げた。",
+          "es": "Rescatamos ideas de mejora de los comentarios libres de la encuesta."
+        },
+        {
+          "jp": "報道されにくい地方の課題を拾い上げるのも、記者の役目だ。",
+          "es": "También es tarea del periodista recoger los problemas regionales que rara vez salen en las noticias."
+        }
+      ],
+      "note": "Uso abstracto típico de ensayo: 声・意見・課題を拾い上げる."
+    },
+    {
+      "id": "d014-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "抱え込む",
+      "reading": "かかえこむ",
+      "meaning": "cargar uno solo con algo (problemas, trabajo, preocupaciones)",
+      "example": "どうして一人で抱え込んでしまったのだろう。",
+      "exampleEs": "¿Por qué cargó con todo él solo?",
+      "examples": [
+        {
+          "jp": "仕事を一人で抱え込まず、早めに周りに相談してほしい。",
+          "es": "No cargues tú solo con el trabajo; consulta pronto a los demás."
+        },
+        {
+          "jp": "在庫を抱え込んだまま年度末を迎えるのは避けたい。",
+          "es": "Queremos evitar llegar al cierre del ejercicio cargados de existencias."
+        }
+      ],
+      "note": "Colocaciones: 悩み・問題・仕事・在庫を抱え込む. Matiz negativo: no compartir, acumular."
+    },
+    {
+      "id": "d014-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "使いこなす",
+      "reading": "つかいこなす",
+      "meaning": "dominar una herramienta, sacarle todo el partido",
+      "example": "ベテラン社員でさえ使いこなせていない。",
+      "exampleEs": "Ni siquiera los veteranos lo dominan.",
+      "examples": [
+        {
+          "jp": "新しい会計ソフトを使いこなすまでに、一か月はかかった。",
+          "es": "Tardé al menos un mes en dominar el nuevo programa de contabilidad."
+        },
+        {
+          "jp": "道具を持っていることと、それを使いこなすことは別の話だ。",
+          "es": "Tener una herramienta y saber sacarle partido son cosas distintas."
+        }
+      ],
+      "note": "V連用形＋こなす = hacer algo con soltura (着こなす, 乗りこなす)."
+    },
+    {
+      "id": "d014-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "払い戻し",
+      "reading": "はらいもどし",
+      "meaning": "reembolso",
+      "example": "一度お支払いいただいたリフト券の払い戻しはいたしかねます。",
+      "exampleEs": "No podemos reembolsar el forfait una vez pagado.",
+      "examples": [
+        {
+          "jp": "悪天候で全リフトが運休した場合に限り、払い戻しに応じます。",
+          "es": "Solo atendemos reembolsos si todos los remontes se cierran por mal tiempo."
+        },
+        {
+          "jp": "払い戻しの手続きには、購入時の領収書が必要です。",
+          "es": "Para tramitar el reembolso se necesita el recibo de compra."
+        }
+      ],
+      "note": "Colocaciones: 払い戻しに応じる, 払い戻しを受ける, 払い戻す (verbo). Sinónimo formal: 返金."
+    },
+    {
+      "id": "d014-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "無断",
+      "reading": "むだん",
+      "meaning": "sin permiso, sin avisar",
+      "example": "理由のいかんを問わず、無断欠勤は認められない。",
+      "exampleEs": "Sea cual sea el motivo, no se permiten las ausencias sin aviso.",
+      "examples": [
+        {
+          "jp": "記事の無断転載を禁じます。",
+          "es": "Se prohíbe la reproducción del artículo sin autorización."
+        },
+        {
+          "jp": "会議室を無断で使ったことについて、総務から注意を受けた。",
+          "es": "Administración me llamó la atención por usar la sala de reuniones sin permiso."
+        }
+      ],
+      "note": "Compuestos: 無断欠勤, 無断転載, 無断駐車; 無断で〜する."
+    },
+    {
+      "id": "d014-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "大ごと",
+      "reading": "おおごと",
+      "meaning": "asunto grave (algo que empezó pequeño)",
+      "example": "直前まで放っておいたせいで大ごとになってしまった。",
+      "exampleEs": "Por dejarlo hasta el último momento se convirtió en un problema serio.",
+      "examples": [
+        {
+          "jp": "小さな行き違いが、取引先を巻き込む大ごとになった。",
+          "es": "Un pequeño malentendido se convirtió en un asunto serio que implicó al proveedor."
+        },
+        {
+          "jp": "大ごとにしたくないので、まずは担当者同士で話し合おう。",
+          "es": "No quiero que esto se convierta en algo grave, así que hablemos primero entre los responsables."
+        }
+      ],
+      "note": "Lectura: おおごと (no だいごと). También 大事 (おおごと). Colocaciones: 大ごとになる／大ごとにする."
+    },
+    {
+      "id": "d014-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "合否",
+      "reading": "ごうひ",
+      "meaning": "aprobado o suspenso; resultado de una selección",
+      "example": "合否は、面接の結果いかんで決まる。",
+      "exampleEs": "Aprobar o suspender depende del resultado de la entrevista.",
+      "examples": [
+        {
+          "jp": "試験の合否は、来月ウェブ上で発表される。",
+          "es": "El resultado del examen se publicará en la web el mes que viene."
+        },
+        {
+          "jp": "書類選考の合否をAIに判定させる企業もある。",
+          "es": "Hay empresas que dejan que la IA decida quién pasa la selección de currículums."
+        }
+      ],
+      "note": "Patrón 合＋否 como 賛否 (a favor o en contra), 可否 (si es posible), 是非."
+    },
+    {
+      "id": "d014-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜いかんで(は)／〜いかんにかかわらず",
+      "reading": "いかん",
+      "meaning": "depende de ~ / según ~ (posible caso negativo) / sea cual sea ~",
+      "example": "改革が成功するかどうかは、現場の理解をどこまで得られるかいかんだ。",
+      "exampleEs": "Que la reforma tenga éxito depende de hasta qué punto se logre la comprensión de quienes trabajan sobre el terreno.",
+      "examples": [
+        {
+          "jp": "天候のいかんによっては、リフトの運行を中止する場合がございます。",
+          "es": "Según las condiciones meteorológicas, puede que suspendamos el funcionamiento de los remontes."
+        },
+        {
+          "jp": "理由のいかんを問わず、一度お支払いいただいた料金の払い戻しはいたしかねます。",
+          "es": "Sea cual sea el motivo, no podemos devolver el importe una vez pagado."
+        }
+      ],
+      "note": "接続: N(の)＋いかん. Muy formal (avisos, contratos, editoriales) ≈ 次第／によって. いかんでは = según N, puede pasar algo excepcional; いかんにかかわらず／いかんによらず／いかんを問わず = da igual N. En 読解, la tesis es una condición: si la opción la pierde, trampa (f)."
+    },
+    {
+      "id": "d014-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜とて／〜たとて",
+      "reading": "とて",
+      "meaning": "incluso ~ (de quien se esperaría otra cosa) / aunque se haga, no sirve",
+      "example": "AIとて万能ではない。",
+      "exampleEs": "Ni siquiera la IA es omnipotente.",
+      "examples": [
+        {
+          "jp": "私とて、この決定に納得しているわけではない。",
+          "es": "Tampoco yo estoy convencido de esta decisión."
+        },
+        {
+          "jp": "今さら謝ったとて、失った信頼は戻らない。",
+          "es": "Aunque pida perdón ahora, la confianza perdida no volverá."
+        }
+      ],
+      "note": "接続: N＋とて; Vた＋とて (= たところで). Algo literario, cercano a といえども. La opinión del autor va después. 私とて = ni siquiera yo / yo también (≠ として)."
+    },
+    {
+      "id": "d014-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜ものを",
+      "reading": "ものを",
+      "meaning": "y eso que… / si hubiera…, (pero no): lamento o reproche",
+      "example": "少し立ち止まって考えれば防げたものを、現場は前例をなぞるだけだった。",
+      "exampleEs": "Con pararse a pensar un poco se habría evitado, pero en el lugar de trabajo solo se repitió lo de siempre.",
+      "examples": [
+        {
+          "jp": "一言相談してくれれば手伝ったものを。",
+          "es": "Si me lo hubieras consultado, te habría ayudado (y no lo hiciste)."
+        },
+        {
+          "jp": "素直に謝ればすぐに済むものを、彼は言い訳ばかりしている。",
+          "es": "Con disculparse sinceramente se acabaría enseguida, y sin embargo él no hace más que poner excusas."
+        }
+      ],
+      "note": "接続: forma simple (V・い形), な形＋な＋ものを; muy a menudo 〜ば／〜たら〜ものを. Opinión crítica del autor: lo de delante es lo que debería haberse hecho. ≠ ものの (aunque, neutro)."
+    },
+    {
+      "id": "d014-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "AはおろかBも／さえ／すら",
+      "reading": "はおろか",
+      "meaning": "no ya A, ni siquiera B",
+      "example": "地方では、専門医はおろか一般の診療所さえ減りつつある。",
+      "exampleEs": "En las zonas rurales están disminuyendo incluso las clínicas generales, no digamos los especialistas.",
+      "examples": [
+        {
+          "jp": "この村には、コンビニはおろか信号機すらない。",
+          "es": "En este pueblo no hay ni un semáforo, así que de una tienda 24 horas ni hablemos."
+        },
+        {
+          "jp": "繁忙期は、休日はおろか睡眠時間さえ削って働いた。",
+          "es": "En temporada alta trabajé recortando incluso horas de sueño, no ya días libres."
+        }
+      ],
+      "note": "接続: N＋はおろか, y detrás も／さえ／すら／まで. Contexto negativo o de sorpresa; para lo positivo, もとより. En 読解, la información fuerte es B."
+    },
+    {
+      "id": "d014-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "Veo 〜いかんだ／〜いかんによっては en la tesis. ¿Qué compruebo en las opciones?",
+      "meaning": "Que la opción conserve la condición («depende de…»). Si dice que algo es bueno o malo sin más, ha perdido la condición: trampa (f).",
+      "note": "Ejemplo: 導入の是非は〜いかんだ → la correcta dice «depende de si se puede verificar»."
+    },
+    {
+      "id": "d014-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "Un texto dice «Xとて〜ない». ¿Es la opinión del autor?",
+      "meaning": "Es una concesión que limita una creencia («hasta X tiene límites»). Igual que con といえども, la idea fuerte del autor viene después: busca 問題は〜 o la conclusión."
+    },
+    {
+      "id": "d014-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "¿Qué indica 〜ば〜ものを en un ensayo?",
+      "meaning": "Una crítica o lamento del autor: lo que va delante de ものを es lo que, según él, debería haberse hecho. Es opinión, no un hecho neutro.",
+      "note": "No confundir con ものの (= aunque)."
+    },
+    {
+      "id": "d014-t04",
+      "type": "tip",
+      "order": 53,
+      "front": "He fallado 顧みる dos veces en 用法. ¿Cómo lo fijo?",
+      "meaning": "顧みる va con el pasado o con algo que se descuida: 過去を顧みる, 家庭を顧みない, 危険を顧みず. Si puedes traducir por «teniendo en cuenta un dato», es 考慮する／踏まえる.",
+      "note": "Rutina en 用法: di la colocación antes de tocar; 4 segundos no bastan para leer cuatro frases."
+    }
+  ]
+}
