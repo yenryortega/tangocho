@@ -1,0 +1,239 @@
+{
+  "day": 15,
+  "title": "Vocab & kanji: how editorials judge, doubt and debate",
+  "cards": [
+    {
+      "id": "d015-v01", "type": "vocab", "order": 1,
+      "front": "妥当", "reading": "だとう",
+      "meaning": "adecuado, razonable, válido (un juicio, un precio, una medida)",
+      "example": "現時点では、この判断は妥当だと言えよう。",
+      "exampleEs": "Por ahora, se puede decir que esta decisión es razonable.",
+      "examples": [
+        {"jp": "見積もりの金額が妥当かどうか、相見積もりを取って確かめた。", "es": "Pedí presupuestos a varios proveedores para comprobar si el importe era razonable."},
+        {"jp": "その結論を導くのに、このデータを用いるのは妥当とは言い難い。", "es": "Difícilmente se puede decir que sea válido usar estos datos para llegar a esa conclusión."}
+      ],
+      "note": "Colocaciones: 妥当な判断／金額／措置, 妥当性を検証する. No sirve para cosas físicas («me queda bien» = ぴったり) ni para el esfuerzo (地道な努力)."
+    },
+    {
+      "id": "d015-v02", "type": "vocab", "order": 2,
+      "front": "容認", "reading": "ようにん",
+      "meaning": "admitir, tolerar (algo que en principio no debería aceptarse)",
+      "example": "一部の例外を容認すれば、規則そのものが形骸化しかねない。",
+      "exampleEs": "Si se tolera alguna excepción, la propia norma podría quedarse en papel mojado.",
+      "examples": [
+        {"jp": "政府は、外国人労働者の受け入れ拡大を容認する方針に転じた。", "es": "El Gobierno cambió de rumbo y pasó a admitir la ampliación de la acogida de trabajadores extranjeros."},
+        {"jp": "どんな理由があっても、暴力は容認できない。", "es": "Sea cual sea el motivo, la violencia es inadmisible."}
+      ],
+      "note": "Matiz: aceptar a regañadientes algo discutible. ≠ 認める (reconocer méritos: 努力が認められる). Muy frecuente en negativo: 容認できない／容認しがたい."
+    },
+    {
+      "id": "d015-v03", "type": "vocab", "order": 3,
+      "front": "黙認", "reading": "もくにん",
+      "meaning": "consentimiento tácito; hacer la vista gorda",
+      "example": "上司が長時間労働を黙認していたことが、問題を深刻にした。",
+      "exampleEs": "Que los jefes hicieran la vista gorda ante las jornadas larguísimas agravó el problema.",
+      "examples": [
+        {"jp": "駐車禁止の場所だが、地元の人の短時間の駐車は黙認されている。", "es": "Está prohibido aparcar ahí, pero se tolera tácitamente que la gente del lugar aparque un rato."},
+        {"jp": "不正を知りながら黙認するのは、加担するのと同じだ。", "es": "Conocer una irregularidad y callar es lo mismo que participar en ella."}
+      ],
+      "note": "黙 = callar: se tolera sin decir nada. 容認 puede ser explícito (una decisión oficial); 黙認 nunca lo es."
+    },
+    {
+      "id": "d015-v04", "type": "vocab", "order": 4,
+      "front": "鑑みる", "reading": "かんがみる",
+      "meaning": "a la luz de, teniendo en cuenta (una situación objetiva); formal",
+      "example": "昨今の物価上昇に鑑み、宿泊料金を改定いたします。",
+      "exampleEs": "En vista de la reciente subida de precios, revisaremos las tarifas de alojamiento.",
+      "examples": [
+        {"jp": "事態の重大さに鑑みて、会見を開くことになった。", "es": "Dada la gravedad de la situación, se decidió convocar una rueda de prensa."},
+        {"jp": "過去の事故例に鑑みれば、安全基準の見直しは避けられない。", "es": "A la luz de accidentes anteriores, la revisión de las normas de seguridad es inevitable."}
+      ],
+      "note": "Forma fija: Nに鑑み(て)／に鑑みれば. Trampa: 顧みる (mirar atrás, ocuparse de: 家庭を顧みない) y 省みる (examinarse uno mismo: 自らを省みる) usan を; 鑑みる usa に."
+    },
+    {
+      "id": "d015-v05", "type": "vocab", "order": 5,
+      "front": "吟味する", "reading": "ぎんみする",
+      "meaning": "examinar a fondo, escoger con cuidado",
+      "example": "誰も疑問を口にしないまま決まった計画は、十分に吟味されたとは言い難い。",
+      "exampleEs": "Un plan que se aprobó sin que nadie expresara dudas difícilmente puede considerarse bien examinado.",
+      "examples": [
+        {"jp": "当店では、産地を吟味した食材だけを使っています。", "es": "En nuestro restaurante solo usamos ingredientes de origen cuidadosamente seleccionado."},
+        {"jp": "契約書の条項を一つ一つ吟味してから署名した。", "es": "Firmé después de examinar una por una las cláusulas del contrato."}
+      ],
+      "note": "Lectura: ぎんみ (no きんみ). Colocaciones: 十分に吟味する, 吟味を重ねる, 素材を吟味する."
+    },
+    {
+      "id": "d015-v06", "type": "vocab", "order": 6,
+      "front": "懐疑的", "reading": "かいぎてき",
+      "meaning": "escéptico",
+      "example": "専門家の多くは、その計画の効果に懐疑的だ。",
+      "exampleEs": "Muchos expertos son escépticos sobre la eficacia de ese plan.",
+      "examples": [
+        {"jp": "当初は懐疑的だった社員も、成果を見て考えを改めた。", "es": "Incluso los empleados que al principio eran escépticos cambiaron de opinión al ver los resultados."},
+        {"jp": "AIが仕事を奪うという議論に対し、筆者は懐疑的な立場をとる。", "es": "Ante el debate de que la IA nos quitará el trabajo, el autor adopta una postura escéptica."}
+      ],
+      "note": "Nに懐疑的だ／懐疑的な見方・立場・目. En 読解, 筆者は〜に懐疑的だ = el autor duda de la idea citada (trampa e)."
+    },
+    {
+      "id": "d015-v07", "type": "vocab", "order": 7,
+      "front": "危惧", "reading": "きぐ",
+      "meaning": "temor, recelo (por algo que puede ir mal)",
+      "example": "地方の公共交通が維持できなくなることが危惧されている。",
+      "exampleEs": "Se teme que el transporte público en las regiones deje de poder mantenerse.",
+      "examples": [
+        {"jp": "人手不足で接客の質が落ちるのではないかと危惧している。", "es": "Me preocupa que, por falta de personal, baje la calidad de la atención al cliente."},
+        {"jp": "この鳥は絶滅危惧種に指定されている。", "es": "Esta ave está catalogada como especie en peligro de extinción."}
+      ],
+      "note": "〜が危惧される (prensa), 〜を危惧する, 絶滅危惧種. Más formal que 心配; parecido a 懸念 (Día 1) y 憂慮 (Día 7)."
+    },
+    {
+      "id": "d015-v08", "type": "vocab", "order": 8,
+      "front": "杞憂", "reading": "きゆう",
+      "meaning": "preocupación infundada",
+      "example": "雪不足でスキー場の開業が遅れるという心配は、杞憂に終わった。",
+      "exampleEs": "El miedo a que la estación de esquí abriera tarde por falta de nieve resultó infundado.",
+      "examples": [
+        {"jp": "新制度への懸念が杞憂であればよいのだが。", "es": "Ojalá la inquietud sobre el nuevo sistema resulte infundada."},
+        {"jp": "当初の不安は、ふたを開けてみれば杞憂にすぎなかった。", "es": "Cuando llegó el momento, la inquietud del principio resultó no ser más que una preocupación sin fundamento."}
+      ],
+      "note": "Casi siempre 杞憂に終わる／杞憂にすぎない／杞憂であればよい. Sinónimo coloquial: 取り越し苦労. Lectura: き・ゆう (dos sílabas), no きゅう."
+    },
+    {
+      "id": "d015-v09", "type": "vocab", "order": 9,
+      "front": "異を唱える", "reading": "いをとなえる",
+      "meaning": "objetar, oponerse públicamente",
+      "example": "新しい提案に対して、すぐに異を唱える人は後ろ向きだと見なされがちだ。",
+      "exampleEs": "A quien objeta enseguida a una nueva propuesta se le suele considerar negativo.",
+      "examples": [
+        {"jp": "会議で一人だけ、予算の配分に異を唱えた。", "es": "En la reunión, solo una persona se opuso al reparto del presupuesto."},
+        {"jp": "定説に異を唱える研究が、近年相次いで発表されている。", "es": "En los últimos años se han publicado uno tras otro estudios que cuestionan la teoría aceptada."}
+      ],
+      "note": "El sujeto es una persona o un estudio. 異論 = objeción (異論が出る／異論はない)."
+    },
+    {
+      "id": "d015-v10", "type": "vocab", "order": 10,
+      "front": "一蹴する", "reading": "いっしゅうする",
+      "meaning": "rechazar de plano, sin considerar",
+      "example": "社長は部下の提案を一蹴した。",
+      "exampleEs": "El presidente rechazó de plano la propuesta de su subordinado.",
+      "examples": [
+        {"jp": "求められるのは、異論を一蹴することではなく、議論の出発点にする姿勢だろう。", "es": "Lo que se necesita no es despachar las objeciones, sino tomarlas como punto de partida del debate."},
+        {"jp": "王者は挑戦者を一蹴し、三連覇を果たした。", "es": "El campeón se deshizo con facilidad del aspirante y logró su tercer título seguido."}
+      ],
+      "note": "Se usa en voz activa o pasiva (一蹴された), no con に: ×一蹴にされる. Matiz: despreciativo, sin escuchar."
+    },
+    {
+      "id": "d015-v11", "type": "vocab", "order": 11,
+      "front": "過小評価", "reading": "かしょうひょうか",
+      "meaning": "infravaloración, subestimar",
+      "example": "人手不足の影響を過小評価していたと言わざるを得ない。",
+      "exampleEs": "No queda más remedio que admitir que subestimamos el efecto de la falta de personal.",
+      "examples": [
+        {"jp": "地道な裏方の仕事は、とかく過小評価されがちだ。", "es": "El trabajo discreto entre bastidores suele infravalorarse."},
+        {"jp": "リスクを過大評価しても過小評価しても、判断を誤る。", "es": "Tanto si se sobrestima como si se subestima el riesgo, se decide mal."}
+      ],
+      "note": "Par: 過大評価 (sobrestimar). 過小 = demasiado pequeño; no confundir con 最小."
+    },
+    {
+      "id": "d015-v12", "type": "vocab", "order": 12,
+      "front": "安直", "reading": "あんちょく",
+      "meaning": "fácil y poco pensado, facilón (crítica)",
+      "example": "値下げで客を呼ぼうという安直な発想では、長続きしない。",
+      "exampleEs": "Con la idea facilona de atraer clientes bajando precios no se llega lejos.",
+      "examples": [
+        {"jp": "人気作の続編を安直に作るだけでは、ファンは離れていく。", "es": "Si solo se hacen secuelas fáciles de una obra de éxito, los fans se van."},
+        {"jp": "問題の原因を個人の努力不足に求めるのは、安直にすぎる。", "es": "Atribuir la causa del problema a la falta de esfuerzo individual es demasiado simplista."}
+      ],
+      "note": "≈ 安易 (Día 8), pero 安直 critica más la falta de esfuerzo o de originalidad (安直な発想／ネーミング). 安易 = tomarse algo a la ligera (安易に信じる)."
+    },
+    {
+      "id": "d015-v13", "type": "vocab", "order": 13,
+      "front": "一石を投じる", "reading": "いっせきをとうじる",
+      "meaning": "plantear una cuestión, sacudir un debate (con una propuesta o acción)",
+      "example": "その論文は、従来の教育観に一石を投じた。",
+      "exampleEs": "Ese artículo puso en cuestión la visión tradicional de la educación.",
+      "examples": [
+        {"jp": "若手社員の提案が、前例踏襲の社内に一石を投じた。", "es": "La propuesta de un empleado joven sacudió una empresa acostumbrada a repetir lo de siempre."},
+        {"jp": "この判決は、働き方をめぐる議論に一石を投じるものとなった。", "es": "Esta sentencia abrió un nuevo debate sobre las formas de trabajar."}
+      ],
+      "note": "Valoración neutra o positiva: abrir un debate necesario. ≠ 物議を醸す (escándalo, valoración negativa)."
+    },
+    {
+      "id": "d015-v14", "type": "vocab", "order": 14,
+      "front": "物議を醸す", "reading": "ぶつぎをかもす",
+      "meaning": "levantar polémica, causar revuelo (negativo)",
+      "example": "SNSでの不用意な発言が物議を醸し、大臣は釈明に追われた。",
+      "exampleEs": "Una declaración imprudente en redes levantó polémica y el ministro tuvo que dar explicaciones.",
+      "examples": [
+        {"jp": "入山料の導入は、地元でも物議を醸している。", "es": "La introducción de una tasa de acceso a la montaña está generando polémica incluso en la zona."},
+        {"jp": "物議を醸した広告は、わずか三日で取り下げられた。", "es": "El anuncio que levantó polémica fue retirado en solo tres días."}
+      ],
+      "note": "醸す (かもす) = fermentar, crear una atmósfera (雰囲気を醸し出す). Sujeto típico: 発言・広告・決定."
+    },
+    {
+      "id": "d015-v15", "type": "vocab", "order": 15,
+      "front": "妥協", "reading": "だきょう",
+      "meaning": "transigir, ceder; compromiso (a veces negativo: conformarse)",
+      "example": "双方が少しずつ妥協し、ようやく納期が決まった。",
+      "exampleEs": "Ambas partes cedieron un poco y por fin se fijó el plazo de entrega.",
+      "examples": [
+        {"jp": "品質に関しては、一切妥協しない。", "es": "En cuanto a la calidad, no hacemos ninguna concesión."},
+        {"jp": "妥協の産物である法案は、どの立場からも不満が出た。", "es": "El proyecto de ley, fruto de un compromiso, generó quejas desde todas las posturas."}
+      ],
+      "note": "妥協案, 妥協点を探る, 妥協を許さない. Se cede algo propio. 折衷 combina dos cosas; no implica ceder."
+    },
+    {
+      "id": "d015-v16", "type": "vocab", "order": 16,
+      "front": "折衷", "reading": "せっちゅう",
+      "meaning": "combinación de dos estilos o ideas, término medio",
+      "example": "この旅館の内装は、伝統的な和室と洋風の家具を組み合わせた和洋折衷のスタイルだ。",
+      "exampleEs": "El interior de este ryokan es de estilo mixto japonés-occidental, que combina tatamis tradicionales con muebles occidentales.",
+      "examples": [
+        {"jp": "両案の長所を取り入れた折衷案が示された。", "es": "Se presentó una propuesta intermedia que recogía los puntos fuertes de ambos planes."},
+        {"jp": "和洋折衷の朝食が、海外からの客に好評だ。", "es": "El desayuno mixto japonés-occidental tiene muy buena acogida entre los clientes extranjeros."}
+      ],
+      "note": "Colocación fija: 和洋折衷, 折衷案. Lectura: せっ・ちゅう (衷 = ちゅう, como 衷心)."
+    },
+    {
+      "id": "d015-v17", "type": "vocab", "order": 17,
+      "front": "骨抜き", "reading": "ほねぬき",
+      "meaning": "desvirtuado, vaciado de contenido (una ley, un plan)",
+      "example": "規制案は業界の強い反発を受けて何度も修正され、最終的には骨抜きにされてしまった。",
+      "exampleEs": "El proyecto de regulación se modificó una y otra vez por la fuerte oposición del sector y al final quedó vaciado de contenido.",
+      "examples": [
+        {"jp": "罰則のない規則は、骨抜きも同然だ。", "es": "Una norma sin sanciones está prácticamente desvirtuada."},
+        {"jp": "改革が骨抜きにならないよう、進み具合を外部の目で検証すべきだ。", "es": "Para que la reforma no se desvirtúe, habría que verificar sus avances con una mirada externa."}
+      ],
+      "note": "骨抜きにする／骨抜きにされる／骨抜きになる. Literal: quitar las espinas al pescado. Muy de prensa política."
+    },
+    {
+      "id": "d015-v18", "type": "vocab", "order": 18,
+      "front": "根底", "reading": "こんてい",
+      "meaning": "fondo, raíz, base profunda (de una idea o problema)",
+      "example": "この問題の根底には、失敗を許さない組織の空気がある。",
+      "exampleEs": "En el fondo de este problema está un ambiente organizativo que no perdona los errores.",
+      "examples": [
+        {"jp": "その発見は、従来の理論を根底から覆すものだった。", "es": "Ese descubrimiento echaba por tierra de raíz la teoría tradicional."},
+        {"jp": "おもてなしの根底にあるのは、相手を思いやる気持ちだ。", "es": "Lo que hay en el fondo de la hospitalidad japonesa es la consideración hacia el otro."}
+      ],
+      "note": "Nの根底にある, 根底から覆す／揺るがす. En 読解, 〜の根底には〜がある suele señalar la causa real según el autor."
+    },
+    {
+      "id": "d015-t01", "type": "tip", "order": 50,
+      "front": "¿Cómo atacar una pregunta de 用法 sin caer en la trampa (h)?",
+      "meaning": "Lee las 4 frases enteras. Para la que elijas, di su colocación típica (鑑みる→に鑑み, 一蹴→提案を一蹴する). Si en otra frase la palabra se puede sustituir por un verbo más corriente (確認, 認める, 振り返る), esa es la trampa.",
+      "note": "Las trampas de 用法 usan la palabra con el sentido de otra parecida en kanji o en traducción."
+    },
+    {
+      "id": "d015-t02", "type": "tip", "order": 51,
+      "front": "顧みる, 省みる y 鑑みる: ¿cómo no confundirlos?",
+      "meaning": "顧みる = mirar atrás u ocuparse de algo (過去を顧みる, 家庭を顧みない). 省みる = examinarse uno mismo (自らを省みる). 鑑みる = a la luz de una situación, con に (状況に鑑み).",
+      "note": "Partícula: を para los dos primeros, に para 鑑みる."
+    },
+    {
+      "id": "d015-t03", "type": "tip", "order": 52,
+      "front": "¿Qué palabras de hoy revelan la postura del autor en un 読解?",
+      "meaning": "Crítica: 安直, 骨抜き, 物議を醸す, 一蹴する. Duda: 懐疑的, 危惧. Aprobación: 妥当, 一石を投じる. Si la opción usa una valoración contraria a esa palabra, es la trampa (c)."
+    }
+  ]
+}
