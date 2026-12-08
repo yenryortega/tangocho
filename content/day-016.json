@@ -1,0 +1,220 @@
+{
+  "day": 16,
+  "title": "Reading I: underlined phrases, metaphors and reasons",
+  "cards": [
+    {
+      "id": "d016-v01", "type": "vocab", "order": 1,
+      "front": "言い回し", "reading": "いいまわし",
+      "meaning": "giro, expresión, manera de decir algo",
+      "example": "新しい言い回しが生まれ、古い言い回しが消えていくのは自然なことだ。",
+      "exampleEs": "Es natural que nazcan giros nuevos y desaparezcan los antiguos.",
+      "examples": [
+        {"jp": "お客様への返信では、角の立たない言い回しを選ぶようにしている。", "es": "En las respuestas a los clientes procuro elegir expresiones que no suenen bruscas."},
+        {"jp": "回りくどい言い回しを避け、結論から書くべきだ。", "es": "Hay que evitar los rodeos y escribir empezando por la conclusión."}
+      ],
+      "note": "Colocaciones: 言い回しを工夫する, 独特の言い回し, 回りくどい言い回し. ≈ 表現, pero más centrado en la forma concreta de las palabras."
+    },
+    {
+      "id": "d016-v02", "type": "vocab", "order": 2,
+      "front": "筋違い", "reading": "すじちがい",
+      "meaning": "fuera de lugar, injusto, dirigido a quien no corresponde",
+      "example": "若者だけに責任を求めるのは筋違いである。",
+      "exampleEs": "Exigir responsabilidades solo a los jóvenes está fuera de lugar.",
+      "examples": [
+        {"jp": "納期の遅れを現場のスタッフに責めるのは筋違いだ。", "es": "Culpar al personal de planta del retraso en la entrega es injusto: no les corresponde."},
+        {"jp": "私に文句を言うのは筋違いだと分かっていても、言わずにはいられなかったのだろう。", "es": "Aunque sabía que quejarse a mí no tenía sentido, seguramente no pudo evitarlo."}
+      ],
+      "note": "Señal clara de la postura del autor: 〜のは筋違いだ = «no es a X a quien hay que culpar/pedir». La opción que culpa a X es trampa (e)."
+    },
+    {
+      "id": "d016-v03", "type": "vocab", "order": 3,
+      "front": "置き去り", "reading": "おきざり",
+      "meaning": "dejar atrás, abandonar (a alguien que no puede seguir)",
+      "example": "難解なカタカナ語が、多くの人を置き去りにしている。",
+      "exampleEs": "Los extranjerismos difíciles están dejando atrás a mucha gente.",
+      "examples": [
+        {"jp": "効率ばかりを追う改革は、現場の声を置き去りにしかねない。", "es": "Una reforma que solo persigue la eficiencia puede acabar dejando de lado la voz de quienes trabajan sobre el terreno."},
+        {"jp": "デジタル化の陰で、高齢者が置き去りにされているという指摘がある。", "es": "Se señala que, a la sombra de la digitalización, las personas mayores se están quedando atrás."}
+      ],
+      "note": "Siempre 〜を置き去りにする／置き去りにされる. Valoración negativa: el autor lo critica."
+    },
+    {
+      "id": "d016-v04", "type": "vocab", "order": 4,
+      "front": "締め出す", "reading": "しめだす",
+      "meaning": "dejar fuera, excluir",
+      "example": "仲間内の言葉が増えれば、外側にいる人々は会話から締め出されてしまう。",
+      "exampleEs": "Si aumentan las palabras que solo entiende el grupo, quienes están fuera quedan excluidos de la conversación.",
+      "examples": [
+        {"jp": "鍵を持たずに出て、部屋から締め出されてしまった。", "es": "Salí sin llave y me quedé fuera de la habitación."},
+        {"jp": "規制の強化によって、中小の業者が市場から締め出されるおそれがある。", "es": "Con el endurecimiento de la regulación, los pequeños proveedores podrían quedar excluidos del mercado."}
+      ],
+      "note": "〜から締め出す／締め出される. Sentido físico (quedarse fuera) y figurado (excluir de un mercado o grupo)."
+    },
+    {
+      "id": "d016-v05", "type": "vocab", "order": 5,
+      "front": "裁く", "reading": "さばく",
+      "meaning": "juzgar (emitir un veredicto sobre otro)",
+      "example": "求められているのは、他人の言葉を裁くことではない。",
+      "exampleEs": "Lo que se necesita no es juzgar las palabras de los demás.",
+      "examples": [
+        {"jp": "人を裁く前に、自分の行いを省みるべきだ。", "es": "Antes de juzgar a otros, uno debería examinar su propia conducta."},
+        {"jp": "この事件は、来月から裁判員によって裁かれる。", "es": "Este caso será juzgado por jueces legos a partir del mes que viene."}
+      ],
+      "note": "Trampa de lectura (i): 裁く＝さばく, pero 裁判＝さいばん. No confundir con 捌く (さばく: despachar, manejar mercancía o pescado)."
+    },
+    {
+      "id": "d016-v06", "type": "vocab", "order": 6,
+      "front": "難解", "reading": "なんかい",
+      "meaning": "difícil de entender, abstruso",
+      "example": "役所の文書には、難解な言葉が並んでいることが多い。",
+      "exampleEs": "En los documentos de la administración suelen abundar las palabras difíciles de entender.",
+      "examples": [
+        {"jp": "難解な専門用語を噛み砕いて説明するのが、彼の得意とするところだ。", "es": "Explicar de forma sencilla términos técnicos complicados es su especialidad."},
+        {"jp": "その哲学書は難解で、一ページ読むのに十分以上かかった。", "es": "Ese libro de filosofía era tan abstruso que tardé más de diez minutos en leer una página."}
+      ],
+      "note": "Para textos, teorías y términos (難解な文章／理論／用語). Para una tarea se dice 困難／難しい, no ×難解な作業."
+    },
+    {
+      "id": "d016-v07", "type": "vocab", "order": 7,
+      "front": "思い込む", "reading": "おもいこむ",
+      "meaning": "dar por hecho, convencerse (sin fundamento)",
+      "example": "自分の言葉は誰にでも通じると思い込んでいる人は少なくない。",
+      "exampleEs": "No son pocos los que dan por hecho que sus palabras las entiende cualquiera.",
+      "examples": [
+        {"jp": "請求書はもう処理済みだと思い込んでいて、支払いが遅れてしまった。", "es": "Daba por hecho que la factura ya estaba tramitada y el pago se retrasó."},
+        {"jp": "思い込みを捨てて、データを一から見直す必要がある。", "es": "Hay que abandonar las ideas preconcebidas y revisar los datos desde cero."}
+      ],
+      "note": "Sustantivo: 思い込み (idea preconcebida). En 読解, 〜と思い込んでいる marca una creencia que el autor considera errónea."
+    },
+    {
+      "id": "d016-v08", "type": "vocab", "order": 8,
+      "front": "随筆", "reading": "ずいひつ",
+      "meaning": "ensayo libre, prosa de reflexión personal",
+      "example": "千年前の随筆にさえ、若者の言葉を嘆く記述があるという。",
+      "exampleEs": "Dicen que hasta en ensayos de hace mil años hay pasajes que lamentan el lenguaje de los jóvenes.",
+      "examples": [
+        {"jp": "『枕草子』は、日本を代表する随筆の一つだ。", "es": "«El libro de la almohada» es uno de los ensayos más representativos de Japón."},
+        {"jp": "彼の随筆には、北海道の冬の暮らしが生き生きと描かれている。", "es": "En sus ensayos se describe con viveza la vida en el invierno de Hokkaido."}
+      ],
+      "note": "≈ エッセイ. Lectura (i): ずいひつ, no ×ずいぴつ."
+    },
+    {
+      "id": "d016-v09", "type": "vocab", "order": 9,
+      "front": "駆け込み", "reading": "かけこみ",
+      "meaning": "a última hora, a toda prisa antes de un plazo",
+      "example": "年度末になると、予算を使い切るための駆け込み発注が増える。",
+      "exampleEs": "Al final del año fiscal aumentan los pedidos de última hora para agotar el presupuesto.",
+      "examples": [
+        {"jp": "値上げ前の駆け込み需要で、一時的に売上が伸びた。", "es": "Con la demanda de última hora antes de la subida de precios, las ventas crecieron temporalmente."},
+        {"jp": "駆け込み乗車は大変危険ですので、おやめください。", "es": "Subir corriendo al tren en el último momento es muy peligroso; por favor, absténganse."}
+      ],
+      "note": "Colocaciones de prensa: 駆け込み需要, 駆け込み発注, 駆け込み乗車. Verbo: 駆け込む (entrar corriendo)."
+    },
+    {
+      "id": "d016-v10", "type": "vocab", "order": 10,
+      "front": "減額", "reading": "げんがく",
+      "meaning": "reducción de una cantidad de dinero",
+      "example": "予算を余らせれば、翌年度に減額される仕組みになっている。",
+      "exampleEs": "El sistema es tal que, si sobra presupuesto, se reduce al año siguiente.",
+      "examples": [
+        {"jp": "業績の悪化を受けて、冬のボーナスが減額された。", "es": "Por el empeoramiento de los resultados, se redujo la paga extra de invierno."},
+        {"jp": "納品の遅れを理由に、請求額の減額を求めた。", "es": "Pedimos una reducción del importe facturado alegando el retraso en la entrega."}
+      ],
+      "note": "Par: 減額 ↔ 増額. Para cantidades de dinero (予算・給与・請求額); para personal se usa 削減／減員."
+    },
+    {
+      "id": "d016-v11", "type": "vocab", "order": 11,
+      "front": "合理的", "reading": "ごうりてき",
+      "meaning": "racional, lógico; eficiente",
+      "example": "予算を使い切ろうとするのは、組織の一員としてはむしろ合理的な判断とも言える。",
+      "exampleEs": "Intentar agotar el presupuesto puede considerarse, para un miembro de la organización, incluso una decisión racional.",
+      "examples": [
+        {"jp": "発注をまとめれば送料が減るので、そのほうが合理的だ。", "es": "Agrupar los pedidos reduce los portes, así que es más lógico."},
+        {"jp": "非合理的に見える慣行にも、それなりの理由があることが多い。", "es": "Muchas veces, incluso las costumbres que parecen irracionales tienen su razón de ser."}
+      ],
+      "note": "Contrario: 非合理的／不合理. 合理化 = racionalizar (a menudo eufemismo de recortes)."
+    },
+    {
+      "id": "d016-v12", "type": "vocab", "order": 12,
+      "front": "強いる", "reading": "しいる",
+      "meaning": "obligar, imponer (algo duro o no deseado)",
+      "example": "必要なのは制度を整えることであって、現場に我慢を強いることではない。",
+      "exampleEs": "Lo necesario es arreglar el sistema, no imponer sacrificios a quienes trabajan sobre el terreno.",
+      "examples": [
+        {"jp": "人手不足のため、スタッフに長時間労働を強いる結果になった。", "es": "Por la falta de personal, se acabó obligando a la plantilla a jornadas larguísimas."},
+        {"jp": "住民は、長期にわたる避難生活を強いられている。", "es": "Los vecinos se ven obligados a vivir evacuados durante mucho tiempo."}
+      ],
+      "note": "Lectura (i): しいる (no ×つよいる). Pasiva frecuente en prensa: 〜を強いられる (≈ 余儀なくされる)."
+    },
+    {
+      "id": "d016-g01", "type": "grammar", "order": 20,
+      "front": "いわば",
+      "reading": "いわば",
+      "meaning": "por así decirlo, digamos que (introduce una metáfora o un resumen)",
+      "example": "言葉は、いわば川のようなものだ。",
+      "exampleEs": "El lenguaje es, por así decirlo, como un río.",
+      "examples": [
+        {"jp": "この町にとって雪は、いわば天から降ってくる資源だ。", "es": "Para este pueblo la nieve es, digamos, un recurso que cae del cielo."},
+        {"jp": "購買部は、いわばホテルの台所事情を一番よく知る部署である。", "es": "El departamento de compras es, por así decirlo, el que mejor conoce las interioridades económicas del hotel."}
+      ],
+      "note": "Adverbio al inicio o en medio de la frase; suele ir con 〜のようなものだ／〜と言える. En 読解: tras いわば viene una metáfora, y la pregunta del 下線部 te pide traducirla a lo literal."
+    },
+    {
+      "id": "d016-g02", "type": "grammar", "order": 21,
+      "front": "というのも〜からだ",
+      "reading": "というのも〜からだ",
+      "meaning": "y es que…, porque… (da la razón de lo que se acaba de decir)",
+      "example": "問題は変化そのものではない。というのも、言葉の役割は理解を共有することにあるからだ。",
+      "exampleEs": "El problema no es el cambio en sí. Y es que la función del lenguaje es compartir la comprensión.",
+      "examples": [
+        {"jp": "この案には賛成できない。というのも、費用に見合う効果が期待できないからだ。", "es": "No puedo apoyar esta propuesta, porque no se puede esperar un efecto que compense el coste."},
+        {"jp": "今年は仕入れ先を変えなかった。というのも、昨年の品質トラブルがすぐに解決したからだ。", "es": "Este año no cambiamos de proveedor. Y es que el problema de calidad del año pasado se resolvió enseguida."}
+      ],
+      "note": "Va al inicio de la frase SIGUIENTE a la afirmación; cierra con 〜からだ／〜ためだ. En una pregunta なぜか sobre un 下線部, busca というのも o 〜のは〜からだ justo después."
+    },
+    {
+      "id": "d016-g03", "type": "grammar", "order": 22,
+      "front": "〜ように思われる／〜ように思えてならない",
+      "reading": "〜ようにおもわれる／〜ようにおもえてならない",
+      "meaning": "parece que…, no puedo dejar de pensar que… (opinión del autor, suavizada)",
+      "example": "それこそが問題の根底にあるように思われてならない。",
+      "exampleEs": "No puedo dejar de pensar que eso precisamente está en la raíz del problema.",
+      "examples": [
+        {"jp": "現場に我慢を強いるやり方には、限界があるように思われる。", "es": "Me parece que la manera de imponer sacrificios al personal tiene sus límites."},
+        {"jp": "便利になるほど、人と話す機会が減っているように思えてならない。", "es": "No puedo evitar pensar que, cuanto más cómodo se vuelve todo, menos ocasiones tenemos de hablar con la gente."}
+      ],
+      "note": "接続:普通形 + ように思われる. てならない = sentimiento que no se puede contener (思えて／気がして／心配でならない). Igual que 〜のではないか: parece prudente, pero es la OPINIÓN del autor."
+    },
+    {
+      "id": "d016-g04", "type": "grammar", "order": 23,
+      "front": "それこそ（が）",
+      "reading": "それこそ",
+      "meaning": "eso precisamente, justo eso (señala el punto clave)",
+      "example": "自分の言葉は通じると思い込んでいるとすれば、それこそが問題だ。",
+      "exampleEs": "Si uno da por hecho que sus palabras se entienden, justo eso es el problema.",
+      "examples": [
+        {"jp": "失敗を隠すことこそ、組織にとって最大のリスクだ。", "es": "Ocultar los errores es precisamente el mayor riesgo para una organización."},
+        {"jp": "誰も反対しないなら、それこそ危うい。", "es": "Si nadie se opone, eso sí que es peligroso."}
+      ],
+      "note": "Nこそ／それこそ = énfasis exclusivo. En 読解, lo que va con こそ suele ser la respuesta a «¿qué considera el autor el problema?»."
+    },
+    {
+      "id": "d016-t01", "type": "tip", "order": 50,
+      "front": "Pregunta «〜とあるが、どういうことか» sobre un 下線部: ¿dónde busco?",
+      "meaning": "En la frase anterior y la siguiente: el autor casi siempre explica su propia frase con otras palabras (つまり, いわば, 言い換えれば). La opción correcta es esa explicación parafraseada, no las palabras del subrayado.",
+      "note": "Si el 下線部 es una metáfora (いわば〜のようなものだ), la opción correcta la traduce a lo literal; las que repiten la imagen suelen ser trampa (b) o (d)."
+    },
+    {
+      "id": "d016-t02", "type": "tip", "order": 51,
+      "front": "Pregunta «なぜか» o «何が問題か» sobre un 下線部: ¿qué señales busco?",
+      "meaning": "Razón: というのも〜からだ, 〜のは〜からだ, 〜ため. Problema: それこそ, 問題は〜ではなく〜だ, 〜のは筋違いだ. Señala la frase exacta antes de elegir.",
+      "note": "Si una opción menciona un ejemplo concreto del texto (役所のカタカナ語) pero no la idea general, es trampa (b)."
+    },
+    {
+      "id": "d016-t03", "type": "tip", "order": 52,
+      "front": "Mi trampa más frecuente es (g) en los ★. ¿Qué hago?",
+      "meaning": "Construye los bloques fijos antes de pensar en el orden: 〜ば＋resultado＋ものを, A ならまだしも B, V＋に足る＋N. Escribe la frase entera y léela antes de marcar la ★.",
+      "note": "Los 4 fallos (g) de las dos últimas semanas fueron todos ★ con esos patrones."
+    }
+  ]
+}
