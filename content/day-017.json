@@ -1,0 +1,406 @@
+{
+  "day": 17,
+  "title": "Grammar II: てやまない, まじき, ないものか, べくもない",
+  "cards": [
+    {
+      "id": "d017-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "心配り",
+      "reading": "こころくばり",
+      "meaning": "atención, consideración hacia los demás",
+      "example": "こうした細やかな心配りは、確かに誇るべき文化である。",
+      "exampleEs": "Esta atención minuciosa es, sin duda, una cultura de la que enorgullecerse.",
+      "examples": [
+        {
+          "jp": "お客様の好みを覚えておくといった心配りが、リピーターを生む。",
+          "es": "Detalles como recordar los gustos del cliente son los que crean clientes que repiten."
+        },
+        {
+          "jp": "制度を変えるだけでなく、現場で働く人への心配りも欠かせない。",
+          "es": "No basta con cambiar el sistema: también es imprescindible tener consideración con quienes trabajan sobre el terreno."
+        }
+      ],
+      "note": "Colocaciones: 細やかな心配り, 心配りが行き届く. ≈ 気配り; 心配り suena más cálido y escrito."
+    },
+    {
+      "id": "d017-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "慢性的",
+      "reading": "まんせいてき",
+      "meaning": "crónico, persistente",
+      "example": "観光地では、慢性的な人手不足が続いている。",
+      "exampleEs": "En las zonas turísticas sigue habiendo una falta crónica de personal.",
+      "examples": [
+        {
+          "jp": "慢性的な赤字を抱える路線は、廃止の議論が避けられない。",
+          "es": "En las líneas con déficit crónico es inevitable debatir su cierre."
+        },
+        {
+          "jp": "忙しい時期の残業が、いつの間にか慢性的なものになっていた。",
+          "es": "Las horas extra de la temporada alta se habían vuelto crónicas sin darnos cuenta."
+        }
+      ],
+      "note": "Contrario: 一時的. Colocaciones típicas de prensa: 慢性的な人手不足／赤字／渋滞."
+    },
+    {
+      "id": "d017-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "率直",
+      "reading": "そっちょく",
+      "meaning": "franco, directo, sincero",
+      "example": "提供する側が、客に率直に伝える必要がある。",
+      "exampleEs": "Quien ofrece el servicio necesita decírselo francamente al cliente.",
+      "examples": [
+        {
+          "jp": "率直に申し上げて、この見積もりでは承認が難しいと思います。",
+          "es": "Hablando con franqueza, creo que con este presupuesto será difícil obtener la aprobación."
+        },
+        {
+          "jp": "会議では、立場にかかわらず率直な意見交換が求められる。",
+          "es": "En la reunión se pide un intercambio franco de opiniones, sea cual sea la posición de cada uno."
+        }
+      ],
+      "note": "率直に言って／率直に申し上げて (keigo) abren una crítica suave. Lectura: そっちょく, no りつちょく."
+    },
+    {
+      "id": "d017-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "取り次ぎ",
+      "reading": "とりつぎ",
+      "meaning": "pasar (una llamada, un mensaje), intermediación",
+      "example": "入社当初は、電話の取り次ぎさえ満足にできなかった。",
+      "exampleEs": "Al entrar en la empresa, ni siquiera sabía pasar bien una llamada.",
+      "examples": [
+        {
+          "jp": "お電話のお取り次ぎをいたしますので、少々お待ちください。",
+          "es": "Le paso la llamada; espere un momento, por favor."
+        },
+        {
+          "jp": "代理店による取り次ぎを廃止し、直接取引に切り替えた。",
+          "es": "Eliminamos la intermediación de la agencia y pasamos a tratar directamente."
+        }
+      ],
+      "note": "Verbo: 取り次ぐ (電話を取り次ぐ). En keigo: お取り次ぎいたします."
+    },
+    {
+      "id": "d017-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "教訓",
+      "reading": "きょうくん",
+      "meaning": "lección, enseñanza (de una experiencia)",
+      "example": "失敗から得た教訓を、組織の財産として蓄える。",
+      "exampleEs": "Acumular como patrimonio de la organización las lecciones aprendidas de los errores.",
+      "examples": [
+        {
+          "jp": "震災の教訓を生かし、防災計画が全面的に見直された。",
+          "es": "Aprovechando las lecciones del terremoto, se revisó por completo el plan de prevención."
+        },
+        {
+          "jp": "あの納期遅れは、二社以上から見積もりを取るべきだという教訓になった。",
+          "es": "Aquel retraso en la entrega nos enseñó que hay que pedir presupuesto a más de una empresa."
+        }
+      ],
+      "note": "Colocaciones: 教訓を得る／生かす／残す, 〜を教訓に(して)."
+    },
+    {
+      "id": "d017-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "蓄える",
+      "reading": "たくわえる",
+      "meaning": "acumular, almacenar, ahorrar",
+      "example": "経験を知識として蓄えることが、組織の力になる。",
+      "exampleEs": "Acumular la experiencia como conocimiento se convierte en fuerza para la organización.",
+      "examples": [
+        {
+          "jp": "冬に備えて、燃料を十分に蓄えておく必要がある。",
+          "es": "Para prepararse para el invierno hay que almacenar suficiente combustible."
+        },
+        {
+          "jp": "若いうちに力を蓄えておけば、いざという時に慌てずに済む。",
+          "es": "Si acumulas capacidades mientras eres joven, no tendrás que agobiarte cuando llegue el momento."
+        }
+      ],
+      "note": "Sustantivo: 蓄え (ahorros). ≈ 貯める, pero 蓄える es más formal y sirve para cosas abstractas (知識・力)."
+    },
+    {
+      "id": "d017-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "根付く",
+      "reading": "ねづく",
+      "meaning": "arraigar, echar raíces (una costumbre, una cultura)",
+      "example": "そうした文化が根付くことを願ってやまない。",
+      "exampleEs": "Deseo de corazón que esa cultura arraigue.",
+      "examples": [
+        {
+          "jp": "在宅勤務は、一時的な対策ではなく働き方として根付きつつある。",
+          "es": "El teletrabajo está arraigando como forma de trabajar, no como medida temporal."
+        },
+        {
+          "jp": "地域に根付いた祭りを、観光のためだけに変えるべきではない。",
+          "es": "No se debe cambiar solo por el turismo una fiesta arraigada en la comunidad."
+        }
+      ],
+      "note": "Colocación: 〜が社会に／地域に根付く. Transitivo: 根付かせる."
+    },
+    {
+      "id": "d017-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "損失",
+      "reading": "そんしつ",
+      "meaning": "pérdida (económica o de valor)",
+      "example": "同じ失敗が繰り返されれば、組織にとってこれほどの損失はない。",
+      "exampleEs": "Si se repite el mismo error, no hay mayor pérdida para la organización.",
+      "examples": [
+        {
+          "jp": "為替の変動により、多額の損失が生じた。",
+          "es": "Por las fluctuaciones del tipo de cambio se produjo una gran pérdida."
+        },
+        {
+          "jp": "経験豊富な社員が辞めることは、数字には表れない損失だ。",
+          "es": "Que se vaya un empleado con experiencia es una pérdida que no aparece en las cifras."
+        }
+      ],
+      "note": "Colocaciones: 損失が生じる／損失を被る(こうむる)／損失を出す. Contrario: 利益."
+    },
+    {
+      "id": "d017-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "頭を抱える",
+      "reading": "あたまをかかえる",
+      "meaning": "no saber qué hacer, estar muy preocupado",
+      "example": "寮の不足に、総支配人は頭を抱えている。",
+      "exampleEs": "El director general no sabe qué hacer con la falta de residencias para el personal.",
+      "examples": [
+        {
+          "jp": "原材料の高騰に、多くの中小企業が頭を抱えている。",
+          "es": "Muchas pymes están desesperadas por la subida de las materias primas."
+        },
+        {
+          "jp": "予算内に収まる業者が見つからず、担当者は頭を抱えた。",
+          "es": "El responsable se llevó las manos a la cabeza al no encontrar ningún proveedor que entrara en el presupuesto."
+        }
+      ],
+      "note": "Expresión de prensa muy frecuente: 〜に頭を抱える. ≈ 悩む, 困り果てる."
+    },
+    {
+      "id": "d017-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "一助",
+      "reading": "いちじょ",
+      "meaning": "una ayuda, una pequeña contribución",
+      "example": "本書が皆様の一助となることを願ってやまない。",
+      "exampleEs": "Deseo de corazón que este libro sea de alguna ayuda para todos ustedes.",
+      "examples": [
+        {
+          "jp": "この調査が、制度改善の一助になれば幸いです。",
+          "es": "Me alegraría que este estudio contribuyera en algo a mejorar el sistema."
+        },
+        {
+          "jp": "寄付金は、被災地の復興の一助として使われる。",
+          "es": "Las donaciones se usarán como ayuda para la reconstrucción de la zona afectada."
+        }
+      ],
+      "note": "Casi siempre en la fórmula 〜の一助となる／になる (prólogos, discursos). Registro formal."
+    },
+    {
+      "id": "d017-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "携わる",
+      "reading": "たずさわる",
+      "meaning": "participar en, dedicarse a (un trabajo)",
+      "example": "観光業に携わる人々の働き方を見直す必要がある。",
+      "exampleEs": "Hay que revisar la forma de trabajar de quienes se dedican al turismo.",
+      "examples": [
+        {
+          "jp": "彼は二十年にわたり、ホテルの開業準備に携わってきた。",
+          "es": "Durante veinte años ha participado en la preparación de aperturas de hoteles."
+        },
+        {
+          "jp": "研究に直接携わっていない者が、結果だけを評価するのは難しい。",
+          "es": "Es difícil que quien no participa directamente en la investigación evalúe solo los resultados."
+        }
+      ],
+      "note": "Partícula: 〜に携わる. ≈ 関わる, pero 携わる se usa para trabajos/profesiones y es más formal."
+    },
+    {
+      "id": "d017-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "改修",
+      "reading": "かいしゅう",
+      "meaning": "reforma, renovación (de un edificio o instalación)",
+      "example": "三十年前の設備では、改修は避けられない。",
+      "exampleEs": "Con unas instalaciones de hace treinta años, la reforma es inevitable.",
+      "examples": [
+        {
+          "jp": "客室の改修工事のため、一部の部屋は販売を停止している。",
+          "es": "Por las obras de renovación de las habitaciones, algunas no están a la venta."
+        },
+        {
+          "jp": "改修費用の見積もりを、三社から取り寄せた。",
+          "es": "Pedimos presupuesto de la reforma a tres empresas."
+        }
+      ],
+      "note": "改修 = arreglar/renovar algo existente; 改装 = cambiar la decoración/interior; 改築 = reconstruir."
+    },
+    {
+      "id": "d017-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "気が重い",
+      "reading": "きがおもい",
+      "meaning": "sentirse agobiado, no tener ánimo (para algo)",
+      "example": "失敗を人前で語るのは、誰にとっても気が重い。",
+      "exampleEs": "Hablar de los propios errores en público agobia a cualquiera.",
+      "examples": [
+        {
+          "jp": "値上げをお願いする電話は、何度かけても気が重い。",
+          "es": "Las llamadas para pedir una subida de precio me pesan por muchas veces que las haga."
+        },
+        {
+          "jp": "明日の面談のことを考えると気が重い。",
+          "es": "Me agobia pensar en la entrevista de mañana."
+        }
+      ],
+      "note": "Contrario: 気が楽だ. Similar: 憂鬱だ (más fuerte)."
+    },
+    {
+      "id": "d017-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "持ち出す",
+      "reading": "もちだす",
+      "meaning": "sacar (algo de un lugar), plantear (un tema)",
+      "example": "顧客の個人情報を無断で持ち出すなど、あるまじき行為だ。",
+      "exampleEs": "Sacar sin permiso los datos personales de los clientes es una conducta inadmisible.",
+      "examples": [
+        {
+          "jp": "社外秘の資料を持ち出すことは、規則で禁じられている。",
+          "es": "Sacar documentos confidenciales está prohibido por las normas."
+        },
+        {
+          "jp": "会議の最後に、彼は予算の問題を持ち出した。",
+          "es": "Al final de la reunión, él sacó a relucir el problema del presupuesto."
+        }
+      ],
+      "note": "Dos sentidos: sacar físicamente (持ち出し禁止) y sacar un tema (話を持ち出す)."
+    },
+    {
+      "id": "d017-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜てやまない",
+      "reading": "てやまない",
+      "meaning": "desear/esperar de corazón (sentimiento fuerte y continuo)",
+      "example": "そうした文化が根付くことを願ってやまない。",
+      "exampleEs": "Deseo de corazón que esa cultura arraigue.",
+      "examples": [
+        {
+          "jp": "若い世代の活躍を期待してやまない。",
+          "es": "Espero con todo mi corazón el éxito de las nuevas generaciones."
+        },
+        {
+          "jp": "彼は生涯、故郷の雪山を愛してやまなかった。",
+          "es": "Durante toda su vida amó profundamente las montañas nevadas de su tierra."
+        }
+      ],
+      "note": "接続: V-て ＋ やまない. Solo con verbos de sentimiento: 願う・期待する・祈る・愛する・尊敬する. Formal y escrito: aparece en la última frase de ensayos y discursos = deseo del autor. No es てならない (sentimiento espontáneo: 思えてならない) ni ずにはいられない (impulso)."
+    },
+    {
+      "id": "d017-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜まじき",
+      "reading": "まじき",
+      "meaning": "inadmisible para (alguien), que no debería hacerse",
+      "example": "顧客情報を持ち出すなど、ホテルマンにあるまじき行為だ。",
+      "exampleEs": "Sacar datos de clientes es una conducta impropia de un profesional de hotel.",
+      "examples": [
+        {
+          "jp": "公務員としてあるまじき発言に、批判が相次いだ。",
+          "es": "Llovieron las críticas por unas declaraciones impropias de un funcionario."
+        },
+        {
+          "jp": "教育者にあるまじき振る舞いだと、保護者は憤っている。",
+          "es": "Los padres están indignados: dicen que es un comportamiento inadmisible en un educador."
+        }
+      ],
+      "note": "接続: N に／として ＋ あるまじき ＋ N (行為・発言・態度). V-る ＋ まじき ＋ N (許すまじき). Siempre delante de un sustantivo; まじく es incorrecto ahí. Es un juicio moral fuerte del autor."
+    },
+    {
+      "id": "d017-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜ないもの（だろう）か",
+      "reading": "ないものか",
+      "meaning": "¿no habrá manera de…? (deseo de que algo cambie)",
+      "example": "質を落とさずに、負担を減らす方法はないものか。",
+      "exampleEs": "¿No habrá alguna manera de reducir la carga sin bajar la calidad?",
+      "examples": [
+        {
+          "jp": "この渋滞を何とか解消できないものだろうか。",
+          "es": "¿No se podrá solucionar de alguna manera este atasco?"
+        },
+        {
+          "jp": "もう少し早く結果を知らせてもらえないものかと、応募者は不満を漏らす。",
+          "es": "Los candidatos se quejan: ¿no podrían comunicarles el resultado un poco antes?"
+        }
+      ],
+      "note": "接続: V-ない ＋ ものか／ものだろうか (a menudo con 何とか). Expresa el DESEO del autor, no una pregunta. ¡Ojo! V-る ＋ ものか = «¡ni hablar!» (負けるものか), y 〜ものだろうか sin ない = 反語 (Día 9)."
+    },
+    {
+      "id": "d017-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜べくもない",
+      "reading": "べくもない",
+      "meaning": "no hay manera de, es imposible (ni pensarlo)",
+      "example": "三十年前の設備は、最新の施設とは比べるべくもない。",
+      "exampleEs": "Unas instalaciones de hace treinta años no admiten comparación con las más modernas.",
+      "examples": [
+        {
+          "jp": "当時の私には、会社の内情など知るべくもなかった。",
+          "es": "En aquel entonces yo no tenía forma de conocer la situación interna de la empresa."
+        },
+        {
+          "jp": "この予算では、一流の講師を招くことは望むべくもない。",
+          "es": "Con este presupuesto, invitar a un ponente de primera es impensable."
+        }
+      ],
+      "note": "接続: V-る ＋ べくもない (する → すべくもない). Verbos típicos: 知る・望む・比べる・疑う. ≠ べきではない (no se debe) ≠ べく (para) ≠ べからず (prohibido, carteles)."
+    },
+    {
+      "id": "d017-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Cómo distingo ないものか de ものか?",
+      "meaning": "V-ない＋ものか = deseo del autor («¿no habrá forma de…?» → quiere una solución). V-る＋ものか = rechazo rotundo («¡ni hablar de…!»). Mira si hay ない antes.",
+      "note": "En preguntas de postura, ないものか equivale a 〜べきだ: el autor quiere un cambio."
+    },
+    {
+      "id": "d017-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "¿Qué hago si un ensayo termina en 〜てやまない?",
+      "meaning": "Es el deseo del autor y, casi siempre, su tesis: la opción correcta lo parafrasea con 〜が必要だ／〜べきだ."
+    },
+    {
+      "id": "d017-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Truco para ★ con patrones que modifican un sustantivo",
+      "meaning": "あるまじき, に足る, ならではの… van SIEMPRE pegados al sustantivo que modifican. Coloca ese par primero y el resto de piezas encaja solo."
+    }
+  ]
+}
