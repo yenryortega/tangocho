@@ -1,0 +1,478 @@
+{
+ "day": 19,
+ "title": "Listening + double short reading: concession and conditions",
+ "cards": [
+  {
+   "id": "d019-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "骨子",
+   "reading": "こっし",
+   "meaning": "esqueleto, líneas principales (de un plan o documento)",
+   "example": "まずは提案の骨子だけ固めて、細部はあとで詰めよう。",
+   "exampleEs": "Primero fijemos solo las líneas principales de la propuesta; los detalles, después.",
+   "examples": [
+    {
+     "jp": "政府は新たな経済対策の骨子を発表した。",
+     "es": "El Gobierno anunció las líneas maestras de las nuevas medidas económicas."
+    },
+    {
+     "jp": "報告書の骨子を部長に確認してもらってから、本文を書き始めた。",
+     "es": "Empecé a redactar el cuerpo del informe después de que el jefe revisara su esquema."
+    }
+   ],
+   "note": "Colocaciones: 骨子を固める／まとめる, 〜案の骨子. Más formal que 概要; típico de prensa (法案の骨子)."
+  },
+  {
+   "id": "d019-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "催促",
+   "reading": "さいそく",
+   "meaning": "apremiar, reclamar (un pago, una respuesta)",
+   "example": "返事のない取引先に、回答を催促するメールを送った。",
+   "exampleEs": "Envié un correo apremiando la respuesta al proveedor que no contestaba.",
+   "examples": [
+    {
+     "jp": "支払いの催促が三度も届いている。",
+     "es": "Ya han llegado tres reclamaciones de pago."
+    },
+    {
+     "jp": "あまり催促するのも失礼なので、もう少し待つことにした。",
+     "es": "Como insistir demasiado también es descortés, decidí esperar un poco más."
+    }
+   ],
+   "note": "催促する／催促状. En keigo de compras: ご回答をお急ぎいただけますと幸いです (forma suave de 催促)."
+  },
+  {
+   "id": "d019-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "手配",
+   "reading": "てはい",
+   "meaning": "gestionar, organizar (transporte, comida, personal)",
+   "example": "参加者の人数が確定したら、弁当を手配してください。",
+   "exampleEs": "Cuando se confirme el número de asistentes, encargue los almuerzos.",
+   "examples": [
+    {
+     "jp": "空港からホテルまでの送迎車を手配しておきました。",
+     "es": "He organizado el traslado del aeropuerto al hotel."
+    },
+    {
+     "jp": "警察は容疑者を全国に指名手配した。",
+     "es": "La policía emitió una orden de busca y captura del sospechoso en todo el país."
+    }
+   ],
+   "note": "車／宿／人員を手配する. 指名手配 = orden de busca. No confundir con 配慮 (consideración)."
+  },
+  {
+   "id": "d019-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "押さえる",
+   "reading": "おさえる",
+   "meaning": "asegurar, reservar (sala, fecha); contener; captar lo esencial",
+   "example": "説明会の会場は、もう押さえてあります。",
+   "exampleEs": "La sala para la presentación ya está reservada.",
+   "examples": [
+    {
+     "jp": "出費を最小限に押さえる必要がある。",
+     "es": "Hay que contener el gasto al mínimo."
+    },
+    {
+     "jp": "この論文は要点をよく押さえている。",
+     "es": "Este artículo capta bien los puntos clave."
+    }
+   ],
+   "note": "Con 会場／日程: reservar (oral de negocios). Con 費用 se escribe también 抑える (contener). ポイントを押さえる = captar lo esencial."
+  },
+  {
+   "id": "d019-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "引き受ける",
+   "reading": "ひきうける",
+   "meaning": "hacerse cargo de, asumir (una tarea)",
+   "example": "機械が手続きを引き受けてくれた分、人は接客に集中できる。",
+   "exampleEs": "En la medida en que la máquina se encarga del trámite, las personas pueden concentrarse en atender.",
+   "examples": [
+    {
+     "jp": "面倒な仕事を快く引き受けてくれた。",
+     "es": "Aceptó de buen grado ese trabajo engorroso."
+    },
+    {
+     "jp": "責任を引き受ける覚悟がなければ、リーダーは務まらない。",
+     "es": "Sin estar dispuesto a asumir la responsabilidad, no se puede ser líder."
+    }
+   ],
+   "note": "仕事／役目／責任を引き受ける. 快く引き受ける es colocación muy típica."
+  },
+  {
+   "id": "d019-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "回す",
+   "reading": "まわす",
+   "meaning": "destinar, asignar (personas o recursos a otro lugar)",
+   "example": "人にしかできない仕事に、人を回すべきだ。",
+   "exampleEs": "Hay que destinar a las personas a los trabajos que solo ellas pueden hacer.",
+   "examples": [
+    {
+     "jp": "余った予算を設備の修繕に回した。",
+     "es": "Destinamos el presupuesto sobrante a reparar las instalaciones."
+    },
+    {
+     "jp": "この件は経理部に回しておきます。",
+     "es": "Este asunto lo paso al departamento de contabilidad."
+    }
+   ],
+   "note": "人員／予算を〜に回す = reasignar. 書類を回す = hacer circular un documento."
+  },
+  {
+   "id": "d019-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "交流",
+   "reading": "こうりゅう",
+   "meaning": "intercambio, trato (entre personas o grupos)",
+   "example": "スタッフと宿泊客との交流が、旅の記憶を豊かにする。",
+   "exampleEs": "El trato entre el personal y los huéspedes enriquece el recuerdo del viaje.",
+   "examples": [
+    {
+     "jp": "地域住民との交流を深めるため、祭りに参加した。",
+     "es": "Participamos en el festival para estrechar el trato con los vecinos."
+    },
+    {
+     "jp": "文化交流の機会が、感染症の影響で大幅に減った。",
+     "es": "Las ocasiones de intercambio cultural se redujeron mucho por la epidemia."
+    }
+   ],
+   "note": "交流を深める／図る, 国際交流, 異業種交流. 交流 (personas) vs 交換 (cosas)."
+  },
+  {
+   "id": "d019-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "普及",
+   "reading": "ふきゅう",
+   "meaning": "difusión, generalización (de un producto o técnica)",
+   "example": "地図アプリの普及により、道に迷う人は減った。",
+   "exampleEs": "Con la generalización de las apps de mapas, la gente se pierde menos.",
+   "examples": [
+    {
+     "jp": "電気自動車の普及には、充電設備の整備が欠かせない。",
+     "es": "Para que se extienda el coche eléctrico, es imprescindible instalar puntos de carga."
+    },
+    {
+     "jp": "スマートフォンが普及するにつれて、紙の新聞の読者は減っている。",
+     "es": "A medida que se generaliza el smartphone, disminuyen los lectores de prensa en papel."
+    }
+   ],
+   "note": "普及する／普及率／普及が進む. 浸透 (Día 8) es más 'calar' (ideas); 普及 es más 'extenderse' (productos, tecnología)."
+  },
+  {
+   "id": "d019-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "任せきり",
+   "reading": "まかせきり",
+   "meaning": "dejarlo todo en manos de (sin implicarse)",
+   "example": "問題は道具ではなく、すべてを道具に任せきりにする姿勢にある。",
+   "exampleEs": "El problema no es la herramienta, sino la actitud de dejarlo todo en sus manos.",
+   "examples": [
+    {
+     "jp": "子育てを妻に任せきりにしていたことを、今になって反省している。",
+     "es": "Ahora me arrepiento de haber dejado la crianza enteramente en manos de mi mujer."
+    },
+    {
+     "jp": "業者に任せきりにせず、進み具合を自分の目で確認すべきだ。",
+     "es": "No hay que dejarlo todo al contratista: conviene comprobar el avance con tus propios ojos."
+    }
+   ],
+   "note": "〜きり = 'por completo, y nada más' (任せきり, 頼りきり, つききり). Matiz crítico."
+  },
+  {
+   "id": "d019-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "手間",
+   "reading": "てま",
+   "meaning": "esfuerzo, molestia, trabajo (que algo exige)",
+   "example": "そのわずかな手間が、町を知っている場所に変える。",
+   "exampleEs": "Ese pequeño esfuerzo convierte la ciudad en un lugar conocido.",
+   "examples": [
+    {
+     "jp": "手間をかけた料理ほど、客の反応がいい。",
+     "es": "Cuanto más trabajo lleva un plato, mejor reacciona el cliente."
+    },
+    {
+     "jp": "お手間を取らせて申し訳ありません。",
+     "es": "Siento haberle causado la molestia."
+    }
+   ],
+   "note": "手間がかかる／手間をかける／手間を省く. お手間を取らせる = keigo para disculparse por hacer trabajar a otro."
+  },
+  {
+   "id": "d019-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "決まって",
+   "reading": "きまって",
+   "meaning": "siempre, invariablemente (cada vez que…)",
+   "example": "新しい提案をすると、決まって反対の声が上がる。",
+   "exampleEs": "Cada vez que se hace una propuesta nueva, invariablemente surgen voces en contra.",
+   "examples": [
+    {
+     "jp": "彼は月曜日になると決まって遅刻する。",
+     "es": "Los lunes llega tarde sin falta."
+    },
+    {
+     "jp": "雪の多い年は、決まって予約が早く埋まる。",
+     "es": "Los años de mucha nieve, las reservas se llenan pronto sin excepción."
+    }
+   ],
+   "note": "Adverbio: 〜と／〜たびに＋決まって. Matiz de patrón que se repite, a menudo con fastidio."
+  },
+  {
+   "id": "d019-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "未知",
+   "reading": "みち",
+   "meaning": "lo desconocido, inexplorado",
+   "example": "未知の試みに危険はつきものだ。",
+   "exampleEs": "Lo desconocido siempre conlleva riesgos.",
+   "examples": [
+    {
+     "jp": "宇宙には未知の現象がまだ数多くある。",
+     "es": "En el universo aún hay muchos fenómenos desconocidos."
+    },
+    {
+     "jp": "未知の分野に挑むには、失敗を恐れない姿勢が要る。",
+     "es": "Para lanzarse a un campo inexplorado hace falta no temer al fracaso."
+    }
+   ],
+   "note": "未知の＋N (未知の世界／領域／可能性). Antónimo: 既知（きち）. Ojo lectura: みち, no みしり."
+  },
+  {
+   "id": "d019-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "つきもの",
+   "reading": "つきもの",
+   "meaning": "algo inseparable de, que siempre acompaña a",
+   "example": "新しい挑戦に失敗はつきものだ。",
+   "exampleEs": "El fracaso es inseparable de cualquier reto nuevo.",
+   "examples": [
+    {
+     "jp": "冬の北海道の運転に、スリップの危険はつきものである。",
+     "es": "Conducir en Hokkaido en invierno conlleva siempre el riesgo de patinar."
+    },
+    {
+     "jp": "どんな改革にも、反発はつきものだと割り切るしかない。",
+     "es": "Hay que aceptar que toda reforma trae consigo rechazo."
+    }
+   ],
+   "note": "AにBはつきものだ. Se escribe también 付き物. Matiz: inevitable, hay que aceptarlo."
+  },
+  {
+   "id": "d019-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "見送る",
+   "reading": "みおくる",
+   "meaning": "aplazar, desistir de (un plan); despedir",
+   "example": "失敗の可能性を理由に、計画はすべて見送られた。",
+   "exampleEs": "Con el pretexto de que podía fallar, todos los planes se aplazaron.",
+   "examples": [
+    {
+     "jp": "景気の先行きが不透明なため、設備投資を見送った。",
+     "es": "Como el futuro de la economía es incierto, aplazamos la inversión en equipos."
+    },
+    {
+     "jp": "駅まで客を見送った。",
+     "es": "Acompañé al cliente hasta la estación para despedirlo."
+    }
+   ],
+   "note": "En prensa casi siempre 'no llevar a cabo por ahora': 導入／採用／値上げを見送る. Trampa (h): no es 'mirar'."
+  },
+  {
+   "id": "d019-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "致命傷",
+   "reading": "ちめいしょう",
+   "meaning": "herida mortal; golpe fatal (figurado)",
+   "example": "失敗しても致命傷にならない規模で試すことが大切だ。",
+   "exampleEs": "Lo importante es probar a una escala en que un fallo no sea fatal.",
+   "examples": [
+    {
+     "jp": "その一度の不祥事が、会社にとって致命傷となった。",
+     "es": "Ese único escándalo fue un golpe mortal para la empresa."
+    },
+    {
+     "jp": "小さなミスのうちに直せば、致命傷にはならない。",
+     "es": "Si se corrige mientras es un error pequeño, no llega a ser fatal."
+    }
+   ],
+   "note": "致命傷になる／を負う. Adjetivo relacionado: 致命的な (fatal, crítico)."
+  },
+  {
+   "id": "d019-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "幕を下ろす",
+   "reading": "まくをおろす",
+   "meaning": "poner fin, cerrar (una historia, un negocio)",
+   "example": "当店は本日の営業をもって、四十年の歴史に幕を下ろします。",
+   "exampleEs": "Con la jornada de hoy, nuestra tienda pone fin a cuarenta años de historia.",
+   "examples": [
+    {
+     "jp": "長く続いた連載が、ついに幕を下ろした。",
+     "es": "La larga serie por entregas por fin llegó a su fin."
+    },
+    {
+     "jp": "大会は大きな事故もなく、無事に幕を下ろした。",
+     "es": "El campeonato concluyó sin incidentes graves."
+    }
+   ],
+   "note": "Opuesto: 幕を開ける (comenzar). Muy de prensa; se combina con 〜をもって."
+  },
+  {
+   "id": "d019-v17",
+   "type": "vocab",
+   "order": 17,
+   "front": "勤続",
+   "reading": "きんぞく",
+   "meaning": "años de servicio (en una empresa)",
+   "example": "対象は正社員および勤続一年以上の契約社員とする。",
+   "exampleEs": "Pueden acogerse los empleados fijos y los temporales con al menos un año de servicio.",
+   "examples": [
+    {
+     "jp": "勤続二十年の表彰を受けた。",
+     "es": "Recibió un reconocimiento por veinte años de servicio."
+    },
+    {
+     "jp": "退職金の額は勤続年数によって決まる。",
+     "es": "La indemnización por jubilación depende de los años de servicio."
+    }
+   ],
+   "note": "勤続年数, 勤続〜年. Típico de 情報検索 (condiciones de un reglamento)."
+  },
+  {
+   "id": "d019-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜ことは〜が／けど",
+   "reading": "ことは〜が",
+   "meaning": "sí… pero (concesión parcial: admite A, pero la opinión real va después)",
+   "example": "便利なことは便利なんですけど、人を減らせばいいというわけではないんです。",
+   "exampleEs": "Práctico, lo es; pero no se trata de reducir personal sin más.",
+   "examples": [
+    {
+     "jp": "このホテル、高いことは高いが、それだけの価値はある。",
+     "es": "Este hotel caro, es caro; pero vale lo que cuesta."
+    },
+    {
+     "jp": "読んだことは読んだけど、内容はほとんど覚えていない。",
+     "es": "Leerlo, lo leí; pero apenas recuerdo el contenido."
+    }
+   ],
+   "note": "接続: A(forma simple / な-adj+な)ことは＋A(repetido)＋が／けど. La opinión del hablante está tras が／けど. En 聴解 概要理解, la respuesta casi nunca es la parte de ことは."
+  },
+  {
+   "id": "d019-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "かといって",
+   "reading": "かといって",
+   "meaning": "pero tampoco por eso… (rechaza la conclusión o alternativa obvia)",
+   "example": "人手は足りない。かといって、誰でも採用すればいいというものではない。",
+   "exampleEs": "Falta personal. Pero eso no significa que haya que contratar a cualquiera.",
+   "examples": [
+    {
+     "jp": "今の制度には問題が多い。かといって、すぐに廃止するのも現実的ではない。",
+     "es": "El sistema actual tiene muchos problemas. Pero tampoco es realista abolirlo de inmediato."
+    },
+    {
+     "jp": "外食は高い。かといって、毎日自炊する時間もない。",
+     "es": "Comer fuera es caro. Pero tampoco tengo tiempo para cocinar cada día."
+    }
+   ],
+   "note": "Va al inicio de frase. Tras かといって viene casi siempre una negación (〜わけではない, 〜というものではない, 〜も難しい). Señal de que el autor rechaza una salida extrema: útil para descartar opciones (a)."
+  },
+  {
+   "id": "d019-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜ないとも限らない",
+   "reading": "ないともかぎらない",
+   "meaning": "no se puede descartar que…, podría ocurrir que… (cautela ante un riesgo)",
+   "example": "大雪で電車が止まらないとも限らないから、今日のうちに資料を送っておこう。",
+   "exampleEs": "No se puede descartar que se paren los trenes por la nevada; mejor enviemos los documentos hoy.",
+   "examples": [
+    {
+     "jp": "念のため、予備の部品を発注しておこう。年末は配送が遅れないとも限らない。",
+     "es": "Pidamos piezas de repuesto por si acaso: no se puede descartar que el reparto se retrase a fin de año."
+    },
+    {
+     "jp": "油断していると、同じ事故が起きないとも限らない。",
+     "es": "Si nos descuidamos, podría repetirse el mismo accidente."
+    }
+   ],
+   "note": "接続: V-ない＋とも限らない. ≠ 〜とは限らない (negación parcial, Día 3). Suele ir seguido de una recomendación (だから〜しておこう): en 課題理解 marca lo que hay que hacer YA."
+  },
+  {
+   "id": "d019-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜ないことには",
+   "reading": "ないことには",
+   "meaning": "si no…, no se puede (condición imprescindible; luego viene una negación)",
+   "example": "実際に現場を見ないことには、何とも言えません。",
+   "exampleEs": "Si no veo el lugar en persona, no puedo decir nada.",
+   "examples": [
+    {
+     "jp": "参加者の人数が確定しないことには、弁当は注文できない。",
+     "es": "Mientras no se confirme el número de participantes, no se pueden encargar los almuerzos."
+    },
+    {
+     "jp": "実際にやってみないことには、その案が危ういかどうかすら分からない。",
+     "es": "Si no se prueba en la práctica, ni siquiera se sabe si la idea es arriesgada."
+    }
+   ],
+   "note": "接続: V-ない／い-adj-く ない／N でない＋ことには＋(negación: 〜ない, 分からない, 始まらない). En 課題理解, lo que va con ないことには se hace DESPUÉS: trampa (f)."
+  },
+  {
+   "id": "d019-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "聴解 課題理解: oigo «〜ないことには〜できない». ¿Esa tarea va primero?",
+   "meaning": "No. Lo que depende de una condición (人数が確定しないことには弁当は頼めない) se hace después. La primera tarea es la que no depende de nada y no ha hecho ni hará la otra persona.",
+   "note": "Marca al escuchar: ✓ ya hecho · otro = lo hará la otra persona · ⏳ condicionada. Queda la respuesta."
+  },
+  {
+   "id": "d019-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "聴解 概要理解: el hablante dice «便利なことは便利なんですけど…». ¿Dónde está su opinión?",
+   "meaning": "Después de けど／ただ／かといって. La parte de ことは es una concesión: si una opción la repite, es trampa (e) o (b)."
+  },
+  {
+   "id": "d019-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "★ con こそ〜ではあるまいか: ¿cómo lo ordeno sin fallar?",
+   "meaning": "Escribe primero el marco fijo: [N/こと]こそ → [predicado]の → ではあるまいか. こそ va pegado a lo que enfatiza (ことこそ, 今こそ) y ではあるまいか cierra. Luego coloca el resto.",
+   "note": "Fallado los días 17 y 18 con trampa (g)."
+  },
+  {
+   "id": "d019-t04",
+   "type": "tip",
+   "order": 53,
+   "front": "情報検索: «¿quién puede recibir la ayuda?» con 4 personas. ¿Cómo lo hago rápido?",
+   "meaning": "Haz una lista con TODAS las condiciones (対象, 条件, 期限, ただし, なお) y tacha a cada persona en la primera que no cumpla. No leas a la persona entera si ya falla la primera condición.",
+   "note": "Ayer fallaste dos con (f) y (c): cada ただし/なお es una condición más."
+  }
+ ]
+}
