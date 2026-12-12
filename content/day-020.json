@@ -1,0 +1,448 @@
+{
+ "day": 20,
+ "title": "Mini-mock #4 + week 3 spaced review",
+ "cards": [
+  {
+   "id": "d020-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "蔑ろ",
+   "reading": "ないがしろ",
+   "meaning": "menospreciar, desatender (〜を蔑ろにする)",
+   "example": "上司の指示を蔑ろにしてはならない。",
+   "exampleEs": "No hay que desatender las instrucciones del superior.",
+   "examples": [
+    {
+     "jp": "利益を優先するあまり、安全対策が蔑ろにされていた。",
+     "es": "Por priorizar los beneficios, se habían descuidado las medidas de seguridad."
+    },
+    {
+     "jp": "現場の声を蔑ろにした改革は、長続きしない。",
+     "es": "Una reforma que ignora la voz de la plantilla no dura."
+    }
+   ],
+   "note": "Trampa de lectura (i): no es おろそか (疎か) ni なおざり (等閑), aunque significan algo parecido. Casi siempre 〜を蔑ろにする／〜が蔑ろにされる."
+  },
+  {
+   "id": "d020-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "実を結ぶ",
+   "reading": "みをむすぶ",
+   "meaning": "dar fruto (un esfuerzo)",
+   "example": "長年の研究が実を結び、ついに新薬の承認にこぎつけた。",
+   "exampleEs": "Años de investigación dieron fruto y por fin se logró la aprobación del nuevo fármaco.",
+   "examples": [
+    {
+     "jp": "地道な営業活動が実を結び、大口の契約が取れた。",
+     "es": "El trabajo comercial constante dio fruto y conseguimos un gran contrato."
+    },
+    {
+     "jp": "努力が必ず実を結ぶとは限らない。",
+     "es": "El esfuerzo no siempre da fruto."
+    }
+   ],
+   "note": "Sujeto típico: 努力／研究／交渉／取り組み. No confundir con 芽を出す (empezar a brotar) ni 根を張る (arraigar)."
+  },
+  {
+   "id": "d020-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "一考",
+   "reading": "いっこう",
+   "meaning": "una consideración (〜は一考に値する／一考を要する)",
+   "example": "その提案は一考に値する。",
+   "exampleEs": "Esa propuesta merece ser considerada.",
+   "examples": [
+    {
+     "jp": "価格設定については、なお一考を要する。",
+     "es": "La fijación de precios todavía requiere reflexión."
+    },
+    {
+     "jp": "ご提案の件、一考させていただきます。",
+     "es": "Permítame considerar su propuesta."
+    }
+   ],
+   "note": "Formal. 一考に値する = vale la pena pensarlo (no = hay que adoptarlo ya). 一考の余地がある = hay margen para pensarlo."
+  },
+  {
+   "id": "d020-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "こぎつける",
+   "reading": "こぎつける",
+   "meaning": "lograr llegar (a algo) tras mucho esfuerzo",
+   "example": "交渉は難航したが、ようやく合意にこぎつけた。",
+   "exampleEs": "La negociación fue difícil, pero por fin se llegó a un acuerdo.",
+   "examples": [
+    {
+     "jp": "資金不足に悩みながらも、開業にこぎつけた。",
+     "es": "Pese a la falta de fondos, lograron abrir el negocio."
+    },
+    {
+     "jp": "何度も延期された計画が、ついに実施にこぎつけた。",
+     "es": "El plan, aplazado una y otra vez, por fin llegó a ejecutarse."
+    }
+   ],
+   "note": "Patrón: N（合意・開業・完成・承認）にこぎつける. Implica dificultades previas."
+  },
+  {
+   "id": "d020-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "押しつけ",
+   "reading": "おしつけ",
+   "meaning": "imposición",
+   "example": "頼んでもいないサービスは、ときに押しつけになる。",
+   "exampleEs": "Un servicio que nadie ha pedido puede convertirse a veces en una imposición.",
+   "examples": [
+    {
+     "jp": "価値観の押しつけは、相手の反発を招くだけだ。",
+     "es": "Imponer los propios valores solo provoca rechazo."
+    },
+    {
+     "jp": "仕事の押しつけ合いで、誰も責任を取ろうとしない。",
+     "es": "Se pasan el trabajo unos a otros y nadie quiere responsabilizarse."
+    }
+   ],
+   "note": "Verbo: 押しつける. Colocación: 〜の押しつけ, 押しつけがましい (impositivo, avasallador)."
+  },
+  {
+   "id": "d020-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "一歩引く",
+   "reading": "いっぽひく",
+   "meaning": "dar un paso atrás, apartarse con discreción",
+   "example": "求められていないと分かれば、一歩引く判断も必要だ。",
+   "exampleEs": "Si ves que no te necesitan, también hace falta saber apartarse.",
+   "examples": [
+    {
+     "jp": "議論が熱くなったときは、一歩引いて全体を見るようにしている。",
+     "es": "Cuando la discusión se calienta, procuro dar un paso atrás y ver el conjunto."
+    },
+    {
+     "jp": "部下に任せるには、上司が一歩引く勇気も要る。",
+     "es": "Para delegar, el jefe también necesita valor para apartarse un poco."
+    }
+   ],
+   "note": "Sentido positivo: discreción, perspectiva. Parecido: 距離を置く."
+  },
+  {
+   "id": "d020-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "活字離れ",
+   "reading": "かつじばなれ",
+   "meaning": "alejamiento de la lectura (de textos impresos)",
+   "example": "若者の活字離れが言われて久しい。",
+   "exampleEs": "Hace tiempo que se habla de que los jóvenes leen cada vez menos.",
+   "examples": [
+    {
+     "jp": "出版業界は活字離れに歯止めをかけようと必死だ。",
+     "es": "La industria editorial lucha por frenar el abandono de la lectura."
+    },
+    {
+     "jp": "活字離れというが、ネットで文字を読む時間はむしろ増えている。",
+     "es": "Se dice que se lee menos, pero el tiempo que leemos en internet ha aumentado."
+    }
+   ],
+   "note": "〜離れ = alejamiento de: 若者の車離れ, 理科離れ. Tópico clásico de ensayo N1 que el autor suele matizar."
+  },
+  {
+   "id": "d020-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "流し読み",
+   "reading": "ながしよみ",
+   "meaning": "leer por encima",
+   "example": "短い記事を次々と流し読みする習慣がついた。",
+   "exampleEs": "Me he acostumbrado a leer por encima un artículo corto tras otro.",
+   "examples": [
+    {
+     "jp": "契約書を流し読みして、重要な条件を見落とした。",
+     "es": "Leí el contrato por encima y se me pasó una condición importante."
+    },
+    {
+     "jp": "会議の資料は、流し読みではなく要点をメモしながら読もう。",
+     "es": "El material de la reunión, léelo apuntando lo esencial, no por encima."
+    }
+   ],
+   "note": "Contrario: 熟読 (leer con detenimiento), 精読. Parecido: 斜め読み."
+  },
+  {
+   "id": "d020-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "隙間",
+   "reading": "すきま",
+   "meaning": "hueco, resquicio; tiempo libre entre tareas",
+   "example": "機械の部品には、わずかな隙間が設けられている。",
+   "exampleEs": "En las piezas de las máquinas se deja un pequeño hueco.",
+   "examples": [
+    {
+     "jp": "隙間の時間を使って、単語を覚えている。",
+     "es": "Aprovecho los ratos libres para memorizar vocabulario."
+    },
+    {
+     "jp": "大手が見逃した市場の隙間を狙う。",
+     "es": "Apuntamos al hueco del mercado que las grandes empresas pasaron por alto."
+    }
+   ],
+   "note": "隙間時間 (ratos muertos), 隙間産業 (nicho de negocio). Kanji 隙 también en 隙を突く (aprovechar un descuido)."
+  },
+  {
+   "id": "d020-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "脆い",
+   "reading": "もろい",
+   "meaning": "frágil, quebradizo",
+   "example": "余裕のない組織は、変化に対して脆い。",
+   "exampleEs": "Una organización sin margen es frágil ante los cambios.",
+   "examples": [
+    {
+     "jp": "この素材は熱には強いが、衝撃には脆い。",
+     "es": "Este material resiste el calor, pero es frágil ante los golpes."
+    },
+    {
+     "jp": "信頼は築くのに時間がかかるが、崩れるのは脆いものだ。",
+     "es": "La confianza tarda en construirse, pero se rompe con facilidad."
+    }
+   ],
+   "note": "Abstracto en ensayos: 〜に脆い, 脆さ (fragilidad), 涙脆い (de lágrima fácil). No confundir con 弱い (genérico)."
+  },
+  {
+   "id": "d020-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "埋め尽くす",
+   "reading": "うめつくす",
+   "meaning": "llenar por completo",
+   "example": "すべての時間を予定で埋め尽くした職場は、想定外の出来事に弱い。",
+   "exampleEs": "Un lugar de trabajo con todo el tiempo lleno de compromisos es débil ante lo imprevisto.",
+   "examples": [
+    {
+     "jp": "広場は応援に駆けつけた人々で埋め尽くされた。",
+     "es": "La plaza quedó abarrotada de gente que acudió a animar."
+    },
+    {
+     "jp": "手帳を予定で埋め尽くすことが、有能さの証ではない。",
+     "es": "Llenar la agenda hasta arriba no es prueba de eficacia."
+    }
+   ],
+   "note": "V-ます＋尽くす = por completo: 使い尽くす, 語り尽くす, 知り尽くす."
+  },
+  {
+   "id": "d020-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "目先",
+   "reading": "めさき",
+   "meaning": "lo inmediato, a corto plazo",
+   "example": "目先の数字にとらわれると、長期的な成長を見失う。",
+   "exampleEs": "Si te obsesionas con las cifras inmediatas, pierdes de vista el crecimiento a largo plazo.",
+   "examples": [
+    {
+     "jp": "目先の利益を追うあまり、顧客の信頼を失った。",
+     "es": "Por perseguir el beneficio inmediato, perdieron la confianza de los clientes."
+    },
+    {
+     "jp": "目先を変えたデザインで、若い客層を取り込んだ。",
+     "es": "Con un diseño novedoso atrajeron a un público joven."
+    }
+   ],
+   "note": "目先の利益／目先のこと＝cortoplacismo (connotación negativa en ensayos). 目先を変える = darle un aire nuevo."
+  },
+  {
+   "id": "d020-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "想定外",
+   "reading": "そうていがい",
+   "meaning": "imprevisto, fuera de lo previsto",
+   "example": "想定外の大雪で、送迎バスの運行を中止した。",
+   "exampleEs": "Por una nevada fuera de lo previsto, suspendimos el autobús de traslado.",
+   "examples": [
+    {
+     "jp": "想定外の事態に備え、予算に余裕を持たせておく。",
+     "es": "Dejamos margen en el presupuesto para situaciones imprevistas."
+    },
+    {
+     "jp": "「想定外」という言葉で責任を逃れることは許されない。",
+     "es": "No es admisible eludir la responsabilidad con la palabra «imprevisto»."
+    }
+   ],
+   "note": "Contrario: 想定内. 想定する = suponer, prever (想定される被害)."
+  },
+  {
+   "id": "d020-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "徴収",
+   "reading": "ちょうしゅう",
+   "meaning": "recaudar, cobrar (impuestos, cuotas)",
+   "example": "人気の観光地で、訪問者から入域料を徴収する動きが広がっている。",
+   "exampleEs": "En destinos turísticos populares se extiende el cobro de una tasa de entrada a los visitantes.",
+   "examples": [
+    {
+     "jp": "会費は年に一度、まとめて徴収します。",
+     "es": "La cuota se cobra de una vez al año."
+    },
+    {
+     "jp": "宿泊税の徴収は、ホテルが代行している。",
+     "es": "El cobro de la tasa turística lo hace el hotel en nombre de la administración."
+    }
+   ],
+   "note": "Colocaciones: 税金／料金／会費を徴収する. Más formal que 集める. 徴 también en 象徴, 特徴."
+  },
+  {
+   "id": "d020-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "客足",
+   "reading": "きゃくあし",
+   "meaning": "afluencia de clientes",
+   "example": "金額が高すぎれば客足が遠のくおそれがある。",
+   "exampleEs": "Si el precio es demasiado alto, puede alejarse la clientela.",
+   "examples": [
+    {
+     "jp": "雪不足で、スキー場の客足が鈍っている。",
+     "es": "Por la falta de nieve, la afluencia a la estación de esquí ha bajado."
+    },
+    {
+     "jp": "改装後、店の客足は徐々に戻ってきた。",
+     "es": "Tras la reforma, los clientes han ido volviendo poco a poco a la tienda."
+    }
+   ],
+   "note": "Colocaciones: 客足が遠のく／鈍る／戻る／伸びる. Típico de prensa económica."
+  },
+  {
+   "id": "d020-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "不透明",
+   "reading": "ふとうめい",
+   "meaning": "poco claro, opaco; incierto",
+   "example": "集めたお金の使い道が不透明であれば、住民の不信を招く。",
+   "exampleEs": "Si no está claro en qué se usa el dinero recaudado, provoca la desconfianza de los vecinos.",
+   "examples": [
+    {
+     "jp": "景気の先行きが不透明なため、採用を控える企業が多い。",
+     "es": "Como el panorama económico es incierto, muchas empresas frenan las contrataciones."
+    },
+    {
+     "jp": "選考の過程が不透明だという批判が相次いだ。",
+     "es": "Se sucedieron las críticas de que el proceso de selección era opaco."
+    }
+   ],
+   "note": "Dos usos: 使い道／過程が不透明 (falta de transparencia) y 先行きが不透明 (incertidumbre)."
+  },
+  {
+   "id": "d020-v17",
+   "type": "vocab",
+   "order": 17,
+   "front": "緩和",
+   "reading": "かんわ",
+   "meaning": "alivio, flexibilización",
+   "example": "数百円の負担では、混雑の緩和にはつながりにくい。",
+   "exampleEs": "Una carga de unos cientos de yenes difícilmente alivia la aglomeración.",
+   "examples": [
+    {
+     "jp": "規制緩和によって、新しい企業の参入が増えた。",
+     "es": "Con la desregulación aumentó la entrada de nuevas empresas."
+    },
+    {
+     "jp": "時差出勤は、通勤ラッシュの緩和に一定の効果がある。",
+     "es": "El horario escalonado tiene cierto efecto para aliviar la hora punta."
+    }
+   ],
+   "note": "Colocaciones: 混雑／規制／緊張／症状の緩和. Contrario: 強化 (規制強化)."
+  },
+  {
+   "id": "d020-v18",
+   "type": "vocab",
+   "order": 18,
+   "front": "脅かす",
+   "reading": "おびやかす",
+   "meaning": "amenazar, poner en peligro",
+   "example": "混雑やごみの増加で、地元の暮らしが脅かされている。",
+   "exampleEs": "La aglomeración y el aumento de la basura amenazan la vida de los vecinos.",
+   "examples": [
+    {
+     "jp": "外来種が在来の生態系を脅かしている。",
+     "es": "Las especies invasoras amenazan el ecosistema autóctono."
+    },
+    {
+     "jp": "新興企業の台頭が、老舗の地位を脅かす。",
+     "es": "El auge de las empresas emergentes pone en peligro la posición de las casas tradicionales."
+    }
+   ],
+   "note": "Trampa (i): おびやかす (abstracto: amenazar una posición o una vida) vs おどかす (asustar a alguien). Mismo kanji 脅."
+  },
+  {
+   "id": "d020-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜には当たらない",
+   "reading": "にはあたらない",
+   "meaning": "no hay por qué, no merece (verbo de emoción o juicio)",
+   "example": "この程度の値上げは、驚くには当たらない。原材料費の高騰を考えれば当然だ。",
+   "exampleEs": "No hay por qué sorprenderse de una subida así: con el encarecimiento de las materias primas, es lógico.",
+   "examples": [
+    {
+     "jp": "彼の失敗を責めるには当たらない。誰がやっても同じ結果だっただろう。",
+     "es": "No hay por qué culparle: cualquiera habría obtenido el mismo resultado."
+    },
+    {
+     "jp": "若者の活字離れを嘆くには当たらない。画面では以前より多くの文字を読んでいるのだから。",
+     "es": "No merece lamentarse del abandono de la lectura: en la pantalla leen más que antes."
+    }
+   ],
+   "note": "接続: V-辞書形＋には当たらない (驚く・嘆く・非難する・悲観する・心配する). Postura: el autor RECHAZA la reacción habitual; su argumento viene justo después (〜からだ／〜のだから). Distinto de 〜を禁じ得ない (no poder evitar sentir) y 〜に越したことはない (lo mejor es)."
+  },
+  {
+   "id": "d020-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜べくして",
+   "reading": "べくして",
+   "meaning": "(ocurrió) como era inevitable que ocurriera",
+   "example": "安全確認を怠り続けていた以上、あの事故は起こるべくして起きたと言わざるを得ない。",
+   "exampleEs": "Habiendo descuidado una y otra vez las comprobaciones, hay que decir que ese accidente ocurrió porque tenía que ocurrir.",
+   "examples": [
+    {
+     "jp": "準備を重ねてきたチームが勝ったのは、勝つべくして勝ったと言える。",
+     "es": "El equipo que tanto se preparó ganó como era de esperar."
+    },
+    {
+     "jp": "あの企画の失敗は、失敗すべくして失敗したのだ。",
+     "es": "El fracaso de ese proyecto era inevitable."
+    }
+   ],
+   "note": "接続: V-辞書形＋べくして＋el mismo verbo en pasado (起こるべくして起きた, なるべくしてなった; する→すべくして). Postura: veredicto del autor = «no fue casualidad». No confundir con べく (para), べき (debería), べからず (prohibido), べくもない (imposible)."
+  },
+  {
+   "id": "d020-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "Un ★ con こそ〜のではあるまいか: ¿qué escribo antes de mirar las piezas?",
+   "meaning": "El marco fijo: [N／V-こと] こそ ＋ [predicado] ＋ の ＋ ではあるまいか. Coloca primero こそ detrás de lo que enfatiza y の justo antes de ではあるまいか; las otras dos piezas caen solas.",
+   "note": "Lo has fallado 3 veces (Días 17, 18 y 19), una de ellas en 1 segundo."
+  },
+  {
+   "id": "d020-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "Veo 〜には当たらない en un texto. ¿Dónde está la opinión del autor?",
+   "meaning": "El autor rechaza la reacción típica (驚く・嘆く・非難する). Su argumento real viene justo después, casi siempre con 〜からだ／〜のだから o con だが. La opción que repite la reacción rechazada es trampa (e)."
+  },
+  {
+   "id": "d020-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "情報検索: me piden cuándo apuntarme con «〜日前まで». ¿Cómo calculo?",
+   "meaning": "Resta los días a la fecha del evento (12 de enero − 5 días = 7 de enero) y apunta cada fecha junto a su curso. Luego comprueba los ※ y ただし: un requisito previo (〜を修了した者に限る) cambia el orden de los pasos."
+  }
+ ]
+}
