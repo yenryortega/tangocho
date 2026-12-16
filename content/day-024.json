@@ -1,0 +1,489 @@
+{
+  "day": 24,
+  "title": "Grammar II: であれ, をもってしても, てはばからない, かと思いきや",
+  "cards": [
+    {
+      "id": "d024-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "一顧だにしない",
+      "reading": "いっこだにしない",
+      "meaning": "no tomar en consideración en absoluto, ignorar por completo",
+      "example": "その提案は会議で一顧だにされなかった。",
+      "exampleEs": "La propuesta no fue tomada en consideración en absoluto en la reunión.",
+      "examples": [
+        {
+          "jp": "現場の意見を一顧だにしない経営では、改革は進まない。",
+          "es": "Con una dirección que ignora por completo la opinión de los trabajadores, la reforma no avanzará."
+        },
+        {
+          "jp": "彼は周囲の忠告を一顧だにせず、計画を強行した。",
+          "es": "Sin prestar la menor atención a los consejos de su entorno, sacó adelante el plan a la fuerza."
+        }
+      ],
+      "note": "Registro escrito; casi siempre pasivo (一顧だにされない) o con ず/せず. 一顧 = una mirada; だに = ni siquiera. Sinónimo: まったく考慮しない／相手にしない. ≠ 一考に値する (merece consideración)."
+    },
+    {
+      "id": "d024-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "公言",
+      "reading": "こうげん",
+      "meaning": "declarar públicamente",
+      "example": "社長は、来年度中に海外進出すると公言した。",
+      "exampleEs": "El presidente declaró públicamente que se expandirían al extranjero el próximo año fiscal.",
+      "examples": [
+        {
+          "jp": "「接客にマニュアルは要らない」と公言してはばからない支配人もいる。",
+          "es": "Hay gerentes que no tienen reparo en declarar públicamente que «para atender al cliente no hace falta manual»."
+        },
+        {
+          "jp": "公言した目標を達成できなければ、信頼を失いかねない。",
+          "es": "Si no se logra un objetivo anunciado públicamente, se puede perder la confianza."
+        }
+      ],
+      "note": "公言する／公言してはばからない. ≠ 発言 (cualquier intervención) y 宣言 (proclamación formal)."
+    },
+    {
+      "id": "d024-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "断言",
+      "reading": "だんげん",
+      "meaning": "afirmar tajantemente, asegurar",
+      "example": "この方法なら必ず成功するとは断言できない。",
+      "exampleEs": "No puedo asegurar que con este método se vaya a tener éxito.",
+      "examples": [
+        {
+          "jp": "AIが人間の仕事をすべて奪うと断言する論者もいるが、根拠は乏しい。",
+          "es": "Hay comentaristas que afirman tajantemente que la IA quitará todos los trabajos humanos, pero los fundamentos son escasos."
+        },
+        {
+          "jp": "担当者は「納期は守れます」と断言した。",
+          "es": "El responsable aseguró: «Cumpliremos el plazo de entrega»."
+        }
+      ],
+      "note": "断言する／断言できない／断言はできない. En 読解, un 断言 ajeno suele ser criticado por el autor (trampa a/e)."
+    },
+    {
+      "id": "d024-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "豪語",
+      "reading": "ごうご",
+      "meaning": "fanfarronear, alardear",
+      "example": "彼は一人で売り上げを倍にしてみせると豪語した。",
+      "exampleEs": "Alardeó de que él solo duplicaría las ventas.",
+      "examples": [
+        {
+          "jp": "「負けるはずがない」と豪語していたチームが、初戦で敗れた。",
+          "es": "El equipo que presumía de que «era imposible que perdiera» cayó en el primer partido."
+        },
+        {
+          "jp": "世界一のサービスを提供すると豪語するだけの実力があるのだろうか。",
+          "es": "¿Tendrán realmente la capacidad que justifique presumir de ofrecer el mejor servicio del mundo?"
+        }
+      ],
+      "note": "Matiz negativo: afirmar algo grande con exceso de confianza. Escala: 述べる < 断言する < 豪語する."
+    },
+    {
+      "id": "d024-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "拍子抜け",
+      "reading": "ひょうしぬけ",
+      "meaning": "decepción por algo que resulta mucho más fácil o simple de lo esperado; quedarse desinflado",
+      "example": "厳しい審査を覚悟していたが、拍子抜けするほどあっさり通った。",
+      "exampleEs": "Me esperaba un examen duro, pero pasó con una facilidad casi decepcionante.",
+      "examples": [
+        {
+          "jp": "年末の道路は混むと思いきや、拍子抜けするほど空いていた。",
+          "es": "Uno pensaría que las carreteras de fin de año estarían colapsadas, pero estaban sorprendentemente vacías."
+        },
+        {
+          "jp": "大型の台風と聞いていたが、雨も風も弱く拍子抜けした。",
+          "es": "Nos habían dicho que era un tifón fuerte, pero la lluvia y el viento fueron flojos y nos quedamos desinflados."
+        }
+      ],
+      "note": "拍子抜けする／拍子抜けするほど. 拍子 = ひょうし (ritmo). No es «decepción» por algo malo (がっかり), sino por tensión que se desinfla."
+    },
+    {
+      "id": "d024-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "寡占",
+      "reading": "かせん",
+      "meaning": "oligopolio",
+      "example": "国内の携帯電話市場は、大手三社による寡占状態が続いている。",
+      "exampleEs": "El mercado nacional de telefonía móvil sigue en situación de oligopolio de tres grandes compañías.",
+      "examples": [
+        {
+          "jp": "規制緩和で競争が進むかと思いきや、かえって寡占化が進んだ。",
+          "es": "Se esperaba que la desregulación aumentara la competencia, pero en cambio avanzó la oligopolización."
+        },
+        {
+          "jp": "寡占市場では、価格が下がりにくいと言われる。",
+          "es": "Se dice que en un mercado oligopolístico los precios difícilmente bajan."
+        }
+      ],
+      "note": "寡 = か (pocos, 寡黙 かもく). 寡占 (pocos) vs 独占 どくせん (monopolio). Colocaciones: 寡占状態／寡占化が進む."
+    },
+    {
+      "id": "d024-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "見通す",
+      "reading": "みとおす",
+      "meaning": "prever, ver de antemano (a lo lejos o en el futuro)",
+      "example": "数年先の需要を正確に見通すのは難しい。",
+      "exampleEs": "Es difícil prever con precisión la demanda de dentro de unos años.",
+      "examples": [
+        {
+          "jp": "膨大なデータを駆使して、数日先の大雪を見通せるようになった。",
+          "es": "Haciendo pleno uso de enormes cantidades de datos, se ha llegado a poder prever grandes nevadas con varios días de antelación."
+        },
+        {
+          "jp": "先行きを見通せない中で、企業は投資に慎重になっている。",
+          "es": "En una situación en que no se puede prever el futuro, las empresas se vuelven prudentes con la inversión."
+        }
+      ],
+      "note": "名詞: 見通し (previsión): 見通しが立たない／見通しが甘い. ≠ 見渡す (abarcar con la vista algo amplio ahora)."
+    },
+    {
+      "id": "d024-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "怠慢",
+      "reading": "たいまん",
+      "meaning": "negligencia, dejadez (en el deber)",
+      "example": "点検を怠ったのは、明らかに管理者の怠慢だ。",
+      "exampleEs": "Que se omitiera la inspección es claramente negligencia del responsable.",
+      "examples": [
+        {
+          "jp": "予報が外れたのを気象台の怠慢だと責めるのは筋違いだ。",
+          "es": "Culpar a la agencia meteorológica de negligencia porque falló el pronóstico está fuera de lugar."
+        },
+        {
+          "jp": "職務怠慢を理由に、処分を受けた。",
+          "es": "Fue sancionado por negligencia en sus funciones."
+        }
+      ],
+      "note": "職務怠慢 es colocación fija. 怠 = たい／おこた(る). ≠ 怠惰 (たいだ, pereza como carácter)."
+    },
+    {
+      "id": "d024-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "取り違える",
+      "reading": "とりちがえる",
+      "meaning": "confundir (una cosa por otra), malinterpretar",
+      "example": "予約の日付を取り違えて、お客様にご迷惑をおかけした。",
+      "exampleEs": "Confundimos la fecha de la reserva y causamos molestias al cliente.",
+      "examples": [
+        {
+          "jp": "予報を「約束」と取り違えている人が少なくない。",
+          "es": "No son pocos los que confunden un pronóstico con una «promesa»."
+        },
+        {
+          "jp": "質問の意図を取り違えたまま答えてしまった。",
+          "es": "Respondí habiendo malinterpretado la intención de la pregunta."
+        }
+      ],
+      "note": "AをBと取り違える. Matiz de error por descuido. ≠ 間違える (más general) y 履き違える (confundir conceptos: 自由を履き違える)."
+    },
+    {
+      "id": "d024-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "織り込む",
+      "reading": "おりこむ",
+      "meaning": "tener en cuenta de antemano, incorporar (un riesgo, un supuesto)",
+      "example": "為替の変動を織り込んだうえで、予算を組んだ。",
+      "exampleEs": "Elaboramos el presupuesto teniendo en cuenta de antemano la fluctuación del tipo de cambio.",
+      "examples": [
+        {
+          "jp": "外れる可能性を織り込んで備えることが大切だ。",
+          "es": "Lo importante es prepararse teniendo en cuenta la posibilidad de que falle."
+        },
+        {
+          "jp": "市場はすでに利上げを織り込んでいる。",
+          "es": "El mercado ya ha descontado la subida de tipos."
+        }
+      ],
+      "note": "Muy usado en economía: 〜を織り込み済み (ya descontado). Literal: tejer dentro de una tela (織る)."
+    },
+    {
+      "id": "d024-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "醍醐味",
+      "reading": "だいごみ",
+      "meaning": "el verdadero placer, la esencia de algo",
+      "example": "新雪を滑ることこそ、スキーの醍醐味だ。",
+      "exampleEs": "Esquiar sobre nieve virgen es precisamente el verdadero placer del esquí.",
+      "examples": [
+        {
+          "jp": "結論に至るまでの回り道を追体験することこそ、読書の醍醐味ではないだろうか。",
+          "es": "¿No es acaso revivir el rodeo hasta llegar a la conclusión el auténtico placer de la lectura?"
+        },
+        {
+          "jp": "自分で企画した仕事が形になるのは、この職の醍醐味だ。",
+          "es": "Ver tomar forma un trabajo que uno mismo ha planificado es la esencia de este oficio."
+        }
+      ],
+      "note": "Se usa con こそ y の: 〜の醍醐味を味わう. Kanji difícil: 醍醐 = だいご (derivado lácteo en el budismo)."
+    },
+    {
+      "id": "d024-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "追体験",
+      "reading": "ついたいけん",
+      "meaning": "revivir (la experiencia de otro), experimentar indirectamente",
+      "example": "小説を通して、主人公の苦悩を追体験する。",
+      "exampleEs": "A través de la novela revivimos la angustia del protagonista.",
+      "examples": [
+        {
+          "jp": "先人の試行錯誤を追体験することで、理解が深まる。",
+          "es": "Al revivir el ensayo y error de nuestros predecesores, la comprensión se profundiza."
+        },
+        {
+          "jp": "この展示は、雪国の暮らしを追体験できるように工夫されている。",
+          "es": "Esta exposición está pensada para que se pueda experimentar en primera persona la vida en el país de la nieve."
+        }
+      ],
+      "note": "追体験する／追体験できる. 追 = seguir los pasos de otro."
+    },
+    {
+      "id": "d024-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "細切れ",
+      "reading": "こまぎれ",
+      "meaning": "fragmentado, troceado",
+      "example": "会議が多く、作業時間が細切れになっている。",
+      "exampleEs": "Con tantas reuniones, el tiempo de trabajo está fragmentado.",
+      "examples": [
+        {
+          "jp": "画面では資料の全体を見渡しにくく、議論が細切れになることもある。",
+          "es": "En pantalla cuesta abarcar el documento entero y a veces la discusión se fragmenta."
+        },
+        {
+          "jp": "細切れの時間を活用して単語を覚える。",
+          "es": "Aprovechar los ratos sueltos para memorizar palabras."
+        }
+      ],
+      "note": "Lectura こまぎれ (no ほそぎれ). 細切れの時間／細切れになる. Originalmente: carne en trozos pequeños (豚の細切れ)."
+    },
+    {
+      "id": "d024-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "見渡す",
+      "reading": "みわたす",
+      "meaning": "abarcar con la vista, echar una mirada de conjunto",
+      "example": "山頂からは、ニセコの町全体が見渡せる。",
+      "exampleEs": "Desde la cima se puede abarcar con la vista todo el pueblo de Niseko.",
+      "examples": [
+        {
+          "jp": "業界全体を見渡しても、これほど手厚い制度は珍しい。",
+          "es": "Aun mirando el sector en su conjunto, un sistema tan generoso es poco común."
+        },
+        {
+          "jp": "会議室を見渡したが、担当者の姿はなかった。",
+          "es": "Recorrí con la vista la sala de reuniones, pero el responsable no estaba."
+        }
+      ],
+      "note": "Espacio presente y amplio (全体を見渡す). ≠ 見通す (prever lo que viene) y 見下ろす (mirar desde arriba)."
+    },
+    {
+      "id": "d024-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "屈指",
+      "reading": "くっし",
+      "meaning": "uno de los mejores, de primer orden",
+      "example": "この地域は、世界屈指のパウダースノーで知られている。",
+      "exampleEs": "Esta zona es conocida por tener una de las mejores nieves polvo del mundo.",
+      "examples": [
+        {
+          "jp": "世界屈指の研究チームの頭脳をもってしても、原因はまだ解明されていない。",
+          "es": "Ni con el talento de uno de los mejores equipos de investigación del mundo se ha esclarecido aún la causa."
+        },
+        {
+          "jp": "彼は国内屈指の交渉人として知られる。",
+          "es": "Es conocido como uno de los mejores negociadores del país."
+        }
+      ],
+      "note": "Siempre 〜屈指の＋N: 世界屈指／国内屈指／業界屈指. Lit. «uno de los que se cuentan doblando los dedos». Sin. 有数 (ゆうすう)."
+    },
+    {
+      "id": "d024-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "解明",
+      "reading": "かいめい",
+      "meaning": "esclarecimiento, dilucidación (de una causa, un misterio)",
+      "example": "事故の原因は、いまだに解明されていない。",
+      "exampleEs": "La causa del accidente todavía no se ha esclarecido.",
+      "examples": [
+        {
+          "jp": "脳の仕組みの解明には、まだ時間がかかるだろう。",
+          "es": "Esclarecer el funcionamiento del cerebro llevará todavía tiempo."
+        },
+        {
+          "jp": "不正の全容解明が急がれる。",
+          "es": "Urge esclarecer todo el alcance del fraude."
+        }
+      ],
+      "note": "原因／仕組み／全容＋の解明. ≠ 説明 (explicar a otros) y 判明 (はんめい, quedar claro por sí solo: 原因が判明した)."
+    },
+    {
+      "id": "d024-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "適任",
+      "reading": "てきにん",
+      "meaning": "idóneo para un puesto o tarea",
+      "example": "今回の交渉には、仕入れに詳しい彼女が適任だ。",
+      "exampleEs": "Para esta negociación, ella, que conoce bien las compras, es la persona idónea.",
+      "examples": [
+        {
+          "jp": "彼は自分こそこの役職の適任者だと公言してはばからない。",
+          "es": "No tiene reparo en declarar públicamente que él es precisamente la persona idónea para este cargo."
+        },
+        {
+          "jp": "適任者が見つかるまで、私が代行します。",
+          "es": "Hasta que se encuentre a la persona idónea, yo lo sustituiré."
+        }
+      ],
+      "note": "適任だ／適任者. ≠ 適性 (aptitud, Día 14) y 適切 (adecuado, para cosas)."
+    },
+    {
+      "id": "d024-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "駆使",
+      "reading": "くし",
+      "meaning": "hacer pleno uso, manejar con soltura (técnicas, idiomas)",
+      "example": "三か国語を駆使して、海外の取引先と交渉する。",
+      "exampleEs": "Negocia con proveedores extranjeros manejando con soltura tres idiomas.",
+      "examples": [
+        {
+          "jp": "スーパーコンピューターを駆使することで、予報の精度は飛躍的に向上した。",
+          "es": "Gracias al pleno uso de supercomputadoras, la precisión de los pronósticos mejoró espectacularmente."
+        },
+        {
+          "jp": "最新技術を駆使した新しい客室が完成した。",
+          "es": "Se terminaron las nuevas habitaciones que aprovechan a fondo la tecnología más avanzada."
+        }
+      ],
+      "note": "Objeto: 技術・知識・言語・データ. 駆使する／〜を駆使した＋N. Registro escrito."
+    },
+    {
+      "id": "d024-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜であれ／〜であれ〜であれ",
+      "reading": "であれ",
+      "meaning": "sea (lo que sea) / ya sea A o B: el principio que sigue vale en todos los casos",
+      "example": "理由はどうであれ、無断で欠勤することは許されない。",
+      "exampleEs": "Sea cual sea el motivo, no se permite faltar sin avisar.",
+      "examples": [
+        {
+          "jp": "大企業であれ中小企業であれ、人材の確保は避けて通れない課題だ。",
+          "es": "Ya sea una gran empresa o una pyme, asegurar talento es un reto ineludible."
+        },
+        {
+          "jp": "たとえ一時的な措置であれ、規則を曲げれば前例となる。",
+          "es": "Aunque sea una medida temporal, si se dobla la norma se convierte en precedente."
+        }
+      ],
+      "note": "N＋であれ; 疑問詞(何・誰・どこ・どう)＋であれ; AであれBであれ. Escrito y formal (≈ でも／にせよ／にしろ). Lo que va detrás es la afirmación general del autor: la concesión no cambia la conclusión."
+    },
+    {
+      "id": "d024-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜をもってしても",
+      "reading": "をもってしても",
+      "meaning": "ni siquiera con (un medio poderoso) se puede…",
+      "example": "最新の技術をもってしても、地震を正確に予知することはできない。",
+      "exampleEs": "Ni siquiera con la tecnología más avanzada se puede predecir con exactitud un terremoto.",
+      "examples": [
+        {
+          "jp": "彼の交渉力をもってしても、仕入れ価格の値上げは避けられなかった。",
+          "es": "Ni siquiera con su capacidad de negociación se pudo evitar la subida del precio de compra."
+        },
+        {
+          "jp": "人間の知恵をもってしても解けない謎が、宇宙にはまだ数多く残されている。",
+          "es": "En el universo quedan muchos misterios que ni con toda la sabiduría humana pueden resolverse."
+        }
+      ],
+      "note": "N＋をもってしても＋(否定・困難). N es algo valorado como muy capaz. ≠ をもって (medio con éxito / fecha límite) y ≠ をもってすれば (si se usa X, sí se puede)."
+    },
+    {
+      "id": "d024-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜てはばからない",
+      "reading": "てはばからない",
+      "meaning": "no tener reparo en (decir/afirmar abiertamente)",
+      "example": "彼は「接客にマニュアルは要らない」と公言してはばからない。",
+      "exampleEs": "No tiene reparo en declarar públicamente que para atender al cliente no hace falta manual.",
+      "examples": [
+        {
+          "jp": "AIが仕事をすべて奪うと断言してはばからない論者もいる。しかし、事はそう単純ではない。",
+          "es": "Hay comentaristas que no dudan en afirmar tajantemente que la IA quitará todos los trabajos. Sin embargo, la cosa no es tan simple."
+        },
+        {
+          "jp": "社長は今期の赤字を「想定内」と言ってはばからなかった。",
+          "es": "El presidente no tuvo reparo en decir que las pérdidas del periodo eran «previstas»."
+        }
+      ],
+      "note": "Vて＋はばからない; casi siempre con 言って／公言して／断言して／豪語して. Describe a otros (no a uno mismo). En 読解 señala una opinión ajena que el autor suele rebatir (trampa e). ≠ はばかる (tener reparo)."
+    },
+    {
+      "id": "d024-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜かと思いきや",
+      "reading": "かとおもいきや",
+      "meaning": "cuando uno pensaba que…, resulta que (lo contrario)",
+      "example": "大雪で客足が落ちるかと思いきや、むしろ予約は増えた。",
+      "exampleEs": "Uno pensaría que con la gran nevada bajarían los clientes, pero de hecho aumentaron las reservas.",
+      "examples": [
+        {
+          "jp": "簡単な手続きかと思いきや、書類を五種類も求められた。",
+          "es": "Pensaba que sería un trámite sencillo, pero me pidieron nada menos que cinco tipos de documentos."
+        },
+        {
+          "jp": "規制緩和で競争が活発になるかと思いきや、大手による寡占がかえって進んだ。",
+          "es": "Se esperaba que la desregulación activara la competencia, pero en cambio avanzó el oligopolio de los grandes."
+        }
+      ],
+      "note": "普通形(＋か)＋と思いきや (N/Naだ: Nか と思いきや). Expectativa → realidad contraria; lo importante va detrás. No con la voluntad propia. ≠ かと思うと (justo después de…, sucesión rápida)."
+    },
+    {
+      "id": "d024-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Qué hago cuando veo 〜てはばからない en un texto?",
+      "meaning": "Marca esa idea como opinión ajena (A). Busca el しかし／だが siguiente: ahí empieza la voz del autor. La opción que repite lo que «afirman sin reparo» suele ser la trampa (e)."
+    },
+    {
+      "id": "d024-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "〜をもって, 〜をもってしても, 〜をもってすれば: ¿cómo los distingo rápido?",
+      "meaning": "Mira el final: をもって + logro o fecha (以上をもって終了); をもってしても + negación (〜できない); をもってすれば + posibilidad (〜できる). Si el final es negativo, es をもってしても."
+    },
+    {
+      "id": "d024-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Último hueco de un 文章の文法 con であれ: ¿qué compruebo?",
+      "meaning": "Que lo que sigue sea un principio general que no cambia (最後に判断するのは私たちだ). Si lo que sigue depende de la condición, no es であれ sino いかんで／次第で."
+    }
+  ]
+}
