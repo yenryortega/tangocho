@@ -1,0 +1,476 @@
+{
+ "day": 25,
+ "title": "Reading II: long opinion essay (memory and records)",
+ "cards": [
+  {
+   "id": "d025-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "忘却",
+   "reading": "ぼうきゃく",
+   "meaning": "olvido",
+   "example": "時間による忘却は、つらい経験を和らげる働きもある。",
+   "exampleEs": "El olvido que trae el tiempo también sirve para suavizar las experiencias dolorosas.",
+   "examples": [
+    {
+     "jp": "その事件は、今では人々の記憶から忘却されつつある。",
+     "es": "Aquel incidente está cayendo hoy en el olvido de la gente."
+    },
+    {
+     "jp": "忘却を恐れて、何でも写真に撮っておく人が多い。",
+     "es": "Mucha gente, por miedo al olvido, fotografía cualquier cosa."
+    }
+   ],
+   "note": "Escrito/ensayo. Colocaciones: 忘却の彼方(かなた)へ, 忘却される. ≠ 物忘れ (despistes cotidianos)."
+  },
+  {
+   "id": "d025-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "抽出",
+   "reading": "ちゅうしゅつ",
+   "meaning": "extracción (de datos, de lo esencial)",
+   "example": "膨大なデータから、購買傾向を抽出する。",
+   "exampleEs": "Extraer tendencias de compra a partir de una enorme cantidad de datos.",
+   "examples": [
+    {
+     "jp": "アンケートの自由記述から、主な不満点を抽出した。",
+     "es": "Extrajimos las principales quejas de las respuestas libres de la encuesta."
+    },
+    {
+     "jp": "この調査は、無作為に抽出した千人を対象に行われた。",
+     "es": "Este estudio se hizo con mil personas seleccionadas al azar."
+    }
+   ],
+   "note": "無作為抽出 = muestreo aleatorio. También en química (エキスを抽出する). Lectura: ちゅうしゅつ, no ちゅしゅつ."
+  },
+  {
+   "id": "d025-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "肩代わり",
+   "reading": "かたがわり",
+   "meaning": "asumir algo en lugar de otro (deuda, tarea)",
+   "example": "親会社が子会社の借金を肩代わりした。",
+   "exampleEs": "La empresa matriz asumió la deuda de la filial.",
+   "examples": [
+    {
+     "jp": "便利な道具が、考える作業まで肩代わりしてしまうこともある。",
+     "es": "A veces las herramientas cómodas acaban haciendo por nosotros incluso el trabajo de pensar."
+    },
+    {
+     "jp": "休んだ同僚の仕事を肩代わりして、残業が続いている。",
+     "es": "Llevo días haciendo horas extra cubriendo el trabajo de un compañero de baja."
+    }
+   ],
+   "note": "〜を肩代わりする. Matiz de cargar con algo que correspondía a otro."
+  },
+  {
+   "id": "d025-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "瓦礫",
+   "reading": "がれき",
+   "meaning": "escombros",
+   "example": "地震の後、町は瓦礫の山と化した。",
+   "exampleEs": "Tras el terremoto, la ciudad quedó convertida en un montón de escombros.",
+   "examples": [
+    {
+     "jp": "整理されていない情報は、宝の山どころか瓦礫の山だ。",
+     "es": "La información sin ordenar, lejos de ser un tesoro, es un montón de escombros."
+    },
+    {
+     "jp": "ボランティアが瓦礫の撤去に当たっている。",
+     "es": "Los voluntarios se encargan de retirar los escombros."
+    }
+   ],
+   "note": "Kanji difícil (瓦 = teja). 瓦礫の山／瓦礫の撤去. Metafórico: algo sin valor."
+  },
+  {
+   "id": "d025-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "細部",
+   "reading": "さいぶ",
+   "meaning": "detalle, pormenor",
+   "example": "細部にまでこだわった内装が評判だ。",
+   "exampleEs": "El interior, cuidado hasta el último detalle, tiene buena fama.",
+   "examples": [
+    {
+     "jp": "時間が経つと、記憶の細部は薄れていく。",
+     "es": "Con el tiempo, los detalles del recuerdo se van desvaneciendo."
+    },
+    {
+     "jp": "全体の方針が決まる前に、細部を議論しても仕方がない。",
+     "es": "No tiene sentido discutir los detalles antes de decidir la línea general."
+    }
+   ],
+   "note": "細部にこだわる／細部に宿る (神は細部に宿る). ≠ 詳細 (información detallada)."
+  },
+  {
+   "id": "d025-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "薄れる",
+   "reading": "うすれる",
+   "meaning": "desvanecerse, debilitarse",
+   "example": "年月とともに、当時の記憶は薄れていった。",
+   "exampleEs": "Con los años, el recuerdo de aquella época se fue desvaneciendo.",
+   "examples": [
+    {
+     "jp": "制度が長く続くと、本来の目的への意識が薄れがちだ。",
+     "es": "Cuando un sistema dura mucho, la conciencia de su propósito original tiende a debilitarse."
+    },
+    {
+     "jp": "新しい薬で、痛みが少しずつ薄れてきた。",
+     "es": "Con el nuevo medicamento, el dolor ha ido remitiendo poco a poco."
+    }
+   ],
+   "note": "Intransitivo. Colocaciones: 記憶／関心／危機感が薄れる. ≠ 薄める (diluir, transitivo)."
+  },
+  {
+   "id": "d025-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "膨大",
+   "reading": "ぼうだい",
+   "meaning": "enorme, ingente (cantidad)",
+   "example": "膨大な資料に目を通すだけで一日が終わった。",
+   "exampleEs": "Solo con revisar la ingente documentación se me fue el día.",
+   "examples": [
+    {
+     "jp": "システムの改修には、膨大な費用がかかる。",
+     "es": "La reforma del sistema cuesta una cantidad enorme de dinero."
+    },
+    {
+     "jp": "ネット上の膨大な情報から、信頼できるものを選ぶのは難しい。",
+     "es": "Es difícil elegir lo fiable entre la ingente información de internet."
+    }
+   ],
+   "note": "Solo para cantidades (データ・費用・時間・資料). No para tamaño físico de una cosa (×膨大な建物 → 巨大な建物)."
+  },
+  {
+   "id": "d025-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "文字起こし",
+   "reading": "もじおこし",
+   "meaning": "transcripción (de audio)",
+   "example": "会議の録音を文字起こしして共有する。",
+   "exampleEs": "Transcribir la grabación de la reunión y compartirla.",
+   "examples": [
+    {
+     "jp": "AIの文字起こしは便利だが、固有名詞の誤りが多い。",
+     "es": "La transcripción por IA es cómoda, pero comete muchos errores con los nombres propios."
+    },
+    {
+     "jp": "インタビューの文字起こしに丸一日かかった。",
+     "es": "La transcripción de la entrevista me llevó un día entero."
+    }
+   ],
+   "note": "〜を文字起こしする. Palabra de oficina muy actual."
+  },
+  {
+   "id": "d025-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "議事録",
+   "reading": "ぎじろく",
+   "meaning": "acta de reunión",
+   "example": "会議の後、議事録を作成して関係者に送る。",
+   "exampleEs": "Después de la reunión, se redacta el acta y se envía a los interesados.",
+   "examples": [
+    {
+     "jp": "決定事項は、必ず議事録に残しておいてください。",
+     "es": "Dejen siempre constancia de lo decidido en el acta."
+    },
+    {
+     "jp": "議事録を読み返して、言った言わないの争いを防ぐ。",
+     "es": "Releer el acta para evitar discusiones de 'yo no dije eso'."
+    }
+   ],
+   "note": "議事録を取る／作成する／残す. 言った言わない = discusión sobre quién dijo qué."
+  },
+  {
+   "id": "d025-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "地道",
+   "reading": "じみち",
+   "meaning": "constante y sin brillo, paciente",
+   "example": "地道な努力が、やがて信頼につながる。",
+   "exampleEs": "El esfuerzo constante y discreto acaba llevando a la confianza.",
+   "examples": [
+    {
+     "jp": "派手な宣伝より、地道な営業活動が成果を上げた。",
+     "es": "Más que la publicidad llamativa, dio resultado el trabajo comercial paciente."
+    },
+    {
+     "jp": "彼は二十年間、地道に研究を続けてきた。",
+     "es": "Lleva veinte años investigando con constancia."
+    }
+   ],
+   "note": "Na: 地道な努力／地道に続ける. Valoración positiva. Lectura じみち (no ちどう)."
+  },
+  {
+   "id": "d025-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "大胆",
+   "reading": "だいたん",
+   "meaning": "audaz, atrevido",
+   "example": "大胆な改革なくして、経営の立て直しはできない。",
+   "exampleEs": "Sin una reforma audaz no se puede reflotar la empresa.",
+   "examples": [
+    {
+     "jp": "迷ったときは、思い切って大胆に捨てることも必要だ。",
+     "es": "Cuando dudas, a veces hay que atreverse a desechar con audacia."
+    },
+    {
+     "jp": "彼女の大胆な提案に、会議室は静まり返った。",
+     "es": "Ante su propuesta atrevida, la sala de reuniones quedó en silencio."
+    }
+   ],
+   "note": "大胆な発想／決断／改革. Antónimo: 慎重 (prudente)."
+  },
+  {
+   "id": "d025-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "即答",
+   "reading": "そくとう",
+   "meaning": "respuesta inmediata",
+   "example": "その場で即答できる質問ではない。",
+   "exampleEs": "No es una pregunta que se pueda responder en el acto.",
+   "examples": [
+    {
+     "jp": "条件については、即答を避けて社内で検討します。",
+     "es": "Sobre las condiciones, evitaremos responder en el acto y lo estudiaremos internamente."
+    },
+    {
+     "jp": "彼は値引きの要求に即答で応じた。",
+     "es": "Accedió al instante a la petición de descuento."
+    }
+   ],
+   "note": "即答を避ける／即答できない (muy útil en negociación). Relacionado: 即座に (Día 9)."
+  },
+  {
+   "id": "d025-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "持ち帰る",
+   "reading": "もちかえる",
+   "meaning": "llevarse (un asunto) para estudiarlo",
+   "example": "この件は一度持ち帰って検討させてください。",
+   "exampleEs": "Permítame llevarme este asunto y estudiarlo.",
+   "examples": [
+    {
+     "jp": "会議で出た意見を部署に持ち帰って共有した。",
+     "es": "Me llevé las opiniones de la reunión a mi departamento y las compartí."
+    },
+    {
+     "jp": "店内で食べずに、弁当を持ち帰る客が増えた。",
+     "es": "Han aumentado los clientes que se llevan la comida en vez de comer en el local."
+    }
+   ],
+   "note": "En negocios: 持ち帰って検討する = no decidir en el acto (frase de keigo muy frecuente)."
+  },
+  {
+   "id": "d025-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "届け出",
+   "reading": "とどけで",
+   "meaning": "notificación oficial, aviso por escrito",
+   "example": "休日出勤の場合は、事前に届け出が必要です。",
+   "exampleEs": "Para trabajar en día festivo es necesario notificarlo con antelación.",
+   "examples": [
+    {
+     "jp": "住所が変わったら、十四日以内に届け出をしなければならない。",
+     "es": "Si cambias de dirección, debes notificarlo en un plazo de catorce días."
+    },
+    {
+     "jp": "届け出のない方は、施設を利用できません。",
+     "es": "Quien no haya presentado la notificación no podrá usar las instalaciones."
+    }
+   ],
+   "note": "Verbo: 届け出る. En 情報検索 suele ir con 期限 (〜までに届け出ること)."
+  },
+  {
+   "id": "d025-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "省く",
+   "reading": "はぶく",
+   "meaning": "omitir, ahorrarse",
+   "example": "手間を省くために、申請をオンライン化した。",
+   "exampleEs": "Para ahorrar trabajo, se digitalizó la solicitud.",
+   "examples": [
+    {
+     "jp": "説明の細かい部分は省いて、結論から話します。",
+     "es": "Omitiré los detalles de la explicación y empezaré por la conclusión."
+    },
+    {
+     "jp": "安全確認の手順を省くことは許されない。",
+     "es": "No está permitido saltarse el procedimiento de verificación de seguridad."
+    }
+   ],
+   "note": "手間／無駄／説明を省く. ≠ 除く (excluir de un grupo)."
+  },
+  {
+   "id": "d025-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "宝の山",
+   "reading": "たからのやま",
+   "meaning": "mina de oro, tesoro",
+   "example": "現場の不満は、改善のヒントの宝の山だ。",
+   "exampleEs": "Las quejas del personal son una mina de oro de pistas para mejorar.",
+   "examples": [
+    {
+     "jp": "使われていないデータは、宝の山にもなりうる。",
+     "es": "Los datos que no se usan también pueden ser un tesoro."
+    },
+    {
+     "jp": "活用されなければ、宝の山も持ち腐れだ。",
+     "es": "Si no se aprovecha, hasta un tesoro se echa a perder."
+    }
+   ],
+   "note": "宝の持ち腐れ = tener un tesoro y no usarlo. Contraste típico: 宝の山 ↔ 瓦礫の山."
+  },
+  {
+   "id": "d025-v17",
+   "type": "vocab",
+   "order": 17,
+   "front": "沈黙",
+   "reading": "ちんもく",
+   "meaning": "silencio",
+   "example": "会議で沈黙が続き、司会者が話題を変えた。",
+   "exampleEs": "El silencio se prolongó en la reunión y el moderador cambió de tema.",
+   "examples": [
+    {
+     "jp": "沈黙は、必ずしも同意を意味しない。",
+     "es": "El silencio no significa necesariamente acuerdo."
+    },
+    {
+     "jp": "長い沈黙を破って、彼女が口を開いた。",
+     "es": "Rompiendo un largo silencio, ella tomó la palabra."
+    }
+   ],
+   "note": "沈黙を守る／破る. 沈黙は金 = el silencio es oro."
+  },
+  {
+   "id": "d025-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜ないこともない／〜ないではない",
+   "reading": "ないこともない／ないではない",
+   "meaning": "no es que no…; algo de… sí (afirmación débil)",
+   "example": "工夫次第では、期限内に終わらせられないこともない。",
+   "exampleEs": "Según cómo se haga, no es imposible terminarlo dentro del plazo.",
+   "examples": [
+    {
+     "jp": "彼の言い分も理解できないではないが、規則は規則だ。",
+     "es": "Algo de razón le entiendo, pero las normas son las normas."
+    },
+    {
+     "jp": "値段次第では、購入を考えないこともありません。",
+     "es": "Según el precio, no descartamos plantearnos la compra."
+    }
+   ],
+   "note": "接続: Vない＋こともない／ではない. Doble negación = 'sí, pero poco'. En 読解 suele ser concesión: la opinión real viene tras が／だが. Trampa (f): una opción que dice 'no lo entiende en absoluto' o 'está totalmente de acuerdo' pierde el matiz."
+  },
+  {
+   "id": "d025-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜(よ)うではないか",
+   "reading": "ようではないか",
+   "meaning": "¡hagamos…! (llamada a la acción del autor)",
+   "example": "子どもたちの未来のために、今できることから始めようではないか。",
+   "exampleEs": "Por el futuro de los niños, empecemos por lo que podemos hacer ahora.",
+   "examples": [
+    {
+     "jp": "一度立ち止まって、記録との付き合い方を考え直そうではないか。",
+     "es": "Detengámonos un momento y replanteémonos cómo nos relacionamos con lo que registramos."
+    },
+    {
+     "jp": "反対意見にも耳を傾けようではありませんか。",
+     "es": "¿Por qué no escuchamos también las opiniones contrarias?"
+    }
+   ],
+   "note": "接続: V意向形＋ではないか（ではありませんか）. Registro de discurso/editorial. Casi siempre es la TESIS final: lo que el autor pide al lector. ≠ のではないか (opinión suavizada)."
+  },
+  {
+   "id": "d025-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜ものがある",
+   "reading": "ものがある",
+   "meaning": "tiene algo de…; resulta realmente… (valoración)",
+   "example": "彼のスピーチには、聞く人の心を動かすものがあった。",
+   "exampleEs": "Su discurso tenía algo que conmovía a quienes lo escuchaban.",
+   "examples": [
+    {
+     "jp": "毎日同じ作業を続けるのは、つらいものがある。",
+     "es": "Repetir el mismo trabajo todos los días resulta realmente duro."
+    },
+    {
+     "jp": "若手の成長ぶりには目を見張るものがある。",
+     "es": "El progreso de los jóvenes es realmente asombroso."
+    }
+   ],
+   "note": "接続: V辞書形／Aい／Naな＋ものがある. Expresa la valoración/emoción del autor con contención. ≠ ことがある (a veces ocurre)."
+  },
+  {
+   "id": "d025-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜ばそれまでだ",
+   "reading": "ばそれまでだ",
+   "meaning": "si…, se acabó; si…, no sirve de nada",
+   "example": "どんなに詳しい記録を残しても、読み返さなければそれまでだ。",
+   "exampleEs": "Por muy detallados que sean los registros, si no se releen, no sirven de nada.",
+   "examples": [
+    {
+     "jp": "高価な機械も、使いこなせなければそれまでだ。",
+     "es": "Hasta la máquina más cara no sirve de nada si no se sabe manejar."
+    },
+    {
+     "jp": "「規則だから」と言ってしまえばそれまでだが、それでは誰も納得しない。",
+     "es": "Si dices 'son las normas', ahí se acaba la conversación, pero así nadie queda convencido."
+    }
+   ],
+   "note": "接続: V条件形(ば)＋それまでだ; también 〜たらそれまでだ. Advertencia del autor: X anula todo lo anterior. 〜と言ってしまえばそれまでだが = concesión antes de matizar."
+  },
+  {
+   "id": "d025-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "¿Cómo leo un 長文 de 主張理解 sin perderme?",
+   "meaning": "Una línea por párrafo con su función: 現状／一般論 → 譲歩（確かに） → 転換（しかし） → 例 → 反論への応答 → 結論（つまり）. La tesis casi siempre está en el último párrafo y repite en positivo lo que el autor defendió tras しかし.",
+   "note": "Las preguntas de 下線部 se responden con la frase siguiente al subrayado (paráfrasis)."
+  },
+  {
+   "id": "d025-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "Si el texto dice 〜ないこともない, ¿el autor está de acuerdo?",
+   "meaning": "Solo un poco: es una concesión débil. Descarta las opciones que digan 'está totalmente de acuerdo' o 'no lo entiende en absoluto' (trampa f). Su opinión real llega después de だが／しかし."
+  },
+  {
+   "id": "d025-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "¿Qué hago en 情報検索 cuando veo ※ o ただし?",
+   "meaning": "Lee la condición dos veces y aplícala a la persona de la pregunta: quién (出勤者に限り), qué (昼食のみ), cuándo (horario especial) y si hizo el trámite a tiempo (届け出の期限). Cada condición elimina una opción."
+  },
+  {
+   "id": "d025-t04",
+   "type": "tip",
+   "order": 53,
+   "front": "★ con こそ〜のではあるまいか: ¿cómo no fallar otra vez?",
+   "meaning": "Móntalo desde el final: ① la pieza que termina en な／の va pegada a のではあるまいか; ② delante, lo que la define; ③ こそ va justo después del sustantivo que resalta. Lee la frase completa antes de tocar."
+  }
+ ]
+}
