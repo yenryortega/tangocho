@@ -1,0 +1,447 @@
+{
+ "day": 26,
+ "title": "Listening + double short reading: polite refusals and relief",
+ "cards": [
+  {
+   "id": "d026-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "棚卸し",
+   "reading": "たなおろし",
+   "meaning": "inventario (recuento de existencias)",
+   "example": "年度末の棚卸しで、帳簿と在庫の数が合わないことが分かった。",
+   "exampleEs": "En el inventario de fin de año se descubrió que el libro y las existencias no cuadraban.",
+   "examples": [
+    {
+     "jp": "棚卸しの日は、倉庫の作業で一日が終わってしまう。",
+     "es": "El día de inventario se va entero en trabajo de almacén."
+    },
+    {
+     "jp": "彼は自分の強みと弱みを棚卸しし、転職に備えた。",
+     "es": "Hizo inventario de sus puntos fuertes y débiles y se preparó para cambiar de trabajo."
+    }
+   ],
+   "note": "Sentido figurado: 経験の棚卸し (repasar lo que uno tiene). Verbo: 棚卸しをする."
+  },
+  {
+   "id": "d026-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "見積もり",
+   "reading": "みつもり",
+   "meaning": "presupuesto, cotización; estimación",
+   "example": "業者から届いた見積もりは、予算を二割ほど上回っていた。",
+   "exampleEs": "El presupuesto del proveedor superaba el nuestro en un 20 %.",
+   "examples": [
+    {
+     "jp": "見積もりが甘かったせいで、工期が大幅に延びた。",
+     "es": "Por una estimación optimista, la obra se alargó mucho."
+    },
+    {
+     "jp": "まずはお見積もりだけでもいただけますか。",
+     "es": "¿Podrían enviarnos al menos un presupuesto?"
+    }
+   ],
+   "note": "見積もりを取る／出す／依頼する. 見積もりが甘い = estimación demasiado optimista. Ver 相見積もり."
+  },
+  {
+   "id": "d026-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "納品",
+   "reading": "のうひん",
+   "meaning": "entrega (de mercancía al cliente)",
+   "example": "納品が一週間遅れたため、開業準備に支障が出た。",
+   "exampleEs": "La entrega se retrasó una semana y afectó a la preparación de la apertura.",
+   "examples": [
+    {
+     "jp": "納品の際は、数量と品質を必ず確認してください。",
+     "es": "Al recibir la entrega, comprueben siempre cantidad y calidad."
+    },
+    {
+     "jp": "この業者は、納品期限を守ることで信頼を得てきた。",
+     "es": "Este proveedor se ha ganado la confianza cumpliendo los plazos de entrega."
+    }
+   ],
+   "note": "納品書 = albarán. ≠ 納期 (plazo de entrega). 納品する／納品が遅れる."
+  },
+  {
+   "id": "d026-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "手一杯",
+   "reading": "ていっぱい",
+   "meaning": "desbordado, sin margen",
+   "example": "今週は決算の準備で手一杯で、新しい仕事は引き受けられない。",
+   "exampleEs": "Esta semana estoy desbordado con el cierre contable; no puedo aceptar más trabajo.",
+   "examples": [
+    {
+     "jp": "自分のことで手一杯で、後輩の面倒まで見る余裕がない。",
+     "es": "Con lo mío ya tengo de sobra; no me da para cuidar de los nuevos."
+    },
+    {
+     "jp": "繁忙期は、フロントも予約対応で手一杯になる。",
+     "es": "En temporada alta, recepción también se satura con las reservas."
+    }
+   ],
+   "note": "〜で手一杯だ. Cercano a 精一杯, pero 手一杯 = no cabe más trabajo; 精一杯 = con todas las fuerzas."
+  },
+  {
+   "id": "d026-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "筆を折る",
+   "reading": "ふでをおる",
+   "meaning": "dejar de escribir (abandonar la carrera literaria)",
+   "example": "批評家に酷評され、彼は一時、本気で筆を折ろうと考えた。",
+   "exampleEs": "Tras la crítica feroz, llegó a pensar en serio en dejar de escribir.",
+   "examples": [
+    {
+     "jp": "戦時中、多くの作家が筆を折ることを余儀なくされた。",
+     "es": "Durante la guerra, muchos escritores se vieron obligados a dejar la pluma."
+    },
+    {
+     "jp": "筆を折ったはずの作家が、二十年ぶりに新作を発表した。",
+     "es": "El autor que supuestamente había dejado de escribir publicó una obra nueva tras veinte años."
+    }
+   ],
+   "note": "Modismo literario. Contrario: 筆を執る (ponerse a escribir)."
+  },
+  {
+   "id": "d026-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "物差し",
+   "reading": "ものさし",
+   "meaning": "regla; criterio, vara de medir",
+   "example": "売上という物差しだけで、社員の働きを評価するのは危うい。",
+   "exampleEs": "Es peligroso valorar el trabajo del personal solo con la vara de las ventas.",
+   "examples": [
+    {
+     "jp": "人にはそれぞれ幸せの物差しがある。",
+     "es": "Cada persona tiene su propia vara para medir la felicidad."
+    },
+    {
+     "jp": "自分の物差しで他人を測るべきではない。",
+     "es": "No hay que medir a los demás con la propia vara."
+    }
+   ],
+   "note": "En ensayo casi siempre figurado = 基準. 〜という物差しで測る."
+  },
+  {
+   "id": "d026-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "手を伸ばす",
+   "reading": "てをのばす",
+   "meaning": "extender la mano; probar algo nuevo, expandirse a",
+   "example": "普段は読まない分野の本にも、ときには手を伸ばしてみたい。",
+   "exampleEs": "De vez en cuando quiero probar libros de campos que normalmente no leo.",
+   "examples": [
+    {
+     "jp": "その企業は、食品から化粧品にまで手を伸ばした。",
+     "es": "La empresa se expandió de la alimentación hasta los cosméticos."
+    },
+    {
+     "jp": "棚の上の箱に手を伸ばしたが、届かなかった。",
+     "es": "Estiré la mano hacia la caja de la estantería, pero no llegué."
+    }
+   ],
+   "note": "Figurado: 新しい分野に手を伸ばす (ampliar actividades). ≠ 手を出す (meterse en algo, a menudo arriesgado)."
+  },
+  {
+   "id": "d026-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "補う",
+   "reading": "おぎなう",
+   "meaning": "suplir, compensar",
+   "example": "経験の不足は、準備の丁寧さで補うしかない。",
+   "exampleEs": "La falta de experiencia solo se puede compensar con una preparación cuidadosa.",
+   "examples": [
+    {
+     "jp": "人手不足を補うため、派遣社員を増やした。",
+     "es": "Para suplir la falta de personal, aumentamos los trabajadores temporales."
+    },
+    {
+     "jp": "説明が足りない部分は、資料で補っておいた。",
+     "es": "Lo que faltaba en la explicación lo completé con el material."
+    }
+   ],
+   "note": "不足を補う／欠点を補う. 補足 (ほそく) = complemento."
+  },
+  {
+   "id": "d026-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "置きっぱなし",
+   "reading": "おきっぱなし",
+   "meaning": "dejado ahí (sin recoger)",
+   "example": "通路に台車を置きっぱなしにすると、客がつまずく恐れがある。",
+   "exampleEs": "Si se deja el carro en el pasillo, los clientes pueden tropezar.",
+   "examples": [
+    {
+     "jp": "傘を電車に置きっぱなしにしてしまった。",
+     "es": "Me dejé el paraguas en el tren."
+    },
+    {
+     "jp": "洗濯物を置きっぱなしにしないでと、何度も言っているのに。",
+     "es": "Y eso que te he dicho mil veces que no dejes la ropa ahí tirada."
+    }
+   ],
+   "note": "V-ます＋っぱなし = dejar algo en ese estado (matiz de descuido): 開けっぱなし, 出しっぱなし."
+  },
+  {
+   "id": "d026-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "高騰",
+   "reading": "こうとう",
+   "meaning": "subida brusca (de precios)",
+   "example": "原材料費の高騰を受けて、多くの店が値上げに踏み切った。",
+   "exampleEs": "Ante la subida brusca de las materias primas, muchas tiendas se decidieron a subir precios.",
+   "examples": [
+    {
+     "jp": "都心の地価は、この十年で高騰を続けている。",
+     "es": "El precio del suelo en el centro no ha dejado de dispararse en diez años."
+    },
+    {
+     "jp": "燃料費が高騰し、航空券の価格にも影響が出ている。",
+     "es": "El combustible se ha disparado y afecta también al precio de los billetes de avión."
+    }
+   ],
+   "note": "Prensa: 価格／地価／燃料費が高騰する. Contrario: 暴落 (desplome). ≠ 上昇 (subida neutra)."
+  },
+  {
+   "id": "d026-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "仕入れ",
+   "reading": "しいれ",
+   "meaning": "compra de mercancía (para revender o usar)",
+   "example": "仕入れ価格が上がっても、すぐに販売価格に反映できるわけではない。",
+   "exampleEs": "Aunque suba el precio de compra, no siempre se puede trasladar al precio de venta enseguida.",
+   "examples": [
+    {
+     "jp": "新しい仕入れ先を探すよう、上司から指示された。",
+     "es": "El jefe me pidió que buscara un nuevo proveedor."
+    },
+    {
+     "jp": "地元の農家から直接仕入れることで、鮮度を保っている。",
+     "es": "Mantenemos la frescura comprando directamente a los agricultores locales."
+    }
+   ],
+   "note": "仕入れ先 = proveedor; 仕入れ値 = precio de coste. Verbo: 仕入れる."
+  },
+  {
+   "id": "d026-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "練る",
+   "reading": "ねる",
+   "meaning": "pulir, elaborar (un plan, una idea)",
+   "example": "反対意見を練る時間もないまま、会議は終わってしまった。",
+   "exampleEs": "La reunión terminó sin tiempo siquiera para elaborar objeciones.",
+   "examples": [
+    {
+     "jp": "新商品の販売戦略を、チームで一か月かけて練った。",
+     "es": "El equipo pasó un mes puliendo la estrategia de venta del nuevo producto."
+    },
+    {
+     "jp": "文章は何度も練り直すことで、ようやく読みやすくなる。",
+     "es": "Un texto solo se vuelve legible tras pulirlo una y otra vez."
+    }
+   ],
+   "note": "案／計画／構想を練る. 練り直す = rehacer. Sentido original: amasar."
+  },
+  {
+   "id": "d026-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "精一杯",
+   "reading": "せいいっぱい",
+   "meaning": "con todas las fuerzas; lo máximo posible",
+   "example": "初めて見る資料では、内容を追うだけで精一杯だ。",
+   "exampleEs": "Con un documento que veo por primera vez, bastante tengo con seguir el contenido.",
+   "examples": [
+    {
+     "jp": "結果はどうあれ、精一杯やったのだから悔いはない。",
+     "es": "Sea cual sea el resultado, lo di todo, así que no me arrepiento."
+    },
+    {
+     "jp": "今の給料では、家賃を払うのが精一杯だ。",
+     "es": "Con este sueldo, apenas me llega para pagar el alquiler."
+    }
+   ],
+   "note": "〜だけで精一杯 = apenas me da para. Ver 手一杯."
+  },
+  {
+   "id": "d026-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "弾みがつく",
+   "reading": "はずみがつく",
+   "meaning": "coger impulso",
+   "example": "最初の契約が取れたことで、営業活動に弾みがついた。",
+   "exampleEs": "Conseguir el primer contrato dio impulso a la actividad comercial.",
+   "examples": [
+    {
+     "jp": "観光客の回復に弾みをつけるため、市は新たな催しを企画した。",
+     "es": "Para impulsar la recuperación del turismo, la ciudad organizó un nuevo evento."
+    },
+    {
+     "jp": "一度弾みがつくと、仕事は驚くほど速く進む。",
+     "es": "Una vez se coge ritmo, el trabajo avanza asombrosamente rápido."
+    }
+   ],
+   "note": "Colocación: 弾みが「つく」／弾みを「つける」, nunca かかる (eso es 拍車がかかる). 〜た弾みで = por el impulso de."
+  },
+  {
+   "id": "d026-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "見切りをつける",
+   "reading": "みきりをつける",
+   "meaning": "dar por perdido, abandonar (tras juzgarlo inútil)",
+   "example": "赤字が続く事業に見切りをつけ、主力分野に人員を集めた。",
+   "exampleEs": "Abandonaron el negocio deficitario y concentraron al personal en el área principal.",
+   "examples": [
+    {
+     "jp": "会社の将来に見切りをつけて、彼は独立した。",
+     "es": "Dio por perdido el futuro de la empresa y se independizó."
+    },
+    {
+     "jp": "早めに見切りをつけるのも、経営者の大事な判断だ。",
+     "es": "Saber cortar a tiempo también es una decisión clave del gestor."
+    }
+   ],
+   "note": "Colocación fija: 見切りを「つける」. 見切り発車 = arrancar sin estar listo; 見切り品 = artículo rebajado."
+  },
+  {
+   "id": "d026-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜は山々だが",
+   "reading": "やまやまだが",
+   "meaning": "me encantaría…, pero (no puedo)",
+   "example": "手伝いたいのは山々だが、今週は決算で手一杯なんだ。",
+   "exampleEs": "Me encantaría ayudarte, pero esta semana estoy desbordado con el cierre.",
+   "examples": [
+    {
+     "jp": "値下げに応じたいのは山々ですが、仕入れ価格の高騰でこれ以上は難しいのです。",
+     "es": "Nos gustaría mucho bajar el precio, pero con la subida del coste de compra no podemos más."
+    },
+    {
+     "jp": "旅行に行きたいのは山々だけど、繁忙期は休みが取れない。",
+     "es": "Ganas de viajar no me faltan, pero en temporada alta no puedo coger vacaciones."
+    }
+   ],
+   "note": "接続: V-たい／V-たいの＋は山々だ(が／けど); también N(気持ち)は山々. Siempre va seguido de un «pero no». En 聴解 = rechazo educado: la respuesta adecuada acepta la negativa."
+  },
+  {
+   "id": "d026-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜にしたって",
+   "reading": "にしたって",
+   "meaning": "incluso X (tampoco es excepción); aunque…",
+   "example": "部長にしたって、最初からこの案に賛成していたわけではない。",
+   "exampleEs": "Incluso el director no estaba a favor de este plan desde el principio.",
+   "examples": [
+    {
+     "jp": "値段にしたって、送料を含めればそれほど差はない。",
+     "es": "Y en cuanto al precio, contando el envío tampoco hay tanta diferencia."
+    },
+    {
+     "jp": "いくら忙しいにしたって、連絡ぐらいはできるはずだ。",
+     "es": "Por muy ocupado que esté, al menos podría avisar."
+    }
+   ],
+   "note": "Versión coloquial de 〜にしても (N にしたって／V・Adj にしたって). Dos usos: «X tampoco es excepción» y concesión «aunque…». Lo que viene después es la opinión del hablante."
+  },
+  {
+   "id": "d026-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜からいいようなものの",
+   "reading": "からいいようなものの",
+   "meaning": "menos mal que…, pero (si no, habría sido grave)",
+   "example": "誰もけがをしなかったからいいようなものの、一歩間違えば大事故だった。",
+   "exampleEs": "Menos mal que nadie se hizo daño, pero por poco es un accidente grave.",
+   "examples": [
+    {
+     "jp": "予備があったからいいようなものの、なければ営業できなかった。",
+     "es": "Menos mal que había repuestos; si no, no habríamos podido abrir."
+    },
+    {
+     "jp": "客が気づかなかったからいいようなものの、あんな間違いは二度と許されない。",
+     "es": "Suerte que el cliente no se dio cuenta, pero un error así no puede repetirse."
+    }
+   ],
+   "note": "接続: forma simple＋からいいようなものの (también 〜からいいものの). Alivio + reproche: lo importante es la segunda mitad (crítica o advertencia)."
+  },
+  {
+   "id": "d026-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜までだ／〜までのことだ",
+   "reading": "までだ／までのことだ",
+   "meaning": "(si no…) simplemente haré X; no es más que X",
+   "example": "取引先が応じないなら、ほかの仕入れ先を探すまでのことだ。",
+   "exampleEs": "Si el proveedor no acepta, simplemente buscaremos otro.",
+   "examples": [
+    {
+     "jp": "うまくいかなければ、やり直すまでだ。",
+     "es": "Si no sale bien, simplemente vuelvo a empezar."
+    },
+    {
+     "jp": "私は当然のことをしたまでです。お礼には及びません。",
+     "es": "No hice más que lo que debía; no hace falta que me lo agradezca."
+    }
+   ],
+   "note": "接続: V-る＋までだ = resolución tranquila ante un obstáculo (なら／ば〜までだ). V-た＋までだ = «solo hice X» (quita importancia). ≠ 〜ばそれまでだ (si pasa X, se acabó todo)."
+  },
+  {
+   "id": "d026-g05",
+   "type": "grammar",
+   "order": 24,
+   "front": "〜といえば〜だ",
+   "reading": "といえば〜だ",
+   "meaning": "X, si se quiere, sí lo es (pero…)",
+   "example": "自分の好みを先回りして示してくれるのだから、便利といえば便利だ。",
+   "exampleEs": "Ya que se adelanta a mis gustos, práctico, si se quiere, sí que es.",
+   "examples": [
+    {
+     "jp": "安いといえば安いが、品質を考えると割高かもしれない。",
+     "es": "Barato, lo que se dice barato, sí; pero mirando la calidad quizá salga caro."
+    },
+    {
+     "jp": "仕方がないといえば仕方がないが、もう少し早く連絡してほしかった。",
+     "es": "Inevitable, lo era; pero me habría gustado que avisaras antes."
+    }
+   ],
+   "note": "接続: misma palabra repetida (Adj／N／V). Concesión tibia como 〜ことは〜が: el autor admite A sin entusiasmo y la opinión real llega después de だが／しかし."
+  },
+  {
+   "id": "d026-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "En 聴解, ¿qué hago al oír 〜は山々だが?",
+   "meaning": "Prepárate para un «no». La persona rechaza con educación: en 即時応答 la respuesta correcta acepta la negativa (いえ、大丈夫です／お忙しいところすみません), nunca la que da por hecho que dijo que sí."
+  },
+  {
+   "id": "d026-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "Pregunta 下線部「なぜか」: ¿dónde está la respuesta?",
+   "meaning": "Casi siempre justo después del subrayado: 〜からだ, 〜ためだ, というのも〜, がゆえに. Señala esa frase y elige la opción que la parafrasea. Si la opción añade una causa que no puedes señalar, es trampa (d) «no aparece en el texto»."
+  },
+  {
+   "id": "d026-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "¿Qué parte cuenta en 〜からいいようなものの o 〜といえば〜だ?",
+   "meaning": "La segunda mitad. La primera es alivio o concesión tibia; la opinión (crítica, advertencia, propuesta) viene después. En las opciones, la mitad concedida suele ser la trampa (e)."
+  }
+ ]
+}
