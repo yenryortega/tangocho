@@ -1,0 +1,450 @@
+{
+ "day": 29,
+ "title": "Vocab & kanji: cause and effect",
+ "cards": [
+  {
+   "id": "d029-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "起因",
+   "reading": "きいん",
+   "meaning": "deberse a, tener su causa en (起因する)",
+   "example": "今回の事故は、点検の不備に起因するものと見られる。",
+   "exampleEs": "Se cree que el accidente se debe a deficiencias en la inspección.",
+   "examples": [
+    {
+     "jp": "納期の遅れは、大雪による物流の混乱に起因しております。",
+     "es": "El retraso en la entrega se debe a los problemas logísticos causados por la nevada."
+    },
+    {
+     "jp": "若者の孤独は、必ずしも性格に起因するわけではない。",
+     "es": "La soledad de los jóvenes no siempre se debe a su carácter."
+    }
+   ],
+   "note": "Siempre 〜に起因する (partícula に). Formal: informes, prensa. Detrás de に va la CAUSA, no el resultado. Suele ser para problemas."
+  },
+  {
+   "id": "d029-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "発端",
+   "reading": "ほったん",
+   "meaning": "origen, punto de partida de un suceso o conflicto",
+   "example": "騒動の発端は、一人の客の書き込みだった。",
+   "exampleEs": "El origen del revuelo fue el comentario de un cliente.",
+   "examples": [
+    {
+     "jp": "両国の対立は、漁業権をめぐる争いが発端となった。",
+     "es": "El enfrentamiento entre los dos países tuvo su origen en una disputa por los derechos de pesca."
+    },
+    {
+     "jp": "話の発端をたどると、十年前の約束に行き着く。",
+     "es": "Si se sigue la historia hasta su origen, se llega a una promesa de hace diez años."
+    }
+   ],
+   "note": "Lectura ほったん, no はったん (como 発作 ほっさ, 発足 ほっそく). 事件・騒動・対立の発端／〜が発端となる. Marca el primer momento, no la causa profunda."
+  },
+  {
+   "id": "d029-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "契機",
+   "reading": "けいき",
+   "meaning": "ocasión que da pie a un cambio importante",
+   "example": "病気を契機に、彼は働き方を根本から見直した。",
+   "exampleEs": "A raíz de una enfermedad, replanteó de raíz su forma de trabajar.",
+   "examples": [
+    {
+     "jp": "この震災を契機として、防災への意識が高まった。",
+     "es": "A raíz de este terremoto creció la conciencia sobre la prevención de desastres."
+    },
+    {
+     "jp": "担当の交代を契機に、発注の手順を整理した。",
+     "es": "Aprovechando el cambio de responsable, ordenamos el procedimiento de pedidos."
+    }
+   ],
+   "note": "〜を契機に／〜を契機として＋cambio. Más formal que きっかけ. No sirve para una causa mecánica (×大雪を契機に遅れた → 大雪のために)."
+  },
+  {
+   "id": "d029-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "引き金",
+   "reading": "ひきがね",
+   "meaning": "detonante (lit. gatillo)",
+   "example": "わずかな値上げが引き金となり、客離れが一気に進んだ。",
+   "exampleEs": "Una pequeña subida de precios fue el detonante y la pérdida de clientes se aceleró de golpe.",
+   "examples": [
+    {
+     "jp": "一つの銀行の破綻が、世界的な金融危機の引き金を引いた。",
+     "es": "La quiebra de un banco desencadenó una crisis financiera mundial."
+    },
+    {
+     "jp": "その一言が口論の引き金になった。",
+     "es": "Aquella frase fue el detonante de la discusión."
+    }
+   ],
+   "note": "〜が引き金となる／引き金を引く. El resultado casi siempre es malo y repentino. Causa inmediata; la profunda puede ser otra."
+  },
+  {
+   "id": "d029-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "温床",
+   "reading": "おんしょう",
+   "meaning": "caldo de cultivo de algo malo",
+   "example": "監視の目が届かない組織は、不正の温床になりやすい。",
+   "exampleEs": "Una organización sin supervisión se convierte fácilmente en caldo de cultivo de irregularidades.",
+   "examples": [
+    {
+     "jp": "貧困は犯罪の温床だと決めつけるのは短絡的だ。",
+     "es": "Es simplista dar por hecho que la pobreza es el caldo de cultivo del crimen."
+    },
+    {
+     "jp": "引き継ぎの曖昧さが、発注ミスの温床となっていた。",
+     "es": "La ambigüedad en los traspasos era el caldo de cultivo de los errores de pedido."
+    }
+   ],
+   "note": "Lectura おんしょう, no おんどこ. 不正・犯罪・差別の温床となる. Es un AMBIENTE duradero, no un hecho puntual (≠ 引き金)."
+  },
+  {
+   "id": "d029-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "元凶",
+   "reading": "げんきょう",
+   "meaning": "el gran culpable, la raíz del mal",
+   "example": "長時間労働こそ、生産性低下の元凶だという声もある。",
+   "exampleEs": "Hay quien dice que las jornadas largas son precisamente las culpables de la baja productividad.",
+   "examples": [
+    {
+     "jp": "会議の多さが残業の元凶と見なされている。",
+     "es": "Se considera que el exceso de reuniones es el gran culpable de las horas extra."
+    },
+    {
+     "jp": "すべての元凶を特定の誰かに求めるのは危うい。",
+     "es": "Es peligroso buscar en una persona concreta la culpa de todo."
+    }
+   ],
+   "note": "Muy fuerte y subjetivo: en un ensayo, 〜が元凶だと言われる suele ser la opinión ajena que el autor va a matizar (trampa e)."
+  },
+  {
+   "id": "d029-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "一因",
+   "reading": "いちいん",
+   "meaning": "una de las causas (no la única)",
+   "example": "人手不足が、サービス低下の一因となっている。",
+   "exampleEs": "La falta de personal es una de las causas del empeoramiento del servicio.",
+   "examples": [
+    {
+     "jp": "制度の複雑さが、利用が伸びない一因だろう。",
+     "es": "La complejidad del sistema será una de las causas de que no aumente su uso."
+    },
+    {
+     "jp": "私の説明不足も一因なので、強くは言えない。",
+     "es": "Como mi falta de explicación también es una de las causas, no puedo quejarme mucho."
+    }
+   ],
+   "note": "〜が一因だ／一因となる. En 読解: si el texto dice 一因 y la opción dice 唯一の原因／最大の原因, es trampa (f) o (a)."
+  },
+  {
+   "id": "d029-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "誘発",
+   "reading": "ゆうはつ",
+   "meaning": "provocar, inducir (una reacción, un problema)",
+   "example": "急な値下げは、過度な価格競争を誘発しかねない。",
+   "exampleEs": "Una bajada brusca de precios puede provocar una guerra de precios excesiva.",
+   "examples": [
+    {
+     "jp": "睡眠不足は、さまざまな病気を誘発する。",
+     "es": "La falta de sueño provoca diversas enfermedades."
+    },
+    {
+     "jp": "雪面への刺激が雪崩を誘発することがある。",
+     "es": "A veces, una perturbación sobre la nieve provoca una avalancha."
+    }
+   ],
+   "note": "〜を誘発する. Un estímulo hace saltar otra cosa: 事故・病気・地震・競争を誘発する. Tono técnico."
+  },
+  {
+   "id": "d029-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "助長",
+   "reading": "じょちょう",
+   "meaning": "fomentar algo malo (sin querer)",
+   "example": "過剰な報道は、かえって不安を助長する。",
+   "exampleEs": "Una cobertura excesiva fomenta, al contrario, la inquietud.",
+   "examples": [
+    {
+     "jp": "こうした表現は、偏見を助長するおそれがある。",
+     "es": "Este tipo de expresiones corre el riesgo de fomentar prejuicios."
+    },
+    {
+     "jp": "返品を無制限に認めれば、無責任な注文を助長しかねない。",
+     "es": "Si aceptamos devoluciones sin límite, podemos fomentar pedidos irresponsables."
+    }
+   ],
+   "note": "Hoy casi siempre negativo: 偏見・不安・格差・依存を助長する. Para algo bueno: 促進する, 後押しする. Señal clara de que el autor critica."
+  },
+  {
+   "id": "d029-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "促す",
+   "reading": "うながす",
+   "meaning": "instar a; favorecer, estimular",
+   "example": "専門家は住民に早めの避難を促した。",
+   "exampleEs": "Los expertos instaron a los vecinos a evacuar pronto.",
+   "examples": [
+    {
+     "jp": "適度な運動は血行を促す。",
+     "es": "El ejercicio moderado estimula la circulación."
+    },
+    {
+     "jp": "仕入先に回答を促すメールを送った。",
+     "es": "Envié un correo al proveedor instándolo a responder."
+    }
+   ],
+   "note": "人に〜を促す (instar) / 成長・発展・反省を促す (favorecer). Positivo o neutro. No confundir la lectura con 催す (もよおす) ni 諭す (さとす)."
+  },
+  {
+   "id": "d029-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "阻害",
+   "reading": "そがい",
+   "meaning": "obstaculizar, impedir el desarrollo",
+   "example": "細かすぎる規則は、社員の自主性を阻害する。",
+   "exampleEs": "Unas reglas demasiado detalladas obstaculizan la autonomía de los empleados.",
+   "examples": [
+    {
+     "jp": "過保護は子どもの成長を阻害しかねない。",
+     "es": "La sobreprotección puede obstaculizar el crecimiento de los niños."
+    },
+    {
+     "jp": "部門間の壁が情報共有を阻害している。",
+     "es": "Las barreras entre departamentos impiden compartir información."
+    }
+   ],
+   "note": "成長・発展・自主性を阻害する／阻害要因. Contrario: 促進. No confundir con 疎外 (そがい, marginar): 疎外感."
+  },
+  {
+   "id": "d029-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "招く",
+   "reading": "まねく",
+   "meaning": "acarrear, provocar (un mal resultado); invitar",
+   "example": "説明を怠れば、無用な誤解を招くことになる。",
+   "exampleEs": "Si se descuidan las explicaciones, se acaban provocando malentendidos innecesarios.",
+   "examples": [
+    {
+     "jp": "判断の遅れが、事態の悪化を招いた。",
+     "es": "La tardanza en decidir acarreó el empeoramiento de la situación."
+    },
+    {
+     "jp": "安易な値下げは、ブランドの価値の低下を招く。",
+     "es": "Las rebajas fáciles acarrean la pérdida de valor de la marca."
+    }
+   ],
+   "note": "誤解・批判・混乱・悪化を招く: como «acarrear», con resultados malos. ≠ もたらす (bueno o malo). También 人を招く = invitar."
+  },
+  {
+   "id": "d029-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "もたらす",
+   "reading": "もたらす",
+   "meaning": "traer consigo, producir (algo bueno o malo)",
+   "example": "技術革新は、私たちの生活に豊かさをもたらした。",
+   "exampleEs": "La innovación técnica trajo prosperidad a nuestra vida.",
+   "examples": [
+    {
+     "jp": "観光客の増加は、町に利益だけでなく混雑ももたらす。",
+     "es": "El aumento de turistas no solo trae beneficios al pueblo, sino también aglomeraciones."
+    },
+    {
+     "jp": "その出会いが、彼の作風に大きな変化をもたらした。",
+     "es": "Aquel encuentro produjo un gran cambio en su estilo."
+    }
+   ],
+   "note": "XがYに〜をもたらす. Neutro: 恩恵・変化・利益・混乱をもたらす. Muy frecuente en ensayos. Sin kanji normalmente."
+  },
+  {
+   "id": "d029-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "連鎖",
+   "reading": "れんさ",
+   "meaning": "cadena, reacción en cadena",
+   "example": "一社の値上げが、業界全体に値上げの連鎖を生んだ。",
+   "exampleEs": "La subida de precios de una empresa generó una cadena de subidas en todo el sector.",
+   "examples": [
+    {
+     "jp": "憎しみの連鎖を断ち切るには、対話が欠かせない。",
+     "es": "Para romper la cadena del odio, el diálogo es imprescindible."
+    },
+    {
+     "jp": "一つの遅れが連鎖し、全工程が狂ってしまった。",
+     "es": "Un solo retraso se encadenó con otros y desbarató todo el proceso."
+    }
+   ],
+   "note": "負の連鎖・連鎖反応・連鎖を断ち切る. También verbo: 連鎖する. ≠ 波及 (Clase 22): se extiende desde un centro."
+  },
+  {
+   "id": "d029-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "派生",
+   "reading": "はせい",
+   "meaning": "derivarse, surgir como ramificación",
+   "example": "一つの問題から、次々と新たな問題が派生した。",
+   "exampleEs": "De un solo problema se fueron derivando otros nuevos.",
+   "examples": [
+    {
+     "jp": "この語は、もともと農業の用語から派生したものだ。",
+     "es": "Esta palabra deriva originalmente de un término agrícola."
+    },
+    {
+     "jp": "本来の議題から派生した話に、時間を取られすぎた。",
+     "es": "Dedicamos demasiado tiempo a un asunto derivado del tema original."
+    }
+   ],
+   "note": "〜から派生する. Neutro. 派生語・派生商品 (derivado). Nace una RAMA nueva; no dice que sea culpa de nadie."
+  },
+  {
+   "id": "d029-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "余波",
+   "reading": "よは",
+   "meaning": "efecto colateral que llega después, coletazo",
+   "example": "円安の余波で、輸入食材の仕入れ価格が上がった。",
+   "exampleEs": "Como coletazo del yen débil, subió el precio de compra de los alimentos importados.",
+   "examples": [
+    {
+     "jp": "大手の倒産の余波は、下請けの小さな会社にまで及んだ。",
+     "es": "Los coletazos de la quiebra de la gran empresa llegaron hasta los pequeños subcontratistas."
+    },
+    {
+     "jp": "台風の余波で、翌日も海は荒れていた。",
+     "es": "Por los coletazos del tifón, el mar siguió agitado al día siguiente."
+    }
+   ],
+   "note": "〜の余波で／〜の余波を受ける. Lectura よは. Casi siempre negativo; literalmente, las olas que quedan tras el viento."
+  },
+  {
+   "id": "d029-v17",
+   "type": "vocab",
+   "order": 17,
+   "front": "代償",
+   "reading": "だいしょう",
+   "meaning": "precio que se paga por conseguir algo",
+   "example": "便利さの代償として、私たちは待つ力を失ったのかもしれない。",
+   "exampleEs": "Como precio por la comodidad, quizá hayamos perdido la capacidad de esperar.",
+   "examples": [
+    {
+     "jp": "成功の代償はあまりにも大きかった。",
+     "es": "El precio del éxito fue demasiado alto."
+    },
+    {
+     "jp": "短い納期を優先した代償が、品質の低下となって表れた。",
+     "es": "El precio de priorizar plazos cortos se manifestó en una bajada de calidad."
+    }
+   ],
+   "note": "〜の代償として／代償を払う／代償が大きい. Muy típico de ensayos: el autor avisa del lado oculto de algo «bueno». ≠ 弁償 (pagar un daño)."
+  },
+  {
+   "id": "d029-v18",
+   "type": "vocab",
+   "order": 18,
+   "front": "所産",
+   "reading": "しょさん",
+   "meaning": "fruto, producto de (un esfuerzo, una época)",
+   "example": "この文化は、長い交易の歴史の所産である。",
+   "exampleEs": "Esta cultura es fruto de una larga historia de comercio.",
+   "examples": [
+    {
+     "jp": "今日の制度は、先人の試行錯誤の所産にほかならない。",
+     "es": "El sistema actual no es sino el fruto del ensayo y error de quienes nos precedieron."
+    },
+    {
+     "jp": "この作品は、偶然の所産ではなく緻密な計算の結果だ。",
+     "es": "Esta obra no es producto de la casualidad, sino resultado de un cálculo minucioso."
+    }
+   ],
+   "note": "〜の所産: escrito, académico. Es el RESULTADO (no el origen). 努力・時代・偶然の所産. ≈ 産物, 成果."
+  },
+  {
+   "id": "d029-v19",
+   "type": "vocab",
+   "order": 19,
+   "front": "ひいては",
+   "reading": "ひいては",
+   "meaning": "y, en última instancia, también… (ampliando el alcance)",
+   "example": "一人の不注意が部署の、ひいては会社全体の信用を傷つける。",
+   "exampleEs": "El descuido de una persona daña el crédito del departamento y, en última instancia, el de toda la empresa.",
+   "examples": [
+    {
+     "jp": "森を守ることは川を、ひいては海を守ることにつながる。",
+     "es": "Proteger el bosque lleva a proteger el río y, por extensión, el mar."
+    },
+    {
+     "jp": "読書は語彙を増やし、ひいては考える力を育てる。",
+     "es": "La lectura amplía el vocabulario y, a la larga, desarrolla la capacidad de pensar."
+    }
+   ],
+   "note": "Une A ⊂ B: de lo pequeño a lo grande (個人→会社→社会). En 読解, lo que va detrás de ひいては suele ser lo que de verdad le importa al autor. ≠ そのうえ (solo añade)."
+  },
+  {
+   "id": "d029-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜に端を発する",
+   "reading": "にたんをはっする",
+   "meaning": "tener su origen en ~, arrancar de ~",
+   "example": "小さな誤解に端を発した対立は、やがて組織全体を巻き込んだ。",
+   "exampleEs": "El conflicto, que arrancó de un pequeño malentendido, acabó arrastrando a toda la organización.",
+   "examples": [
+    {
+     "jp": "米国の金融不安に端を発する不況が、世界中に広がった。",
+     "es": "La recesión que tuvo su origen en la inestabilidad financiera de Estados Unidos se extendió por todo el mundo."
+    },
+    {
+     "jp": "一通の苦情に端を発して、接客の手順が全面的に見直された。",
+     "es": "A partir de una sola queja, se revisó por completo el procedimiento de atención al cliente."
+    }
+   ],
+   "note": "接続: N＋に端を発する／に端を発した＋N／に端を発して. Lectura たん, no はし. Escrito, de prensa. Delante va el comienzo pequeño; detrás, algo que se hizo grande (対立・騒動・危機)."
+  },
+  {
+   "id": "d029-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "¿Qué señales marcan la razón en una pregunta 下線部「なぜか」?",
+   "meaning": "Busca から／ため／というのも〜からだ／〜がゆえに, y también 〜のである, 〜に起因する, その背景には〜がある. A veces la razón solo lleva のである al final del párrafo.",
+   "note": "Trampa típica: una opción que mezcla palabras del texto con una mitad inventada (d). Comprueba las DOS mitades de la opción."
+  },
+  {
+   "id": "d029-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "Un ensayo dice 〜が元凶だと言われる. ¿Es la opinión del autor?",
+   "meaning": "Casi nunca. 元凶 + と言われる es la explicación ajena y simple; el autor suele matizarla después de しかし. Su tesis será «hay otra causa» o «no es la única».",
+   "note": "Opción que repite la idea del 元凶 = trampa (e). Opción que cambia 一因 por 最大の原因 = trampa (f)."
+  },
+  {
+   "id": "d029-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "¿もたらす, 招く o 助長する?",
+   "meaning": "Mira el resultado. Bueno o malo: もたらす. Solo malo: 招く (誤解・悪化). Algo malo que ya existe y crece: 助長する (偏見・不安).",
+   "note": "Para algo bueno que quieres acelerar: 促す／促進する."
+  }
+ ]
+}
