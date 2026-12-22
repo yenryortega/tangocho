@@ -1,0 +1,471 @@
+{
+  "day": 30,
+  "title": "Reading I: from example to general claim",
+  "cards": [
+    {
+      "id": "d030-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "ためらう",
+      "reading": "ためらう",
+      "meaning": "dudar, vacilar antes de actuar",
+      "example": "本当のことを言うべきかどうか、彼は一瞬ためらった。",
+      "exampleEs": "Dudó un instante si debía decir la verdad.",
+      "examples": [
+        {
+          "jp": "費用の大きさから、多くの企業が導入をためらっている。",
+          "es": "Por lo elevado del coste, muchas empresas dudan en implantarlo."
+        },
+        {
+          "jp": "困ったときは、ためらわずにご相談ください。",
+          "es": "Si tiene algún problema, consúltenos sin dudarlo."
+        }
+      ],
+      "note": "Kanji: 躊躇う (casi siempre en kana). Vるの／Vことをためらう; ためらわずに = sin dudar. Es dudar en HACER algo, no dudar de si es verdad (疑う)."
+    },
+    {
+      "id": "d030-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "取り除く",
+      "reading": "とりのぞく",
+      "meaning": "eliminar, quitar de en medio",
+      "example": "改革を進めるには、まず現場の不安を取り除く必要がある。",
+      "exampleEs": "Para avanzar en la reforma, primero hay que disipar la inquietud del personal.",
+      "examples": [
+        {
+          "jp": "作業の前に、機械に詰まったごみを取り除いた。",
+          "es": "Antes de trabajar, retiró la suciedad atascada en la máquina."
+        },
+        {
+          "jp": "制度上の障壁を取り除けば、参入する企業は増えるだろう。",
+          "es": "Si se eliminan las barreras del sistema, probablemente entrarán más empresas."
+        }
+      ],
+      "note": "不安・障害・原因・異物を取り除く. ≠ 省く (Clase 25): saltarse un paso para ahorrar."
+    },
+    {
+      "id": "d030-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "後退",
+      "reading": "こうたい",
+      "meaning": "retroceso",
+      "example": "規制の緩和は、環境政策の後退だと批判された。",
+      "exampleEs": "La relajación de la normativa fue criticada como un retroceso en la política medioambiental.",
+      "examples": [
+        {
+          "jp": "景気が後退し、設備投資を控える企業が増えている。",
+          "es": "La economía retrocede y cada vez más empresas frenan la inversión en equipos."
+        },
+        {
+          "jp": "一歩後退したように見えても、長い目で見れば前進だ。",
+          "es": "Aunque parezca un paso atrás, a la larga es un avance."
+        }
+      ],
+      "note": "Contrario: 前進. 景気後退 = recesión. No confundir con 交代 (こうたい, relevo) ni 衰退 (すいたい, decadencia, Clase 22)."
+    },
+    {
+      "id": "d030-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "むやみに",
+      "reading": "むやみに",
+      "meaning": "sin ton ni son, a lo loco",
+      "example": "むやみに人を増やしても、仕事が速くなるとは限らない。",
+      "exampleEs": "Aunque se contrate gente sin criterio, el trabajo no va necesariamente más rápido.",
+      "examples": [
+        {
+          "jp": "野生の動物に、むやみに近づいてはならない。",
+          "es": "No hay que acercarse a la ligera a los animales salvajes."
+        },
+        {
+          "jp": "経費をむやみに削れば、かえって品質が落ちる。",
+          "es": "Si se recortan gastos sin criterio, lo que se consigue es que baje la calidad."
+        }
+      ],
+      "note": "Suele ir con 〜てはならない／〜ば＋mal resultado. En un ensayo indica que el autor critica el EXCESO, no la acción en sí."
+    },
+    {
+      "id": "d030-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "それなり",
+      "reading": "それなり",
+      "meaning": "a su manera, en su justa medida",
+      "example": "古い慣習にも、それなりの理由があるものだ。",
+      "exampleEs": "Las viejas costumbres también suelen tener sus motivos.",
+      "examples": [
+        {
+          "jp": "努力すれば、それなりの結果はついてくる。",
+          "es": "Si te esfuerzas, llegan resultados acordes."
+        },
+        {
+          "jp": "値段は安いが、品質もそれなりだ。",
+          "es": "Es barato, pero la calidad también es la que cabe esperar."
+        }
+      ],
+      "note": "それなりの＋N／それなりに＋V. En 読解 suele ser una concesión: もちろん、それなりの理由がある。しかし〜. La tesis viene después."
+    },
+    {
+      "id": "d030-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "思わぬ",
+      "reading": "おもわぬ",
+      "meaning": "inesperado, imprevisto",
+      "example": "小さな確認漏れが、思わぬ損害につながった。",
+      "exampleEs": "Un pequeño descuido en la comprobación acabó en un daño inesperado.",
+      "examples": [
+        {
+          "jp": "古い記録が、思わぬところで役に立った。",
+          "es": "Un registro antiguo resultó útil donde menos se esperaba."
+        },
+        {
+          "jp": "新製品は、海外で思わぬ反響を呼んだ。",
+          "es": "El nuevo producto tuvo una repercusión inesperada en el extranjero."
+        }
+      ],
+      "note": "Solo delante de nombre: 思わぬ事故・誤算・ところで. ぬ = ない clásico. ≈ 予想外の, 想定外の (Clase 20)."
+    },
+    {
+      "id": "d030-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "費やす",
+      "reading": "ついやす",
+      "meaning": "gastar, dedicar (tiempo, dinero, esfuerzo)",
+      "example": "彼は半生を、この病気の研究に費やした。",
+      "exampleEs": "Dedicó media vida a investigar esta enfermedad.",
+      "examples": [
+        {
+          "jp": "会議の準備に、丸二日を費やしてしまった。",
+          "es": "Se me fueron dos días enteros en preparar la reunión."
+        },
+        {
+          "jp": "多額の税金を費やした施設が、ほとんど使われていない。",
+          "es": "Unas instalaciones en las que se gastó mucho dinero público apenas se usan."
+        }
+      ],
+      "note": "Trampa de lectura: ついやす, no ひやす ni つやす. 時間・労力・歳月を〜に費やす."
+    },
+    {
+      "id": "d030-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "粘り強い",
+      "reading": "ねばりづよい",
+      "meaning": "tenaz, perseverante",
+      "example": "粘り強い交渉の末、両社はようやく合意に達した。",
+      "exampleEs": "Tras una negociación tenaz, ambas empresas llegaron por fin a un acuerdo.",
+      "examples": [
+        {
+          "jp": "彼女は、答えの出ない問いに粘り強く向き合った。",
+          "es": "Se enfrentó con perseverancia a una pregunta sin respuesta."
+        },
+        {
+          "jp": "地域の住民が、粘り強く反対運動を続けている。",
+          "es": "Los vecinos de la zona mantienen con tenacidad su movimiento de protesta."
+        }
+      ],
+      "note": "Lectura con sonorización: ねばりづよい. Siempre positivo; el lado negativo de insistir es 固執 (Clase 27)."
+    },
+    {
+      "id": "d030-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "引き返す",
+      "reading": "ひきかえす",
+      "meaning": "dar media vuelta, volver atrás",
+      "example": "吹雪が強まり、一行は山頂の手前で引き返した。",
+      "exampleEs": "La ventisca arreció y el grupo dio media vuelta poco antes de la cima.",
+      "examples": [
+        {
+          "jp": "ここまで投資した以上、もう引き返せないと言う役員もいた。",
+          "es": "Algún directivo decía que, habiendo invertido tanto, ya no había vuelta atrás."
+        },
+        {
+          "jp": "忘れ物に気づき、駅から家まで引き返した。",
+          "es": "Me di cuenta de que olvidaba algo y volví de la estación a casa."
+        }
+      ],
+      "note": "Se vuelve por el mismo camino SIN llegar al destino. ≠ 戻る (general), 折り返す (girar en un punto fijado)."
+    },
+    {
+      "id": "d030-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "踏み切る",
+      "reading": "ふみきる",
+      "meaning": "decidirse a dar el paso",
+      "example": "原材料の高騰を受け、同社は値上げに踏み切った。",
+      "exampleEs": "Ante el encarecimiento de las materias primas, la empresa se decidió a subir los precios.",
+      "examples": [
+        {
+          "jp": "政府は、制度の全面的な見直しに踏み切る方針だ。",
+          "es": "El Gobierno tiene previsto lanzarse a una revisión total del sistema."
+        },
+        {
+          "jp": "迷った末に、彼は独立に踏み切った。",
+          "es": "Tras muchas dudas, dio el paso de establecerse por su cuenta."
+        }
+      ],
+      "note": "Siempre 〜に踏み切る (値上げ・実施・廃止). Prensa: decisión difícil tras dudar. Contrario: ためらう."
+    },
+    {
+      "id": "d030-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "迫る",
+      "reading": "せまる",
+      "meaning": "acercarse; apremiar, obligar a",
+      "example": "少子化により、多くの学校が統合を迫られている。",
+      "exampleEs": "Por la baja natalidad, muchos centros se ven obligados a fusionarse.",
+      "examples": [
+        {
+          "jp": "申請の締め切りが、目前に迫っている。",
+          "es": "El plazo de solicitud está a la vuelta de la esquina."
+        },
+        {
+          "jp": "記者たちは、大臣に明確な回答を迫った。",
+          "es": "Los periodistas exigieron al ministro una respuesta clara."
+        }
+      ],
+      "note": "Dos usos: 〜が迫る (se acerca) y 人に〜を迫る (exige). En prensa, 〜を迫られる = verse obligado a: 対応・選択・見直しを迫られる."
+    },
+    {
+      "id": "d030-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "誇る",
+      "reading": "ほこる",
+      "meaning": "enorgullecerse de; contar con (algo destacable)",
+      "example": "この町は、三百年の歴史を誇る祭りで知られる。",
+      "exampleEs": "Este pueblo es conocido por una fiesta que presume de trescientos años de historia.",
+      "examples": [
+        {
+          "jp": "同社は、世界一の販売台数を誇っている。",
+          "es": "La empresa presume del mayor volumen de ventas del mundo."
+        },
+        {
+          "jp": "彼は自分の仕事を誇りに思っている。",
+          "es": "Está orgulloso de su trabajo."
+        }
+      ],
+      "note": "〜を誇る＋N en prensa casi equivale a «cuenta con»: 伝統・規模・人気を誇る. Nombre: 誇り. ≠ 威張る (darse aires)."
+    },
+    {
+      "id": "d030-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "一掃",
+      "reading": "いっそう",
+      "meaning": "barrer, erradicar por completo",
+      "example": "新しい社長は、社内の古い慣習を一掃しようとした。",
+      "exampleEs": "El nuevo presidente intentó barrer las viejas costumbres de la empresa.",
+      "examples": [
+        {
+          "jp": "丁寧な説明が、客の不安を一掃した。",
+          "es": "Una explicación cuidadosa despejó por completo la inquietud del cliente."
+        },
+        {
+          "jp": "在庫を一掃するため、大幅な値引きが行われた。",
+          "es": "Para liquidar existencias se hicieron grandes descuentos."
+        }
+      ],
+      "note": "不安・疑念・在庫を一掃する. Palabra fuerte: elimina TODO. Mismo sonido que 一層 (aún más)."
+    },
+    {
+      "id": "d030-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "偏見",
+      "reading": "へんけん",
+      "meaning": "prejuicio",
+      "example": "無知が、特定の職業に対する偏見を生む。",
+      "exampleEs": "La ignorancia genera prejuicios hacia determinadas profesiones.",
+      "examples": [
+        {
+          "jp": "彼女は、何事も偏見を持たずに見ようとする。",
+          "es": "Intenta verlo todo sin prejuicios."
+        },
+        {
+          "jp": "偏見に満ちた記事が、差別を助長した。",
+          "es": "Un artículo lleno de prejuicios fomentó la discriminación."
+        }
+      ],
+      "note": "〜に対する偏見／偏見を持つ・抱く・助長する・なくす. Mismo 偏 que 偏重 y 偏り."
+    },
+    {
+      "id": "d030-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "決断",
+      "reading": "けつだん",
+      "meaning": "decisión firme, determinación",
+      "example": "撤退という決断が、結果として会社を救った。",
+      "exampleEs": "La decisión de retirarse salvó finalmente a la empresa.",
+      "examples": [
+        {
+          "jp": "上司は、最後まで決断を先送りにした。",
+          "es": "El jefe aplazó la decisión hasta el final."
+        },
+        {
+          "jp": "限られた情報の中で決断を下さなければならない。",
+          "es": "Hay que tomar una decisión con información limitada."
+        }
+      ],
+      "note": "決断を下す・迫られる・先送りにする. ≠ 判断 (juzgar) y 決定 (decisión formal): 決断 supone valor y elegir entre opciones difíciles."
+    },
+    {
+      "id": "d030-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜を例にとると／〜を例にとれば",
+      "reading": "をれいにとると",
+      "meaning": "si tomamos ~ como ejemplo",
+      "example": "読書を例にとれば、速さと理解の深さは必ずしも両立しない。",
+      "exampleEs": "Si tomamos la lectura como ejemplo, la velocidad y la profundidad de comprensión no siempre van juntas.",
+      "examples": [
+        {
+          "jp": "当ホテルを例にとると、予約の約半数が海外からのものだ。",
+          "es": "Si tomamos nuestro hotel como ejemplo, cerca de la mitad de las reservas viene del extranjero."
+        },
+        {
+          "jp": "東京を例にとれば、家賃はこの十年で大きく上がっている。",
+          "es": "Si tomamos Tokio como ejemplo, el alquiler ha subido mucho en estos diez años."
+        }
+      ],
+      "note": "接続: N＋を例にとると／とれば／とって. Abre un EJEMPLO: lo que sigue apoya una idea que está antes o después. Una opción que solo repite ese ejemplo es trampa (b)."
+    },
+    {
+      "id": "d030-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜に至っては",
+      "reading": "にいたっては",
+      "meaning": "y en el caso (extremo) de ~, incluso…",
+      "example": "どの部署も人手不足だが、清掃部に至っては、必要な人数の半分しかいない。",
+      "exampleEs": "Falta gente en todos los departamentos, y en el de limpieza, ya ni hablemos: solo hay la mitad del personal necesario.",
+      "examples": [
+        {
+          "jp": "家族は誰も賛成せず、父に至っては口もきいてくれなかった。",
+          "es": "Nadie de la familia estuvo de acuerdo, y mi padre llegó al extremo de no dirigirme la palabra."
+        },
+        {
+          "jp": "若者の投票率は低く、二十代前半に至っては三割にも満たない。",
+          "es": "La participación de los jóvenes es baja, y entre los de veinte a veinticuatro años ni siquiera llega al 30 %."
+        }
+      ],
+      "note": "接続: N＋に至っては. Pone el caso MÁS extremo de una serie, casi siempre negativo. ≠ に至るまで (hasta incluir ~) y ≠ に限っては (solo en el caso de ~, excepción)."
+    },
+    {
+      "id": "d030-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "ひるがえって",
+      "reading": "ひるがえって",
+      "meaning": "y si volvemos la vista a ~ (pasa del ejemplo al tema real)",
+      "example": "欧州では長い休暇が当然とされる。ひるがえって、日本の現状はどうだろうか。",
+      "exampleEs": "En Europa se dan por hechas las vacaciones largas. Y si volvemos la vista a Japón, ¿cuál es la situación?",
+      "examples": [
+        {
+          "jp": "自然界では、無駄に見えるものが種を支えている。ひるがえって、人間の社会を見ると、無駄は嫌われるばかりだ。",
+          "es": "En la naturaleza, lo que parece inútil sostiene a las especies. Si miramos ahora a la sociedad humana, lo inútil solo provoca rechazo."
+        },
+        {
+          "jp": "他社の失敗を笑うのはたやすい。ひるがえって、我が社に同じ問題はないと言い切れるだろうか。",
+          "es": "Es fácil reírse del fracaso de otras empresas. Pero, mirándonos a nosotros, ¿podemos asegurar que no tenemos el mismo problema?"
+        }
+      ],
+      "note": "Kanji: 翻って. Escrito, de ensayo. Va al principio de frase. Lo de antes era la comparación; lo de DESPUÉS es el tema del autor. Suele seguir 〜はどうだろうか."
+    },
+    {
+      "id": "d030-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜もまた例外ではない",
+      "reading": "もまたれいがいではない",
+      "meaning": "~ tampoco es una excepción",
+      "example": "人口減少の影響は深刻で、観光業もまた例外ではない。",
+      "exampleEs": "El impacto del descenso de población es grave, y el turismo tampoco es una excepción.",
+      "examples": [
+        {
+          "jp": "便利さに慣れると、人は待てなくなる。私もまた例外ではない。",
+          "es": "Al acostumbrarnos a la comodidad dejamos de saber esperar. Yo tampoco soy una excepción."
+        },
+        {
+          "jp": "どの業界も見直しを迫られており、出版界も例外ではない。",
+          "es": "Todos los sectores se ven obligados a replantearse las cosas, y el editorial no es una excepción."
+        }
+      ],
+      "note": "接続: N＋も（また）例外ではない. Extiende una idea a otro campo: señala la generalización. Variante: 同じことは〜についても言える."
+    },
+    {
+      "id": "d030-g05",
+      "type": "grammar",
+      "order": 24,
+      "front": "〜に通じる",
+      "reading": "につうじる",
+      "meaning": "tener algo en común con ~, valer también para ~",
+      "example": "一つの道を究めた人の言葉は、あらゆる仕事に通じる。",
+      "exampleEs": "Las palabras de quien domina un oficio valen para cualquier trabajo.",
+      "examples": [
+        {
+          "jp": "庭の手入れには、子育てに通じるところがある。",
+          "es": "Cuidar un jardín tiene algo en común con criar a un hijo."
+        },
+        {
+          "jp": "この考え方は、現代の経営にも通じるものがある。",
+          "es": "Esta forma de pensar también tiene algo que decir a la gestión empresarial de hoy."
+        }
+      ],
+      "note": "接続: N＋に通じる／に（も）通じるところ・ものがある. Puente entre el caso concreto y la idea general. Otro sentido: 英語に通じている = dominar."
+    },
+    {
+      "id": "d030-g06",
+      "type": "grammar",
+      "order": 25,
+      "front": "こうして見ると",
+      "reading": "こうしてみると",
+      "meaning": "visto así, a la luz de todo esto",
+      "example": "こうして見ると、失敗の多くは準備不足から生じていることが分かる。",
+      "exampleEs": "Visto así, se entiende que muchos fracasos nacen de la falta de preparación.",
+      "examples": [
+        {
+          "jp": "こうして見ると、伝統とは変化の積み重ねなのかもしれない。",
+          "es": "Visto así, quizá la tradición no sea más que una acumulación de cambios."
+        },
+        {
+          "jp": "過去五年の数字を並べた。こうして見ると、冬の売上だけが伸びている。",
+          "es": "He puesto en fila las cifras de los últimos cinco años. Vistas así, solo crecen las ventas de invierno."
+        }
+      ],
+      "note": "Al principio de frase, tras varios ejemplos: recoge todo y da la conclusión. En 読解, subraya lo que sigue: suele ser la idea general."
+    },
+    {
+      "id": "d030-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "El texto empieza con una anécdota. ¿Dónde está la tesis?",
+      "meaning": "Después del puente: ひるがえって, 同じことは〜にも言える, 〜に通じる, 〜もまた例外ではない, こうして見ると. La anécdota solo la ilustra.",
+      "note": "Una opción cierta que solo habla de la anécdota es trampa (b): solo una parte, no la idea central."
+    },
+    {
+      "id": "d030-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "¿Cómo compruebo que una opción es la tesis y no el ejemplo?",
+      "meaning": "Tapa el ejemplo con el dedo. Si la opción sigue teniendo sentido con el resto del texto, puede ser la tesis. Si solo se entiende con el ejemplo, es un detalle.",
+      "note": "Mira el sustantivo principal de la opción: ¿es el del ejemplo (木, 山) o el de la conclusión (仕事, 学び)?"
+    },
+    {
+      "id": "d030-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Verbos que empujan o frenan: ¿cómo no invertirlos?",
+      "meaning": "Haz dos preguntas: ¿lo que hay delante de を es bueno o malo? ¿Crece o disminuye? Malo que crece: 助長. Bueno que no avanza: 阻害. Bueno que avanza: 促進.",
+      "note": "偏見を助長する / 成長を阻害する / 成長を促す."
+    }
+  ]
+}
