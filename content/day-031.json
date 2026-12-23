@@ -1,0 +1,492 @@
+{
+  "day": 31,
+  "title": "Grammar II: たところで, てまで, に即して, に堪える",
+  "cards": [
+    {
+      "id": "d031-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "的外れ",
+      "reading": "まとはずれ",
+      "meaning": "desacertado, que no da en el blanco",
+      "example": "彼の批判は一見鋭いが、実は的外れだ。",
+      "exampleEs": "Su crítica parece aguda, pero en realidad no da en el blanco.",
+      "examples": [
+        {
+          "jp": "的外れな質問が、かえって議論を深めることもある。",
+          "es": "A veces una pregunta desacertada acaba profundizando el debate."
+        },
+        {
+          "jp": "原因を取り違えたままでは、対策も的外れになる。",
+          "es": "Si nos equivocamos de causa, las medidas también errarán el tiro."
+        }
+      ],
+      "note": "的外れな質問・批判・意見. Contrario: 的を射た (acertado). ≠ 筋違い (dirigido a quien no corresponde)."
+    },
+    {
+      "id": "d031-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "とかく",
+      "reading": "とかく",
+      "meaning": "con frecuencia, por lo general (tendencia algo negativa)",
+      "example": "新しい提案は、とかく反発を招きやすい。",
+      "exampleEs": "Las propuestas nuevas suelen provocar rechazo.",
+      "examples": [
+        {
+          "jp": "人はとかく他人の失敗に厳しくなりがちだ。",
+          "es": "Las personas tendemos a ser duras con los fallos ajenos."
+        },
+        {
+          "jp": "年末はとかく出費がかさむ。",
+          "es": "A fin de año los gastos tienden a acumularse."
+        }
+      ],
+      "note": "Adverbio de ensayo; va con 〜がちだ／〜やすい／〜ものだ. En 読解 introduce la opinión corriente, que el autor suele matizar después (trampa e)."
+    },
+    {
+      "id": "d031-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "煙たがる",
+      "reading": "けむたがる",
+      "meaning": "rehuir a alguien por incómodo, ver con recelo",
+      "example": "口うるさい上司は部下に煙たがられる。",
+      "exampleEs": "A los jefes quisquillosos los subordinados los rehúyen.",
+      "examples": [
+        {
+          "jp": "正論ばかり言う人は、とかく煙たがられるものだ。",
+          "es": "A quien siempre tiene razón y lo dice se le suele rehuir."
+        },
+        {
+          "jp": "監査担当は煙たがられる役目だが、組織には欠かせない。",
+          "es": "El auditor tiene un papel incómodo, pero es imprescindible para la organización."
+        }
+      ],
+      "note": "Casi siempre en pasiva: 煙たがられる. De 煙たい (que molesta como el humo)."
+    },
+    {
+      "id": "d031-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "絵に描いた餅",
+      "reading": "えにかいたもち",
+      "meaning": "plan bonito pero irrealizable, papel mojado",
+      "example": "予算の裏付けがなければ、どんな構想も絵に描いた餅だ。",
+      "exampleEs": "Sin respaldo presupuestario, cualquier proyecto es papel mojado.",
+      "examples": [
+        {
+          "jp": "現場の協力なしには、改革は絵に描いた餅に終わる。",
+          "es": "Sin la colaboración del personal, la reforma se quedará en papel mojado."
+        },
+        {
+          "jp": "計画を絵に描いた餅にしないために、担当と期限を決めよう。",
+          "es": "Para que el plan no quede en papel mojado, fijemos responsables y plazos."
+        }
+      ],
+      "note": "Literal: «mochi pintado» (no se puede comer). 絵に描いた餅だ／に終わる／にすぎない."
+    },
+    {
+      "id": "d031-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "机上",
+      "reading": "きじょう",
+      "meaning": "sobre el papel, teórico",
+      "example": "机上の計算どおりに人が動くとは限らない。",
+      "exampleEs": "No siempre la gente actúa según los cálculos hechos sobre el papel.",
+      "examples": [
+        {
+          "jp": "その案は、現場を知らない者の机上の空論にすぎない。",
+          "es": "Esa propuesta no es más que teoría vacía de quien no conoce el terreno."
+        },
+        {
+          "jp": "机上で考えるだけでなく、実際に売り場に立つべきだ。",
+          "es": "No basta con pensarlo desde el escritorio: hay que estar en la tienda."
+        }
+      ],
+      "note": "Lectura: 机=キ, no «つくえ». Colocación estrella: 机上の空論 (teoría sin base real). Contrario: 実態に即した."
+    },
+    {
+      "id": "d031-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "実態",
+      "reading": "じったい",
+      "meaning": "situación real",
+      "example": "調査によって、長時間労働の実態が明らかになった。",
+      "exampleEs": "La encuesta sacó a la luz la situación real de las jornadas excesivas.",
+      "examples": [
+        {
+          "jp": "制度が実態に合わなくなっている。",
+          "es": "El sistema ha dejado de ajustarse a la realidad."
+        },
+        {
+          "jp": "在庫の実態を把握せずに発注するのは危険だ。",
+          "es": "Es arriesgado hacer pedidos sin conocer el estado real de las existencias."
+        }
+      ],
+      "note": "実態を把握する／実態に即した／実態とかけ離れた. ≠ 実体 (sustancia, entidad: 実体のない会社)."
+    },
+    {
+      "id": "d031-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "中傷",
+      "reading": "ちゅうしょう",
+      "meaning": "difamación, calumnia",
+      "example": "根拠のない中傷が、一人の人生を狂わせることもある。",
+      "exampleEs": "Una difamación sin fundamento puede arruinar la vida de una persona.",
+      "examples": [
+        {
+          "jp": "批判と中傷は、はっきり区別されなければならない。",
+          "es": "Hay que distinguir con claridad entre crítica y difamación."
+        },
+        {
+          "jp": "ネット上の誹謗中傷に対する規制が強まっている。",
+          "es": "Se están endureciendo las normas contra las injurias y calumnias en la red."
+        }
+      ],
+      "note": "誹謗中傷 (ひぼうちゅうしょう) es la colocación de prensa. Homófono: 抽象 (abstracto)."
+    },
+    {
+      "id": "d031-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "匿名",
+      "reading": "とくめい",
+      "meaning": "anonimato, anónimo",
+      "example": "匿名だからこそ言える本音もある。",
+      "exampleEs": "Hay verdades que solo se pueden decir desde el anonimato.",
+      "examples": [
+        {
+          "jp": "匿名の投稿には、責任が伴いにくい。",
+          "es": "A las publicaciones anónimas les suele faltar responsabilidad."
+        },
+        {
+          "jp": "社員アンケートは匿名で実施された。",
+          "es": "La encuesta a los empleados se hizo de forma anónima."
+        }
+      ],
+      "note": "匿名で／匿名の／匿名性. Contrario: 実名 (じつめい)."
+    },
+    {
+      "id": "d031-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "流出",
+      "reading": "りゅうしゅつ",
+      "meaning": "filtración, fuga (datos, talento, líquidos)",
+      "example": "顧客情報の流出が相次いでいる。",
+      "exampleEs": "Se suceden las filtraciones de datos de clientes.",
+      "examples": [
+        {
+          "jp": "若い人材の都市部への流出が止まらない。",
+          "es": "No cesa la fuga de jóvenes hacia las ciudades."
+        },
+        {
+          "jp": "情報流出を防ぐため、権限の管理を徹底する。",
+          "es": "Para evitar filtraciones, se controlan rigurosamente los permisos de acceso."
+        }
+      ],
+      "note": "情報・人材・資金が流出する. Contrario: 流入. Para datos también 漏えい."
+    },
+    {
+      "id": "d031-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "犠牲",
+      "reading": "ぎせい",
+      "meaning": "sacrificio; víctima",
+      "example": "健康を犠牲にしてまで働く必要はない。",
+      "exampleEs": "No hace falta trabajar hasta el punto de sacrificar la salud.",
+      "examples": [
+        {
+          "jp": "効率を追い求めるあまり、質が犠牲になっている。",
+          "es": "De tanto perseguir la eficiencia se está sacrificando la calidad."
+        },
+        {
+          "jp": "その事故は多くの犠牲者を出した。",
+          "es": "Aquel accidente causó muchas víctimas."
+        }
+      ],
+      "note": "Xを犠牲にする (sacrificar X)／Xが犠牲になる／犠牲を払う. Va muy bien con 〜てまで."
+    },
+    {
+      "id": "d031-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "縁",
+      "reading": "えん",
+      "meaning": "vínculo, relación que une a las personas",
+      "example": "仕事で知り合った縁を大切にしている。",
+      "exampleEs": "Cuido los vínculos que nacen del trabajo.",
+      "examples": [
+        {
+          "jp": "地方では、人と人との縁が暮らしを支えてきた。",
+          "es": "En las zonas rurales, los lazos entre personas han sostenido la vida diaria."
+        },
+        {
+          "jp": "これも何かのご縁ですから、今後ともよろしくお願いいたします。",
+          "es": "El destino nos ha reunido; espero que sigamos en contacto."
+        }
+      ],
+      "note": "縁がある／縁を結ぶ／縁を切る／ご縁. Otra lectura: ふち (borde)."
+    },
+    {
+      "id": "d031-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "控える",
+      "reading": "ひかえる",
+      "meaning": "abstenerse, moderarse; tener algo próximo; tomar nota",
+      "example": "体調が悪い時は、外出を控えたほうがよい。",
+      "exampleEs": "Cuando uno está mal, es mejor abstenerse de salir.",
+      "examples": [
+        {
+          "jp": "発表を翌日に控え、担当者は準備に追われていた。",
+          "es": "Con la presentación al día siguiente, los responsables iban agobiados con los preparativos."
+        },
+        {
+          "jp": "詳細についてのコメントは控えさせていただきます。",
+          "es": "Nos abstendremos de hacer comentarios sobre los detalles."
+        }
+      ],
+      "note": "Tres usos de examen: ①〜を控える (abstenerse) ②〜を…に控える (tener cerca) ③番号を控える (anotar)."
+    },
+    {
+      "id": "d031-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "手放す",
+      "reading": "てばなす",
+      "meaning": "desprenderse de, renunciar a",
+      "example": "便利さを一度知ると、手放すのは難しい。",
+      "exampleEs": "Una vez conocida la comodidad, cuesta renunciar a ella.",
+      "examples": [
+        {
+          "jp": "維持費がかさみ、別荘を手放すことにした。",
+          "es": "Como los gastos de mantenimiento se acumulaban, decidió desprenderse de la casa de vacaciones."
+        },
+        {
+          "jp": "優秀な人材を手放せば、いずれ会社の損失になる。",
+          "es": "Si se deja marchar a la gente valiosa, tarde o temprano la empresa lo pagará."
+        }
+      ],
+      "note": "Sentido físico y abstracto. ≠ 手放しで (Clase 7: 手放しで喜ぶ = alegrarse sin reservas)."
+    },
+    {
+      "id": "d031-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "尽くす",
+      "reading": "つくす",
+      "meaning": "agotar, dar todo; dedicarse a",
+      "example": "言葉を尽くして説明したが、理解は得られなかった。",
+      "exampleEs": "Lo expliqué de todas las maneras posibles, pero no logré que lo entendieran.",
+      "examples": [
+        {
+          "jp": "最善を尽くした以上、結果がどうであれ悔いはない。",
+          "es": "Como hice todo lo posible, no me arrepiento sea cual sea el resultado."
+        },
+        {
+          "jp": "彼女は地域の発展に力を尽くした。",
+          "es": "Ella se volcó en el desarrollo de la zona."
+        }
+      ],
+      "note": "言葉・最善・力・手を尽くす. Como sufijo: 食べ尽くす, 知り尽くす (hacer por completo)."
+    },
+    {
+      "id": "d031-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "見栄を張る",
+      "reading": "みえをはる",
+      "meaning": "aparentar, presumir de lo que no se tiene",
+      "example": "見栄を張って高い車を買ったが、維持費に苦しんでいる。",
+      "exampleEs": "Compró un coche caro por aparentar y ahora sufre con el mantenimiento.",
+      "examples": [
+        {
+          "jp": "分からないことを分かったふりをするのは、見栄を張っているだけだ。",
+          "es": "Fingir que entiendes lo que no entiendes es puro aparentar."
+        },
+        {
+          "jp": "借金までして見栄を張る必要はない。",
+          "es": "No hace falta llegar a endeudarse por aparentar."
+        }
+      ],
+      "note": "Colocación fija: 見栄＋張る. 見栄っ張り = persona que aparenta."
+    },
+    {
+      "id": "d031-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "緩み",
+      "reading": "ゆるみ",
+      "meaning": "relajación, aflojamiento",
+      "example": "事故の背景には、現場の気の緩みがあった。",
+      "exampleEs": "Detrás del accidente estaba la relajación del personal.",
+      "examples": [
+        {
+          "jp": "連休明けは、気の緩みからミスが増える。",
+          "es": "Tras los puentes aumentan los errores por falta de concentración."
+        },
+        {
+          "jp": "ねじの緩みを放置すれば、大事故につながりかねない。",
+          "es": "Si se deja un tornillo flojo, puede acabar en un accidente grave."
+        }
+      ],
+      "note": "気の緩み = bajar la guardia. Verbos: 緩む (intr.)／緩める (tr.). Mismo kanji que 緩和 (Clase 20)."
+    },
+    {
+      "id": "d031-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "鑑賞",
+      "reading": "かんしょう",
+      "meaning": "apreciación (de arte, música, cine)",
+      "example": "この作品は、何度見ても鑑賞に堪える。",
+      "exampleEs": "Esta obra resiste verse una y otra vez.",
+      "examples": [
+        {
+          "jp": "美術館では、静かに作品を鑑賞したい。",
+          "es": "En un museo me gusta apreciar las obras en silencio."
+        },
+        {
+          "jp": "映画を倍速で見て、鑑賞したと言えるのだろうか。",
+          "es": "Si vemos una película a doble velocidad, ¿podemos decir que la hemos apreciado?"
+        }
+      ],
+      "note": "Homófonos de examen: 鑑賞 (arte), 観賞 (plantas, paisajes), 干渉 (interferir), 感傷 (sentimentalismo)."
+    },
+    {
+      "id": "d031-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "悔やむ",
+      "reading": "くやむ",
+      "meaning": "arrepentirse de, lamentar",
+      "example": "過ぎたことを悔やんだところで、何も始まらない。",
+      "exampleEs": "De nada sirve lamentar lo que ya pasó.",
+      "examples": [
+        {
+          "jp": "若い頃にもっと本を読まなかったことが悔やまれる。",
+          "es": "Lamento no haber leído más de joven."
+        },
+        {
+          "jp": "後で悔やまないように、契約書は隅々まで読むべきだ。",
+          "es": "Para no arrepentirse después, hay que leer el contrato de cabo a rabo."
+        }
+      ],
+      "note": "〜を悔やむ／〜が悔やまれる. 悔い = arrepentimiento. お悔やみ = pésame."
+    },
+    {
+      "id": "d031-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜たところで",
+      "reading": "たところで",
+      "meaning": "aunque (haga) ~, no servirá de nada / no cambiará",
+      "example": "どれほど立派な規則を作ったところで、守られなければ意味がない。",
+      "exampleEs": "Por muy buenas que sean las normas, si no se cumplen no sirven.",
+      "examples": [
+        {
+          "jp": "謝ったところで、失った信頼がすぐに戻るわけではない。",
+          "es": "Aunque uno pida perdón, la confianza perdida no vuelve enseguida."
+        },
+        {
+          "jp": "相見積もりを取ったところで、比べる基準が曖昧では判断できない。",
+          "es": "Aunque pidamos varios presupuestos, si el criterio de comparación es vago no podremos decidir."
+        }
+      ],
+      "note": "接続: Vた＋ところで. A menudo con いくら／どれほど／今さら. Detrás: negación o valoración negativa (〜ない／無駄だ／意味がない), nunca pasado consumado, orden ni deseo. ≠ たところ (al hacerlo, resultó que) ≠ たところが (lo hice, pero contra lo previsto)."
+    },
+    {
+      "id": "d031-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜てまで／〜までして",
+      "reading": "てまで",
+      "meaning": "llegar al extremo de ~ (para conseguir algo)",
+      "example": "健康を犠牲にしてまで続けるべき仕事など、あるのだろうか。",
+      "exampleEs": "¿Existe algún trabajo que merezca seguir aun a costa de la salud?",
+      "examples": [
+        {
+          "jp": "行列に並んでまで食べたいとは思わない。",
+          "es": "No me apetece tanto como para hacer cola."
+        },
+        {
+          "jp": "借金までして見栄を張る必要はない。",
+          "es": "No hace falta llegar a endeudarse por aparentar."
+        }
+      ],
+      "note": "接続: Vて＋まで; N＋までして. Lo de delante es un coste excesivo; detrás suele venir el juicio del autor: 〜たくない／〜必要はない／〜べきなのか (retórico = «no»)."
+    },
+    {
+      "id": "d031-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜に即して／〜に即した＋N",
+      "reading": "にそくして",
+      "meaning": "ajustándose a (la realidad, los hechos)",
+      "example": "制度は、社会の実態に即して見直されるべきだ。",
+      "exampleEs": "El sistema debe revisarse conforme a la realidad social.",
+      "examples": [
+        {
+          "jp": "事実に即した報道が求められている。",
+          "es": "Se exige una información que se ajuste a los hechos."
+        },
+        {
+          "jp": "繁忙期の状況に即して、発注の量を調整した。",
+          "es": "Ajustamos el volumen de los pedidos a la situación de la temporada alta."
+        }
+      ],
+      "note": "接続: N (実態・事実・状況・現実・時代)＋に即して／に即した＋N. Se adapta a algo que existe. ≠ に照らして (Clase 27: juzgar contra una norma) ≠ に基づいて (usar como base: datos, ley). Kanji: 即, no 則 (que se usa con reglas: 規則に則して)."
+    },
+    {
+      "id": "d031-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜に堪える／〜に堪えない",
+      "reading": "にたえる・にたえない",
+      "meaning": "resistir (un examen), ser digno de / ser insoportable de ~; no caber en sí de ~",
+      "example": "専門家の批判に堪える論文を書きたい。",
+      "exampleEs": "Quiero escribir un artículo que resista la crítica de los expertos.",
+      "examples": [
+        {
+          "jp": "酔客の話は、聞くに堪えない悪口ばかりだった。",
+          "es": "Lo que contaba aquel cliente borracho eran solo insultos insoportables de oír."
+        },
+        {
+          "jp": "長年のご支援、感謝の念に堪えません。",
+          "es": "No tengo palabras para agradecer sus años de apoyo."
+        }
+      ],
+      "note": "接続: ① N (批判・鑑賞・使用)＋に堪える = resiste. ② V辞書形 (見る・聞く・読む)＋に堪えない = tan malo que no se aguanta. ③ N de emoción (感謝・遺憾・憂慮)＋に堪えない = la siento intensamente. ≠ に足る (Clase 10: merece). Lectura: たえる."
+    },
+    {
+      "id": "d031-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "Leo 〜たところで. ¿Qué tiene que venir detrás?",
+      "meaning": "Una negación o una valoración negativa: 〜ない, 無駄だ, 意味がない. Si detrás hay un hecho pasado, una orden o un resultado bueno, no es たところで.",
+      "note": "Pasado inesperado → たところが. Descubrimiento → たところ."
+    },
+    {
+      "id": "d031-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "〜てまで〜べきなのだろうか: ¿qué opina el autor?",
+      "meaning": "Que no. El coste delante de まで es excesivo y la pregunta es retórica. En las opciones busca «no hace falta tanto»; descarta la que diga que hay que hacerlo (trampa c).",
+      "note": "Mismo efecto: 〜てまで〜必要はない／〜たいとは思わない."
+    },
+    {
+      "id": "d031-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Pregunta なぜか: ¿puede la razón estar en la frase de 確かに／もちろん?",
+      "meaning": "Casi nunca: esa frase es la concesión (trampa e). La razón del autor está tras しかし, junto a からだ・のである, o justo antes de だから.",
+      "note": "Si lees 〜からではない, lo que hay delante es la razón que el autor NIEGA: suele aparecer como opción falsa."
+    }
+  ]
+}
