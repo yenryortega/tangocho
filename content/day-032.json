@@ -1,0 +1,491 @@
+{
+  "day": 32,
+  "title": "Reading II: A/B texts — same conclusion, different reasons",
+  "cards": [
+    {
+      "id": "d032-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "精度",
+      "reading": "せいど",
+      "meaning": "precisión, grado de exactitud",
+      "example": "機械翻訳の精度は、この数年で飛躍的に高まった。",
+      "exampleEs": "La precisión de la traducción automática ha dado un salto enorme en pocos años.",
+      "examples": [
+        {
+          "jp": "需要予測の精度を上げれば、過剰な在庫を減らせる。",
+          "es": "Si mejoramos la precisión de las previsiones de demanda, podremos reducir el exceso de existencias."
+        },
+        {
+          "jp": "検査の精度が低いと、病気を見落とすおそれがある。",
+          "es": "Si la prueba es poco precisa, se corre el riesgo de pasar por alto la enfermedad."
+        }
+      ],
+      "note": "精度が高い／低い, 精度を上げる. 精度 = grado de exactitud de un método o aparato; 正確さ es más general."
+    },
+    {
+      "id": "d032-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "用を足す",
+      "reading": "ようをたす",
+      "meaning": "resolver un asunto, cubrir la necesidad; (eufemismo) ir al baño",
+      "example": "簡単な会話で用を足すだけなら、翻訳ソフトで十分だ。",
+      "exampleEs": "Si solo se trata de resolver lo básico con una conversación sencilla, basta con un traductor.",
+      "examples": [
+        {
+          "jp": "近所の店だけで日常の用を足している。",
+          "es": "Resuelvo las necesidades diarias solo con las tiendas del barrio."
+        },
+        {
+          "jp": "駅で用を足してから、会場へ向かった。",
+          "es": "Fui al baño en la estación y luego me dirigí al recinto."
+        }
+      ],
+      "note": "Dos sentidos: el contexto decide. Con lugares como 駅 o 公園, casi siempre es el eufemismo."
+    },
+    {
+      "id": "d032-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "込める",
+      "reading": "こめる",
+      "meaning": "poner (sentimientos, sentido) en algo",
+      "example": "彼は感謝の気持ちを込めて、一人一人に手紙を書いた。",
+      "exampleEs": "Escribió una carta a cada uno poniendo en ella su agradecimiento.",
+      "examples": [
+        {
+          "jp": "この題名には、平和への願いが込められている。",
+          "es": "En este título está contenido el deseo de paz."
+        },
+        {
+          "jp": "力を込めて押さないと、扉は開かない。",
+          "es": "Si no empujas con fuerza, la puerta no se abre."
+        }
+      ],
+      "note": "心／願い／思い／力を込める; pasivo 〜が込められている (muy frecuente en 読解)."
+    },
+    {
+      "id": "d032-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "割く",
+      "reading": "さく",
+      "meaning": "dedicar (parte de un tiempo o recurso)",
+      "example": "お忙しい中、貴重なお時間を割いていただき、ありがとうございます。",
+      "exampleEs": "Gracias por dedicarnos su valioso tiempo pese a lo ocupado que está.",
+      "examples": [
+        {
+          "jp": "新聞は、この問題に多くの紙面を割いた。",
+          "es": "El periódico dedicó mucho espacio a este problema."
+        },
+        {
+          "jp": "人手不足で、研修に人員を割く余裕がない。",
+          "es": "Por falta de personal, no hay margen para destinar gente a la formación."
+        }
+      ],
+      "note": "Trampa de lectura: 時間を割く = さく; 皿を割る = わる. Colocaciones: 時間・人員・紙面を割く."
+    },
+    {
+      "id": "d032-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "拙い",
+      "reading": "つたない",
+      "meaning": "torpe, poco hábil",
+      "example": "拙い日本語ではありますが、精一杯ご説明いたします。",
+      "exampleEs": "Aunque mi japonés es torpe, lo explicaré lo mejor que pueda.",
+      "examples": [
+        {
+          "jp": "文章は拙いが、書き手の熱意は十分に伝わってくる。",
+          "es": "El texto es torpe, pero el entusiasmo de quien lo escribe llega de sobra."
+        },
+        {
+          "jp": "拙い説明が、かえって聞き手の質問を引き出した。",
+          "es": "La explicación torpe provocó, precisamente, preguntas del público."
+        }
+      ],
+      "note": "Lectura つたない (también まずい en otro uso). Se usa a menudo con modestia sobre lo propio. Kanji relacionado: 拙速 (せっそく)."
+    },
+    {
+      "id": "d032-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "言いよどむ",
+      "reading": "いいよどむ",
+      "meaning": "titubear, vacilar al hablar",
+      "example": "退職の理由を尋ねられ、彼は一瞬言いよどんだ。",
+      "exampleEs": "Cuando le preguntaron el motivo de su renuncia, titubeó un instante.",
+      "examples": [
+        {
+          "jp": "言いよどむ相手を急かさず、次の言葉を待った。",
+          "es": "No metí prisa a mi interlocutor, que titubeaba, y esperé sus palabras."
+        },
+        {
+          "jp": "都合の悪い質問に、担当者は言いよどむばかりだった。",
+          "es": "Ante las preguntas incómodas, el responsable no hacía más que titubear."
+        }
+      ],
+      "note": "言い淀む en kanji. ≠ 言い渋る (resistirse a decirlo a propósito)."
+    },
+    {
+      "id": "d032-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "交える",
+      "reading": "まじえる",
+      "meaning": "mezclar, incluir; cruzar",
+      "example": "身ぶりを交えて説明すると、相手の理解が早まる。",
+      "exampleEs": "Si se explica acompañándose de gestos, el otro entiende antes.",
+      "examples": [
+        {
+          "jp": "講師は冗談を交えながら、難しい内容を分かりやすく話した。",
+          "es": "El ponente explicó con claridad un contenido difícil intercalando bromas."
+        },
+        {
+          "jp": "専門家を交えて、今後の対策を協議した。",
+          "es": "Se debatieron las medidas futuras con la participación de expertos."
+        }
+      ],
+      "note": "AをBに交える es raro; lo normal es 〜を交えて. ≠ 混ぜる (mezclar físicamente)."
+    },
+    {
+      "id": "d032-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "器",
+      "reading": "うつわ",
+      "meaning": "recipiente; talla o capacidad de una persona",
+      "example": "言葉は、情報を運ぶだけの器ではない。",
+      "exampleEs": "Las palabras no son un simple recipiente que transporta información.",
+      "examples": [
+        {
+          "jp": "料理は、盛り付ける器によって印象が大きく変わる。",
+          "es": "La impresión de un plato cambia mucho según el recipiente en que se sirve."
+        },
+        {
+          "jp": "彼は人の上に立つ器ではないと、自ら社長の座を退いた。",
+          "es": "Diciendo que no tenía talla para dirigir a otros, dejó él mismo la presidencia."
+        }
+      ],
+      "note": "Solo = うつわ; en compuestos = き (容器, 楽器). Figurado: 器が大きい (persona generosa, de miras amplias)."
+    },
+    {
+      "id": "d032-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "押しかける",
+      "reading": "おしかける",
+      "meaning": "presentarse en masa o sin invitación",
+      "example": "大勢の報道陣が、早朝から自宅に押しかけた。",
+      "exampleEs": "Un gran número de periodistas se presentó en su casa desde primera hora.",
+      "examples": [
+        {
+          "jp": "無料配布の知らせを聞いて、客が店に押しかけた。",
+          "es": "Al oír que se repartía gratis, los clientes acudieron en tropel a la tienda."
+        },
+        {
+          "jp": "連絡もせずに押しかけては、相手に迷惑だろう。",
+          "es": "Presentarse sin avisar será una molestia para el otro."
+        }
+      ],
+      "note": "Matiz de molestia para quien recibe. ≠ 駆けつける (acudir corriendo a ayudar, positivo)."
+    },
+    {
+      "id": "d032-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "尊い",
+      "reading": "とうとい",
+      "meaning": "valioso, noble, digno de respeto",
+      "example": "見返りを求めずに働く人の姿は、実に尊い。",
+      "exampleEs": "Es realmente noble ver a quien trabaja sin pedir nada a cambio.",
+      "examples": [
+        {
+          "jp": "災害で多くの尊い命が失われた。",
+          "es": "En la catástrofe se perdieron muchas vidas valiosas."
+        },
+        {
+          "jp": "失敗から得た経験こそ、何よりも尊い。",
+          "es": "La experiencia que se obtiene del fracaso es lo más valioso de todo."
+        }
+      ],
+      "note": "尊い命・尊い犠牲. También たっとい. ≠ 尊ぶ (とうとぶ, verbo: valorar)."
+    },
+    {
+      "id": "d032-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "善意",
+      "reading": "ぜんい",
+      "meaning": "buena intención, buena voluntad",
+      "example": "善意から出た行動が、相手の負担になることもある。",
+      "exampleEs": "Un acto nacido de la buena voluntad a veces se convierte en una carga para el otro.",
+      "examples": [
+        {
+          "jp": "この施設は、市民の善意によって支えられている。",
+          "es": "Este centro se sostiene gracias a la buena voluntad de los ciudadanos."
+        },
+        {
+          "jp": "彼の言葉を善意に解釈すれば、励ましのつもりだったのだろう。",
+          "es": "Si interpretamos sus palabras de forma benévola, querría animar."
+        }
+      ],
+      "note": "善意の寄付, 善意に解釈する. Contrario: 悪意 (あくい)."
+    },
+    {
+      "id": "d032-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "呼びかける",
+      "reading": "よびかける",
+      "meaning": "hacer un llamamiento, exhortar; dirigirse a alguien",
+      "example": "自治体は、住民に早めの避難を呼びかけている。",
+      "exampleEs": "El ayuntamiento exhorta a los vecinos a evacuar con antelación.",
+      "examples": [
+        {
+          "jp": "節電への協力を全社員に呼びかけた。",
+          "es": "Se pidió a toda la plantilla que colaborase en el ahorro de electricidad."
+        },
+        {
+          "jp": "後ろから名前を呼びかけられて、振り返った。",
+          "es": "Me llamaron por mi nombre desde atrás y me volví."
+        }
+      ],
+      "note": "N(人)にN(行動)を呼びかける. Sustantivo: 呼びかけに応じる (responder al llamamiento)."
+    },
+    {
+      "id": "d032-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "論点",
+      "reading": "ろんてん",
+      "meaning": "punto en discusión, cuestión central",
+      "example": "議論を始める前に、まず論点を整理しておこう。",
+      "exampleEs": "Antes de empezar a debatir, ordenemos primero los puntos en discusión.",
+      "examples": [
+        {
+          "jp": "彼の反論は、論点がずれている。",
+          "es": "Su réplica se desvía de la cuestión."
+        },
+        {
+          "jp": "二つの社説は、同じ出来事を扱いながら論点が異なる。",
+          "es": "Los dos editoriales tratan el mismo suceso, pero su punto de discusión es distinto."
+        }
+      ],
+      "note": "論点を整理する, 論点がずれる, 論点をすり替える. ≠ 争点 (punto de conflicto en juicios o elecciones)."
+    },
+    {
+      "id": "d032-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "食い違う",
+      "reading": "くいちがう",
+      "meaning": "discrepar, no cuadrar (dos versiones)",
+      "example": "両者の説明は、肝心な点で食い違っている。",
+      "exampleEs": "Las explicaciones de ambos discrepan en el punto esencial.",
+      "examples": [
+        {
+          "jp": "請求書の金額と発注書の金額が食い違っていた。",
+          "es": "El importe de la factura no cuadraba con el del pedido."
+        },
+        {
+          "jp": "専門家の間でも、原因についての見解が食い違う。",
+          "es": "Incluso entre los expertos discrepan las opiniones sobre la causa."
+        }
+      ],
+      "note": "意見・証言・数字が食い違う. Sustantivo: 食い違い(が生じる)."
+    },
+    {
+      "id": "d032-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "相違",
+      "reading": "そうい",
+      "meaning": "diferencia, discrepancia (formal)",
+      "example": "二つの調査の間には、結果に大きな相違が見られる。",
+      "exampleEs": "Entre los dos estudios se observa una gran diferencia en los resultados.",
+      "examples": [
+        {
+          "jp": "上記の内容に相違ありません。",
+          "es": "Lo arriba expuesto es exacto (no hay discrepancia)."
+        },
+        {
+          "jp": "文化の相違を認め合うことが、対話の出発点となる。",
+          "es": "Reconocer mutuamente las diferencias culturales es el punto de partida del diálogo."
+        }
+      ],
+      "note": "Formal/escrito. 相違点 ⇔ 共通点; 〜に相違ない = 〜に違いない."
+    },
+    {
+      "id": "d032-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "合致",
+      "reading": "がっち",
+      "meaning": "coincidencia, ajuste a (un criterio)",
+      "example": "この提案は、会社の方針と合致している。",
+      "exampleEs": "Esta propuesta se ajusta a la política de la empresa.",
+      "examples": [
+        {
+          "jp": "応募条件に合致する人材が、なかなか見つからない。",
+          "es": "No es fácil encontrar a alguien que se ajuste a los requisitos."
+        },
+        {
+          "jp": "両者の利害が合致し、共同開発が始まった。",
+          "es": "Los intereses de ambos coincidieron y empezó el desarrollo conjunto."
+        }
+      ],
+      "note": "Lectura がっち (no ごうち). 目的・条件・方針に／と合致する. ≠ 一致 (いっち), más general."
+    },
+    {
+      "id": "d032-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "読み返す",
+      "reading": "よみかえす",
+      "meaning": "releer",
+      "example": "送信する前に、必ず本文を読み返すようにしている。",
+      "exampleEs": "Antes de enviar, procuro releer siempre el texto.",
+      "examples": [
+        {
+          "jp": "若い頃の日記を読み返すと、恥ずかしさが込み上げてくる。",
+          "es": "Al releer mi diario de juventud, me invade la vergüenza."
+        },
+        {
+          "jp": "名作は、読み返すたびに新しい発見がある。",
+          "es": "Las grandes obras traen un nuevo hallazgo cada vez que se releen."
+        }
+      ],
+      "note": "Ruta igual que 見返す (Clase 13): V-ます＋返す = volver a hacer."
+    },
+    {
+      "id": "d032-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "捉え直す",
+      "reading": "とらえなおす",
+      "meaning": "replantear, volver a ver algo desde otro ángulo",
+      "example": "外国語を学ぶと、母語を外から捉え直すことができる。",
+      "exampleEs": "Al aprender una lengua extranjera podemos volver a mirar la materna desde fuera.",
+      "examples": [
+        {
+          "jp": "失敗を成長の機会と捉え直すことが大切だ。",
+          "es": "Es importante replantearse el fracaso como una ocasión de crecer."
+        },
+        {
+          "jp": "働き方を根本から捉え直す時期に来ている。",
+          "es": "Ha llegado el momento de replantear de raíz la forma de trabajar."
+        }
+      ],
+      "note": "V-ます＋直す = rehacer. 捉え直す cambia el punto de vista; 見直す revisa para corregir."
+    },
+    {
+      "id": "d032-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜向きもある",
+      "reading": "むきもある",
+      "meaning": "hay quien ~ (opinión ajena, no la del autor)",
+      "example": "外国語を学ぶ必要はなくなったと見る向きもある。",
+      "exampleEs": "Hay quien considera que ya no es necesario aprender idiomas.",
+      "examples": [
+        {
+          "jp": "値上げはやむを得ないとする向きもあるが、説明はまだ不十分だ。",
+          "es": "Hay quien da por inevitable la subida de precios, pero las explicaciones siguen siendo insuficientes."
+        },
+        {
+          "jp": "この発言を問題視する向きもある。",
+          "es": "Hay quien ve un problema en estas palabras."
+        }
+      ],
+      "note": "接続: 〜と見る／とする／V辞書形＋向きもある. 向き = «gente con esa tendencia». Es opinión ajena: el autor suele contestarla detrás (だが, しかし). Trampa (e) si una opción la presenta como tesis."
+    },
+    {
+      "id": "d032-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜こと自体に異論はない",
+      "reading": "ことじたいにいろんはない",
+      "meaning": "no tengo objeción a ~ en sí (pero…)",
+      "example": "便利な道具を取り入れること自体に異論はない。",
+      "exampleEs": "No tengo nada que objetar a que se adopten herramientas útiles.",
+      "examples": [
+        {
+          "jp": "経費を削減すること自体に異論はないが、方法には疑問が残る。",
+          "es": "No me opongo a recortar gastos en sí, pero el método me plantea dudas."
+        },
+        {
+          "jp": "彼が優秀であること自体に異論を唱える人はいないだろう。",
+          "es": "Nadie discutirá que es brillante."
+        }
+      ],
+      "note": "接続: V辞書形／N(という方針)＋自体に異論はない. Concesión: acepta el qué y discute el cómo o el cuánto. En 統合理解 aquí se esconde el punto común de A y B."
+    },
+    {
+      "id": "d032-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜では済まされない／〜で済む話ではない",
+      "reading": "ではすまされない／ですむはなしではない",
+      "meaning": "no basta con ~, no se puede zanjar con ~",
+      "example": "担当者の不注意では済まされない重大な事故だ。",
+      "exampleEs": "Es un accidente grave que no se puede zanjar como un descuido del encargado.",
+      "examples": [
+        {
+          "jp": "正確に伝わりさえすれば済むという話ではない。",
+          "es": "No es que baste con que se transmita con exactitud."
+        },
+        {
+          "jp": "これは、謝れば済む話ではない。",
+          "es": "Esto no se arregla con pedir perdón."
+        }
+      ],
+      "note": "接続: N／普通形(引用)＋では済まされない; Vば／N で＋済む話ではない. Veredicto del autor: la solución fácil no es suficiente. Suele ser tesis."
+    },
+    {
+      "id": "d032-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜あっての",
+      "reading": "あっての",
+      "meaning": "que solo existe gracias a ~",
+      "example": "信頼あっての取引だということを忘れてはならない。",
+      "exampleEs": "No hay que olvidar que un trato comercial solo existe gracias a la confianza.",
+      "examples": [
+        {
+          "jp": "地域の暮らしあっての観光であり、その逆ではない。",
+          "es": "El turismo existe gracias a la vida local, y no al revés."
+        },
+        {
+          "jp": "今日の成功は、皆様のご支援あってのものです。",
+          "es": "El éxito de hoy se lo debemos por entero a su apoyo."
+        }
+      ],
+      "note": "接続: N1＋あっての＋N2 (sin partícula). N1 es la base imprescindible de N2. ≈ N1なくしてN2はない (Clase 21, lun 14 dic). ≠ ならではの (propio y exclusivo de)."
+    },
+    {
+      "id": "d032-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "Dos textos A/B: ¿qué apunto de cada uno?",
+      "meaning": "Tres cosas en una línea: qué CONCEDE (もちろん, 確かに, 異論はない), POR QUÉ no le basta (la razón) y QUÉ defiende (la tesis). Punto común → mira la concesión. Diferencia → mira la razón.",
+      "note": "Dos autores pueden defender lo mismo por razones distintas: la pregunta «AとBはどのように述べているか» suele ir ahí."
+    },
+    {
+      "id": "d032-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "Las tres opciones falsas típicas de «Aは〜、Bは〜»",
+      "meaning": "① Cambiadas: lo de A se atribuye a B y al revés. ② Media verdad: una mitad está bien y la otra no aparece. ③ Al revés: dice justo lo que el autor critica. Comprueba las dos mitades por separado."
+    },
+    {
+      "id": "d032-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "〜と見る向きもある: ¿de quién es la opinión?",
+      "meaning": "De otros. El autor la cita y suele contestarla después con だが／しかし. Si una opción la presenta como tesis, es trampa (e).",
+      "note": "Mismo papel: 〜という声もある, 〜と言われる, 〜とされる."
+    }
+  ]
+}
