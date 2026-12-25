@@ -1,0 +1,512 @@
+{
+  "day": 33,
+  "title": "Listening + double short reading: who decides what",
+  "cards": [
+    {
+      "id": "d033-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "元も子もない",
+      "reading": "もともこもない",
+      "meaning": "perderlo todo; ser peor el remedio que la enfermedad",
+      "example": "経費を削りすぎて客の満足度が下がっては、元も子もない。",
+      "exampleEs": "Si se recorta tanto que baja la satisfacción del cliente, es peor el remedio que la enfermedad.",
+      "examples": [
+        {
+          "jp": "急いで事故を起こしては元も子もないので、雪道ではゆっくり走ろう。",
+          "es": "Si por las prisas tenemos un accidente, no habrá servido de nada; vayamos despacio por la nieve."
+        },
+        {
+          "jp": "効率を追うあまり、社員が辞めてしまえば元も子もない。",
+          "es": "Si por perseguir la eficiencia se van los empleados, se pierde todo."
+        }
+      ],
+      "note": "Casi siempre 〜ては／〜ば元も子もない. Literal: ni capital (元) ni intereses (子)."
+    },
+    {
+      "id": "d033-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "掛け合う",
+      "reading": "かけあう",
+      "meaning": "negociar con, plantear una petición a (alguien con poder de decidir)",
+      "example": "増員を認めてもらえるよう、部長に掛け合ってみます。",
+      "exampleEs": "Hablaré con el director para que nos autorice más personal.",
+      "examples": [
+        {
+          "jp": "住民の代表が、バス路線の存続を市に掛け合った。",
+          "es": "Los representantes vecinales negociaron con el ayuntamiento para que se mantuviera la línea de autobús."
+        },
+        {
+          "jp": "値引きできないか、店の人と掛け合ったが断られた。",
+          "es": "Intenté negociar un descuento con el de la tienda, pero me dijo que no."
+        }
+      ],
+      "note": "人に／人と掛け合う. Más insistente que 相談する. En 聴解, quien dice 掛け合っておく se queda con esa tarea."
+    },
+    {
+      "id": "d033-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "頭ごなしに",
+      "reading": "あたまごなしに",
+      "meaning": "de entrada, sin escuchar (regañar, negar)",
+      "example": "部下の意見を頭ごなしに否定していては、誰も発言しなくなる。",
+      "exampleEs": "Si se rechazan de entrada las opiniones del equipo, nadie volverá a hablar.",
+      "examples": [
+        {
+          "jp": "事情も聞かずに頭ごなしに叱られ、彼はすっかりやる気をなくした。",
+          "es": "Lo regañaron sin escuchar sus razones y perdió las ganas por completo."
+        },
+        {
+          "jp": "新しい技術を頭ごなしに拒む姿勢は、慎重さとは異なる。",
+          "es": "Rechazar de plano una nueva tecnología no es lo mismo que ser prudente."
+        }
+      ],
+      "note": "Va con 否定する, 叱る, 決めつける. Siempre crítico."
+    },
+    {
+      "id": "d033-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "前置き",
+      "reading": "まえおき",
+      "meaning": "preámbulo, salvedad que se dice antes de hablar",
+      "example": "「個人的な意見ですが」と前置きしてから、彼女は反対の理由を述べた。",
+      "exampleEs": "Tras advertir «es solo mi opinión», expuso sus razones en contra.",
+      "examples": [
+        {
+          "jp": "前置きはこのくらいにして、本題に入りましょう。",
+          "es": "Dejemos aquí el preámbulo y entremos en materia."
+        },
+        {
+          "jp": "前置きの長いメールは、肝心の用件が伝わりにくい。",
+          "es": "En los correos con un preámbulo largo cuesta captar lo esencial."
+        }
+      ],
+      "note": "〜と前置きする／前置きして = decir algo como salvedad."
+    },
+    {
+      "id": "d033-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "繕う",
+      "reading": "つくろう",
+      "meaning": "remendar; cuidar las apariencias",
+      "example": "祖母は破れた靴下を何度も繕って履いていた。",
+      "exampleEs": "Mi abuela remendaba una y otra vez los calcetines rotos para seguir usándolos.",
+      "examples": [
+        {
+          "jp": "その場を繕うための説明は、いずれ矛盾を生む。",
+          "es": "Las explicaciones para salir del paso acaban generando contradicciones."
+        },
+        {
+          "jp": "世間体を繕うことばかり考えていては、問題は解決しない。",
+          "es": "Pensando solo en guardar las apariencias no se resuelve el problema."
+        }
+      ],
+      "note": "Sentido literal (ropa) y figurado (世間体を繕う, その場を繕う). Compara con 取り繕う, solo «disimular»."
+    },
+    {
+      "id": "d033-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "ほつれ",
+      "reading": "ほつれ",
+      "meaning": "descosido, hilo suelto",
+      "example": "制服の袖口にほつれを見つけ、すぐに縫い直した。",
+      "exampleEs": "Vi un descosido en el puño del uniforme y lo cosí enseguida.",
+      "examples": [
+        {
+          "jp": "小さなほつれを放っておくと、やがて大きな穴になる。",
+          "es": "Si dejas un pequeño descosido, con el tiempo será un gran agujero."
+        },
+        {
+          "jp": "客室のカーテンにほつれがあったので、業者に修理を頼んだ。",
+          "es": "Como la cortina de la habitación tenía un descosido, encargué el arreglo al proveedor."
+        }
+      ],
+      "note": "Verbo: ほつれる. Suele escribirse en kana."
+    },
+    {
+      "id": "d033-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "延長",
+      "reading": "えんちょう",
+      "meaning": "prolongación, extensión",
+      "example": "趣味の延長で始めた店が、今では町の名所になっている。",
+      "exampleEs": "La tienda que abrió como prolongación de su afición es hoy un referente del pueblo.",
+      "examples": [
+        {
+          "jp": "契約を一年延長するかどうか、来月までに決めなければならない。",
+          "es": "Hay que decidir antes del mes que viene si se prorroga un año el contrato."
+        },
+        {
+          "jp": "学校は、家庭の延長ではなく、一つの社会である。",
+          "es": "La escuela no es una prolongación del hogar, sino una sociedad en sí misma."
+        }
+      ],
+      "note": "〜の延長（線上）にある = ser continuación natural de. En ensayo suele marcar la idea central."
+    },
+    {
+      "id": "d033-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "買い足す",
+      "reading": "かいたす",
+      "meaning": "comprar más para reponer lo que falta",
+      "example": "食べた分だけ買い足せば、備蓄が古くなることはない。",
+      "exampleEs": "Si repones solo lo que comes, las reservas no se quedan viejas.",
+      "examples": [
+        {
+          "jp": "来客が増えたので、食器を十組買い足した。",
+          "es": "Como venían más visitas, compramos diez juegos más de vajilla."
+        },
+        {
+          "jp": "必要になるたびに買い足すほうが、まとめ買いより無駄が出ない。",
+          "es": "Ir reponiendo cuando hace falta genera menos desperdicio que comprar al por mayor."
+        }
+      ],
+      "note": "V-ます＋足す = añadir: 書き足す, 継ぎ足す. No es 買い替える (sustituir)."
+    },
+    {
+      "id": "d033-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "備蓄",
+      "reading": "びちく",
+      "meaning": "reservas (de comida, combustible) para emergencias",
+      "example": "冬の停電に備えて、燃料と水を備蓄している。",
+      "exampleEs": "Tenemos reservas de combustible y agua por si hay apagones en invierno.",
+      "examples": [
+        {
+          "jp": "政府は価格の安定を図るため、備蓄米の放出を決めた。",
+          "es": "El gobierno decidió sacar al mercado el arroz de reserva para estabilizar los precios."
+        },
+        {
+          "jp": "備蓄は、量をそろえるだけでなく、期限の管理も欠かせない。",
+          "es": "Con las reservas no basta la cantidad: también es indispensable controlar las fechas."
+        }
+      ],
+      "note": "En prensa: 備蓄米, 石油備蓄. 蓄 = たくわ(える) / チク."
+    },
+    {
+      "id": "d033-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "しまい込む",
+      "reading": "しまいこむ",
+      "meaning": "guardar muy adentro (y olvidar)",
+      "example": "非常食を棚の奥にしまい込んだまま、期限を切らしてしまった。",
+      "exampleEs": "Dejé la comida de emergencia en el fondo del estante y se me caducó.",
+      "examples": [
+        {
+          "jp": "大切な書類ほど、しまい込んで見つからなくなるものだ。",
+          "es": "Cuanto más importante es un papel, más lo escondemos y más se pierde."
+        },
+        {
+          "jp": "彼は本音を胸の奥にしまい込み、誰にも話さなかった。",
+          "es": "Guardó lo que sentía en lo más hondo y no se lo contó a nadie."
+        }
+      ],
+      "note": "V-ます＋込む = hacer a fondo o hacia dentro. También con sentimientos."
+    },
+    {
+      "id": "d033-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "紛れる",
+      "reading": "まぎれる",
+      "meaning": "confundirse entre; distraerse (y olvidar)",
+      "example": "忙しさに紛れて、返事を出すのをすっかり忘れていた。",
+      "exampleEs": "Con el ajetreo se me olvidó por completo contestar.",
+      "examples": [
+        {
+          "jp": "重要な連絡が大量のメールに紛れ、見落とされていた。",
+          "es": "Un aviso importante se perdió entre un montón de correos y nadie lo vio."
+        },
+        {
+          "jp": "誰かと話していると、少しは気が紛れる。",
+          "es": "Hablar con alguien me distrae un poco."
+        }
+      ],
+      "note": "Colocaciones: 忙しさに紛れて, 人混みに紛れる, 気が紛れる. Transitivo: 紛らす／紛らわす."
+    },
+    {
+      "id": "d033-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "資格",
+      "reading": "しかく",
+      "meaning": "título, acreditación; derecho moral a",
+      "example": "努力しなかった者に、結果を嘆く資格はない。",
+      "exampleEs": "Quien no se ha esforzado no tiene derecho a lamentar el resultado.",
+      "examples": [
+        {
+          "jp": "専門知識がなくても、制度について意見を述べる資格は誰にでもある。",
+          "es": "Aun sin conocimientos técnicos, cualquiera tiene derecho a opinar sobre el sistema."
+        },
+        {
+          "jp": "簿記の資格を取ったことで、経理の仕事を任されるようになった。",
+          "es": "Al sacarse el título de contabilidad empezaron a confiarle tareas contables."
+        }
+      ],
+      "note": "En ensayo suele ser «derecho a»: 〜する資格がある／ない. Muchas veces es una idea ajena que el autor rebate."
+    },
+    {
+      "id": "d033-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "異動",
+      "reading": "いどう",
+      "meaning": "traslado o cambio de puesto (en la empresa)",
+      "example": "四月の異動で、フロントから購買部に移った。",
+      "exampleEs": "Con los cambios de abril pasé de recepción a compras.",
+      "examples": [
+        {
+          "jp": "異動の話は、正式に決まるまで口外しないでほしい。",
+          "es": "Te pido que no comentes lo del traslado hasta que sea oficial."
+        },
+        {
+          "jp": "異動を機に、これまでの仕事の進め方を見直した。",
+          "es": "Aproveché el cambio de puesto para revisar mi forma de trabajar."
+        }
+      ],
+      "note": "Homófonos: 移動 (desplazarse) y 異同 (diferencias). 異動 solo para personal."
+    },
+    {
+      "id": "d033-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "品数",
+      "reading": "しなかず",
+      "meaning": "variedad, número de artículos o platos",
+      "example": "品数を絞ったところ、かえって売り上げが伸びた。",
+      "exampleEs": "Al reducir la variedad, las ventas aumentaron, al contrario de lo esperado.",
+      "examples": [
+        {
+          "jp": "この旅館は、夕食の品数の多さで知られている。",
+          "es": "Este ryokan es conocido por la cantidad de platos de su cena."
+        },
+        {
+          "jp": "品数が増えれば、それだけ在庫の管理も難しくなる。",
+          "es": "Cuantos más artículos hay, más difícil es controlar las existencias."
+        }
+      ],
+      "note": "Lectura mixta 訓: しなかず, no ひんすう."
+    },
+    {
+      "id": "d033-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "聞き逃す",
+      "reading": "ききのがす",
+      "meaning": "no llegar a oír, perderse (algo dicho)",
+      "example": "数字を聞き逃したので、もう一度お願いできますか。",
+      "exampleEs": "No he llegado a oír la cifra, ¿me la puede repetir?",
+      "examples": [
+        {
+          "jp": "車内放送を聞き逃し、一駅乗り過ごしてしまった。",
+          "es": "No oí el aviso del tren y me pasé una estación."
+        },
+        {
+          "jp": "何気ない一言に本音が表れることがあり、聞き逃せない。",
+          "es": "A veces lo que uno piensa aparece en un comentario casual, y no hay que dejarlo escapar."
+        }
+      ],
+      "note": "Misma serie: 見逃す (no ver). 聞き流す, en cambio, es oír sin hacer caso."
+    },
+    {
+      "id": "d033-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "配信",
+      "reading": "はいしん",
+      "meaning": "difusión en línea, streaming",
+      "example": "説明会の様子は、後日、録画で配信される予定だ。",
+      "exampleEs": "La sesión informativa se difundirá grabada más adelante.",
+      "examples": [
+        {
+          "jp": "ニュースが瞬時に配信される時代には、読み手の判断力が問われる。",
+          "es": "En una época en que las noticias se difunden al instante, se pone a prueba el criterio del lector."
+        },
+        {
+          "jp": "配信が普及しても、劇場に足を運ぶ人は減っていない。",
+          "es": "Aunque se ha extendido el streaming, no ha bajado el número de personas que van al teatro."
+        }
+      ],
+      "note": "する: 動画を配信する. Compara con 配布 (repartir en mano)."
+    },
+    {
+      "id": "d033-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "素人",
+      "reading": "しろうと",
+      "meaning": "profano, no profesional",
+      "example": "素人の素朴な疑問が、専門家の思い込みを崩すことがある。",
+      "exampleEs": "A veces la duda ingenua de un profano derriba los prejuicios de los expertos.",
+      "examples": [
+        {
+          "jp": "素人が下手に手を出すと、かえって修理代が高くつく。",
+          "es": "Si un aficionado mete mano sin saber, la reparación acaba saliendo más cara."
+        },
+        {
+          "jp": "素人目にも、その工事が雑なのは明らかだった。",
+          "es": "Hasta a ojos de un profano era evidente que la obra era una chapuza."
+        }
+      ],
+      "note": "Lectura especial (熟字訓). Contrario: 玄人（くろうと）. Colocaciones: 素人目, ずぶの素人."
+    },
+    {
+      "id": "d033-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "廃棄",
+      "reading": "はいき",
+      "meaning": "desecho, eliminación",
+      "example": "食品の廃棄を減らすことは、費用の削減にもつながる。",
+      "exampleEs": "Reducir los alimentos que se tiran también ayuda a recortar costes.",
+      "examples": [
+        {
+          "jp": "保存期間を過ぎた書類は、規程に従って廃棄される。",
+          "es": "Los documentos que superan el plazo de conservación se eliminan según el reglamento."
+        },
+        {
+          "jp": "まだ使える製品が大量に廃棄される現状は、見過ごせない。",
+          "es": "No se puede pasar por alto que se tiren en masa productos aún útiles."
+        }
+      ],
+      "note": "Formal: 廃棄する, 廃棄物, 大量廃棄. Coloquial: 捨てる."
+    },
+    {
+      "id": "d033-v19",
+      "type": "vocab",
+      "order": 19,
+      "front": "損得",
+      "reading": "そんとく",
+      "meaning": "ganancias y pérdidas; interés propio",
+      "example": "損得だけを考えれば、買い替えるほうが賢いのかもしれない。",
+      "exampleEs": "Pensando solo en el bolsillo, quizá sea más sensato comprar uno nuevo.",
+      "examples": [
+        {
+          "jp": "損得抜きで付き合える友人は、大人になるほど得がたい。",
+          "es": "Amigos con los que tratar sin interés son más difíciles de encontrar cuanto mayor se es."
+        },
+        {
+          "jp": "取引先との関係は、目先の損得では測れない。",
+          "es": "La relación con un proveedor no se puede medir por el beneficio inmediato."
+        }
+      ],
+      "note": "損得勘定, 損得抜きで. En ensayo suele ser el criterio que el autor supera."
+    },
+    {
+      "id": "d033-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜はさておき",
+      "reading": "はさておき",
+      "meaning": "dejando ~ a un lado (y pasando a lo importante)",
+      "example": "費用の問題はさておき、まずは人手を確保できるかどうかを考えたい。",
+      "exampleEs": "Dejando a un lado los costes, primero quiero ver si podemos conseguir personal.",
+      "examples": [
+        {
+          "jp": "誰の責任かはさておき、今は復旧を急ぐべきだ。",
+          "es": "Dejando aparte de quién es la culpa, ahora hay que darse prisa en restablecer el servicio."
+        },
+        {
+          "jp": "冗談はさておき、来月の予算の話に入りましょう。",
+          "es": "Bromas aparte, pasemos al presupuesto del mes que viene."
+        }
+      ],
+      "note": "接続: N／疑問詞〜か／〜かどうか＋はさておき. Aparca un tema para ir al principal: la opinión está DESPUÉS. 〜はともかく (Clase 11) compara y valora; はさておき cambia de tema o de prioridad."
+    },
+    {
+      "id": "d033-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜も何も",
+      "reading": "もなにも",
+      "meaning": "¿~? Ni ~ ni nada (niega la premisa) / ¡pues claro!",
+      "example": "反対も何も、その話は今初めて聞きました。",
+      "exampleEs": "Ni en contra ni nada: es la primera vez que lo oigo.",
+      "examples": [
+        {
+          "jp": "間に合うも何も、まだ発注すらしていないんですよ。",
+          "es": "¿Que si llega a tiempo? ¡Si ni siquiera lo hemos pedido todavía!"
+        },
+        {
+          "jp": "「あの方をご存じですか。」「知っているも何も、大学の同期ですよ。」",
+          "es": "«¿Conoce a esa persona?» «¿Que si la conozco? ¡Si fuimos compañeros de promoción!»"
+        }
+      ],
+      "note": "接続: N／V普通形＋も何も. Repite la palabra del otro y dice que la pregunta ni se plantea: porque la premisa es falsa, o porque es más que obvio. Muy oral: típico de 即時応答."
+    },
+    {
+      "id": "d033-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜ずじまい",
+      "reading": "ずじまい",
+      "meaning": "al final no ~ (y queda la pena)",
+      "example": "忙しさに紛れて、結局お礼を言えずじまいだった。",
+      "exampleEs": "Con el ajetreo, al final me quedé sin dar las gracias.",
+      "examples": [
+        {
+          "jp": "せっかく買った参考書も、一度も開かずじまいになっている。",
+          "es": "Hasta el manual que me compré expresamente sigue sin abrir."
+        },
+        {
+          "jp": "予算が下りず、計画は実行されずじまいに終わった。",
+          "es": "No se aprobó el presupuesto y el plan se quedó sin ejecutar."
+        }
+      ],
+      "note": "接続: V-ない＋ずじまい（だ／になる／に終わる）; する→せずじまい. La oportunidad ya pasó: pesar o reproche. Compara con 〜ないまま, que solo describe el estado."
+    },
+    {
+      "id": "d033-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜なりに／〜なりの",
+      "reading": "なりに",
+      "meaning": "a su manera, dentro de sus posibilidades",
+      "example": "新人なりに考え抜いた提案なのだから、まず最後まで聞くべきだ。",
+      "exampleEs": "Es una propuesta que ha pensado a fondo dentro de su inexperiencia; primero hay que escucharla entera.",
+      "examples": [
+        {
+          "jp": "経験が浅いなら浅いなりに、できることはあるはずだ。",
+          "es": "Si se tiene poca experiencia, algo se podrá hacer con la que se tiene."
+        },
+        {
+          "jp": "彼には彼なりの事情があったのではないか。",
+          "es": "¿No tendría él sus propias razones?"
+        }
+      ],
+      "note": "接続: N／普通形＋なりに（V）, なりの＋N; también XならXなりに. Reconoce un límite y A LA VEZ un valor. No se usa como elogio a un superior (部長なりに suena condescendiente)."
+    },
+    {
+      "id": "d033-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "En 聴解 hablan tres personas y se cruzan propuestas. ¿Qué apunto?",
+      "meaning": "Una línea por propuesta con su destino: ✗ rechazada, → más adelante, ○ decidida. La respuesta es la ○ del final (よし、それでいこう).",
+      "note": "La trampa favorita es la propuesta aplazada (来年度に): es buena idea, pero no es lo que se decide ahora."
+    },
+    {
+      "id": "d033-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "Oigo 〜も何も. ¿Qué está diciendo?",
+      "meaning": "Que la pregunta ni se plantea. Mira la segunda mitad: si dice «todavía no…», la premisa es falsa; si dice «si somos…», es más que obvio."
+    },
+    {
+      "id": "d033-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "«¿Qué punto aparece en A y en B?» ¿Cómo no caer en la opinión citada?",
+      "meaning": "Pon un dedo en A y otro en B. Si la opción repite una 〜という意見がある, comprueba si el otro texto también la menciona: casi nunca.",
+      "note": "Fallo de la Clase 32 (vie 25 dic): elegiste la opinión ajena que solo citaba B."
+    }
+  ]
+}
