@@ -1,0 +1,469 @@
+{
+  "day": 34,
+  "title": "Mini-mock #6 + week 5 spaced review",
+  "cards": [
+    {
+      "id": "d034-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "遂行",
+      "reading": "すいこう",
+      "meaning": "llevar a cabo, ejecutar (una tarea, un plan) hasta el final",
+      "example": "計画を最後まで遂行するには、途中で見直す柔軟さも欠かせない。",
+      "exampleEs": "Para llevar un plan hasta el final hace falta también la flexibilidad de revisarlo por el camino.",
+      "examples": [
+        {
+          "jp": "担当者が交代しても、業務の遂行に支障が出ないようにしておくべきだ。",
+          "es": "Hay que dejarlo todo preparado para que el trabajo siga adelante aunque cambie el encargado."
+        },
+        {
+          "jp": "彼は不利な条件の下でも、与えられた任務を見事に遂行した。",
+          "es": "Incluso en condiciones desfavorables, cumplió de forma admirable la misión que le habían dado."
+        }
+      ],
+      "note": "Trampa de lectura: 遂 = スイ, no ツイ. No lo confundas con 追 (ツイ): 追求. Colocaciones: 任務／職務／計画を遂行する."
+    },
+    {
+      "id": "d034-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "隔週",
+      "reading": "かくしゅう",
+      "meaning": "cada dos semanas, en semanas alternas",
+      "example": "定例会議は、来月から隔週で開くことになった。",
+      "exampleEs": "A partir del mes que viene, la reunión ordinaria se celebrará cada dos semanas.",
+      "examples": [
+        {
+          "jp": "この雑誌は隔週発行で、月に二冊届く。",
+          "es": "Esta revista es quincenal y llegan dos números al mes."
+        },
+        {
+          "jp": "隔週の出社に切り替えたところ、通勤の負担が大きく減った。",
+          "es": "Al pasar a ir a la oficina en semanas alternas, el desgaste del trayecto se redujo mucho."
+        }
+      ],
+      "note": "隔 = saltarse uno: 隔日 (un día sí y otro no), 隔月 (cada dos meses)."
+    },
+    {
+      "id": "d034-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "再編",
+      "reading": "さいへん",
+      "meaning": "reorganización, reestructuración",
+      "example": "四月の組織再編に伴い、二つの部署が統合される。",
+      "exampleEs": "Con la reorganización de abril se fusionarán dos departamentos.",
+      "examples": [
+        {
+          "jp": "人口減少を受けて、地域の学校の再編が進められている。",
+          "es": "Ante la caída de la población, se está llevando a cabo la reorganización de las escuelas de la zona."
+        },
+        {
+          "jp": "業界の再編は、小さな企業にとって脅威でもあり、好機でもある。",
+          "es": "La reestructuración del sector es para las pequeñas empresas una amenaza y también una oportunidad."
+        }
+      ],
+      "note": "Colocaciones: 組織再編, 業界再編, 再編を進める."
+    },
+    {
+      "id": "d034-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "酷",
+      "reading": "こく",
+      "meaning": "cruel, demasiado duro (exigir algo a alguien)",
+      "example": "入社したばかりの新人に、一人で交渉させるのは酷だ。",
+      "exampleEs": "Es demasiado duro hacer que un recién llegado negocie solo.",
+      "examples": [
+        {
+          "jp": "結果だけを見て彼を責めるのは、いささか酷ではないだろうか。",
+          "es": "¿No es un poco cruel culparlo mirando solo el resultado?"
+        },
+        {
+          "jp": "猛暑の中、屋外で長時間働けと言うのは酷な話だ。",
+          "es": "Pedir que trabajen horas al aire libre con este calor es algo inhumano."
+        }
+      ],
+      "note": "Patrón típico: 〜のは酷だ／酷な話だ. Suele marcar la opinión de quien habla. No es ひどい (malo en general): 酷 juzga una exigencia."
+    },
+    {
+      "id": "d034-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "目を通す",
+      "reading": "めをとおす",
+      "meaning": "echar un vistazo, leer por encima de principio a fin",
+      "example": "会議の前に、配布資料に目を通しておいてください。",
+      "exampleEs": "Antes de la reunión, échenle un vistazo a la documentación repartida.",
+      "examples": [
+        {
+          "jp": "契約書には、細かい条件まで必ず目を通すべきだ。",
+          "es": "Hay que leer siempre los contratos, hasta las condiciones más pequeñas."
+        },
+        {
+          "jp": "毎朝、出勤前に新聞三紙に目を通すのが習慣になっている。",
+          "es": "Tengo la costumbre de repasar tres periódicos cada mañana antes de ir al trabajo."
+        }
+      ],
+      "note": "Partícula に: 資料に目を通す. Keigo: お目通しください (a un superior)."
+    },
+    {
+      "id": "d034-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "思い描く",
+      "reading": "おもいえがく",
+      "meaning": "imaginar, visualizar",
+      "example": "商品を開発する際は、使う人の姿を具体的に思い描くことが大切だ。",
+      "exampleEs": "Al desarrollar un producto, es importante visualizar de forma concreta a quien lo va a usar.",
+      "examples": [
+        {
+          "jp": "十年後の自分を思い描いてみたが、何も浮かんでこなかった。",
+          "es": "Intenté imaginarme dentro de diez años, pero no me vino nada."
+        },
+        {
+          "jp": "現実は、若い頃に思い描いていた将来とは大きく違っていた。",
+          "es": "La realidad resultó muy distinta del futuro que me había imaginado de joven."
+        }
+      ],
+      "note": "Colocaciones: 将来／理想／姿を思い描く. Más visual que 考える."
+    },
+    {
+      "id": "d034-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "実在",
+      "reading": "じつざい",
+      "meaning": "existir en la realidad (no ser ficción)",
+      "example": "この小説の主人公には、実在のモデルがいるという。",
+      "exampleEs": "Dicen que el protagonista de esta novela se basa en una persona real.",
+      "examples": [
+        {
+          "jp": "平均とは計算上の数字であって、実在する誰かではない。",
+          "es": "La media es un número calculado, no alguien que exista de verdad."
+        },
+        {
+          "jp": "実在しない会社の名前を使った請求書が届いた。",
+          "es": "Llegó una factura a nombre de una empresa que no existe."
+        }
+      ],
+      "note": "実在する＋N / 実在のN. Contrario: 架空."
+    },
+    {
+      "id": "d034-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "同一視",
+      "reading": "どういつし",
+      "meaning": "identificar, tomar dos cosas por la misma",
+      "example": "平均的な利用者を、目の前の客と同一視してはならない。",
+      "exampleEs": "No se debe tomar al usuario medio por el cliente que tenemos delante.",
+      "examples": [
+        {
+          "jp": "失敗と敗北を同一視する風潮には、違和感を覚える。",
+          "es": "Me chirría la tendencia a equiparar el error con la derrota."
+        },
+        {
+          "jp": "収入の多さと幸福を同一視することはできない。",
+          "es": "No se puede identificar un sueldo alto con la felicidad."
+        }
+      ],
+      "note": "AをBと同一視する / AとBを同一視する. En ensayo casi siempre es algo que el autor critica."
+    },
+    {
+      "id": "d034-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "留保",
+      "reading": "りゅうほ",
+      "meaning": "reserva, salvedad (no afirmar del todo); aplazar una decisión",
+      "example": "断言が喜ばれ、留保が嫌われる社会は危うい。",
+      "exampleEs": "Es peligrosa una sociedad donde gusta la afirmación rotunda y se rechaza el matiz.",
+      "examples": [
+        {
+          "jp": "先方は、価格の部分についてだけ回答を留保した。",
+          "es": "La otra parte se reservó la respuesta solo en lo relativo al precio."
+        },
+        {
+          "jp": "この結論には、いくつかの留保を付けておく必要がある。",
+          "es": "A esta conclusión hay que añadirle algunas salvedades."
+        }
+      ],
+      "note": "Colocaciones: 留保を付ける, 回答／判断を留保する. Diferente de 保留 (dejar pendiente: 返事を保留にする)."
+    },
+    {
+      "id": "d034-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "推測",
+      "reading": "すいそく",
+      "meaning": "conjetura, suposición",
+      "example": "どこまでが事実で、どこからが推測なのかを明らかにすべきだ。",
+      "exampleEs": "Hay que dejar claro hasta dónde llegan los hechos y dónde empiezan las conjeturas.",
+      "examples": [
+        {
+          "jp": "原因については、まだ推測の域を出ない。",
+          "es": "En cuanto a la causa, todavía no pasamos de la mera conjetura."
+        },
+        {
+          "jp": "彼の表情から、交渉がうまくいかなかったことが推測できた。",
+          "es": "Por su cara se podía suponer que la negociación no había ido bien."
+        }
+      ],
+      "note": "Colocación de prensa: 推測の域を出ない (no pasa de ser una conjetura)."
+    },
+    {
+      "id": "d034-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "突き放す",
+      "reading": "つきはなす",
+      "meaning": "apartar de sí; tratar con frialdad, desentenderse",
+      "example": "「自分で考えなさい」という一言が、突き放すように聞こえることもある。",
+      "exampleEs": "A veces un simple «piénsalo tú» suena a que se desentienden de uno.",
+      "examples": [
+        {
+          "jp": "困って相談に来た人を突き放すような対応は避けたい。",
+          "es": "Quiero evitar respuestas frías a quien viene a pedir ayuda."
+        },
+        {
+          "jp": "あえて突き放すことで、部下の自立を促す上司もいる。",
+          "es": "También hay jefes que, dejándolos solos a propósito, fomentan la autonomía de su equipo."
+        }
+      ],
+      "note": "Pasiva frecuente: 突き放されたように感じる."
+    },
+    {
+      "id": "d034-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "判明",
+      "reading": "はんめい",
+      "meaning": "quedar claro, descubrirse (tras investigar)",
+      "example": "その後の調査で、記録に誤りがあったことが判明した。",
+      "exampleEs": "La investigación posterior reveló que había un error en los registros.",
+      "examples": [
+        {
+          "jp": "原因が判明するまで、機械の使用を中止する。",
+          "es": "Se suspende el uso de la máquina hasta que se conozca la causa."
+        },
+        {
+          "jp": "在庫を数え直したところ、二十点足りないことが判明した。",
+          "es": "Al volver a contar las existencias, se descubrió que faltaban veinte unidades."
+        }
+      ],
+      "note": "Intransitivo: 〜が判明する / 〜ことが判明した. Muy de prensa e informes."
+    },
+    {
+      "id": "d034-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "揺らぐ",
+      "reading": "ゆらぐ",
+      "meaning": "tambalearse (la confianza, una convicción)",
+      "example": "一度の誤りで、専門家全体への信頼が揺らぐこともある。",
+      "exampleEs": "Un solo error puede hacer que se tambalee la confianza en todos los expertos.",
+      "examples": [
+        {
+          "jp": "反対意見を聞いて、自分の信念が揺らいだ。",
+          "es": "Al oír las opiniones contrarias, se tambaleó mi convicción."
+        },
+        {
+          "jp": "長く業界首位だった同社の地位が、揺らぎ始めている。",
+          "es": "La posición de esa empresa, líder del sector durante años, empieza a tambalearse."
+        }
+      ],
+      "note": "Sujetos abstractos: 信頼／自信／地位／決意が揺らぐ. Para cosas físicas, 揺れる."
+    },
+    {
+      "id": "d034-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "因果関係",
+      "reading": "いんがかんけい",
+      "meaning": "relación de causa y efecto",
+      "example": "二つの出来事の間に因果関係があるとは限らない。",
+      "exampleEs": "No necesariamente hay una relación causal entre los dos hechos.",
+      "examples": [
+        {
+          "jp": "薬の服用と症状との因果関係は、まだ証明されていない。",
+          "es": "Todavía no se ha demostrado la relación causal entre tomar el medicamento y los síntomas."
+        },
+        {
+          "jp": "数字が同時に動いたからといって、因果関係があると決めつけるのは早計だ。",
+          "es": "Es precipitado dar por hecha una relación causal solo porque las cifras se muevan a la vez."
+        }
+      ],
+      "note": "Contrasta con 相関関係 (correlación). Lectura: いんが, no いんか."
+    },
+    {
+      "id": "d034-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "定か",
+      "reading": "さだか",
+      "meaning": "seguro, claro (casi siempre en negativo)",
+      "example": "その噂がどこから広まったのかは定かではない。",
+      "exampleEs": "No está claro de dónde salió ese rumor.",
+      "examples": [
+        {
+          "jp": "いつ契約を結んだのか、記憶が定かでない。",
+          "es": "No recuerdo con seguridad cuándo se firmó el contrato."
+        },
+        {
+          "jp": "効果のほどは定かではないが、試してみる価値はある。",
+          "es": "No está claro hasta qué punto funciona, pero merece la pena probarlo."
+        }
+      ],
+      "note": "Molde fijo: 〜は定かではない. Lectura さだか, no ていか."
+    },
+    {
+      "id": "d034-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "侮る",
+      "reading": "あなどる",
+      "meaning": "subestimar, menospreciar",
+      "example": "人気の本が人を図書館へ呼び込む力は侮れない。",
+      "exampleEs": "No hay que subestimar la capacidad de los libros populares para atraer gente a la biblioteca.",
+      "examples": [
+        {
+          "jp": "相手が小さな会社だからと侮っていると、痛い目に遭う。",
+          "es": "Si subestimas al rival por ser una empresa pequeña, te llevarás un disgusto."
+        },
+        {
+          "jp": "雪山の天気を侮ってはいけない。",
+          "es": "No hay que tomarse a la ligera el tiempo en la montaña nevada."
+        }
+      ],
+      "note": "Forma típica: 〜は侮れない (no es nada desdeñable) = valoración positiva del autor."
+    },
+    {
+      "id": "d034-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "目当て",
+      "reading": "めあて",
+      "meaning": "objetivo, aquello por lo que uno va",
+      "example": "話題の新刊を目当てに、開館前から人が並んでいた。",
+      "exampleEs": "La gente hacía cola antes de abrir, atraída por la novedad de la que todos hablan.",
+      "examples": [
+        {
+          "jp": "良質な雪を目当てに、世界中からスキー客が訪れる。",
+          "es": "Vienen esquiadores de todo el mundo atraídos por la calidad de la nieve."
+        },
+        {
+          "jp": "賞金目当ての参加だと思われるのは心外だ。",
+          "es": "Me duele que piensen que participo por el dinero del premio."
+        }
+      ],
+      "note": "〜を目当てに / N目当て. Con dinero suena negativo: 金目当て."
+    },
+    {
+      "id": "d034-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "いささか",
+      "reading": "いささか",
+      "meaning": "un poco, algo (formal); con negación, en absoluto",
+      "example": "視聴者の反応に、私はいささか驚いた。",
+      "exampleEs": "La reacción de los espectadores me sorprendió un poco.",
+      "examples": [
+        {
+          "jp": "その結論は、いささか性急に過ぎるのではないか。",
+          "es": "¿No es esa conclusión algo precipitada?"
+        },
+        {
+          "jp": "この方針に、いささかの迷いもない。",
+          "es": "No tengo la menor duda sobre esta línea de actuación."
+        }
+      ],
+      "note": "En ensayo suaviza una crítica: いささか〜ではないか = la crítica es del autor y va en serio."
+    },
+    {
+      "id": "d034-v19",
+      "type": "vocab",
+      "order": 19,
+      "front": "相次ぐ",
+      "reading": "あいつぐ",
+      "meaning": "sucederse uno tras otro",
+      "example": "放送後、番組への批判が相次いだ。",
+      "exampleEs": "Tras la emisión se sucedieron las críticas al programa.",
+      "examples": [
+        {
+          "jp": "原材料費の高騰で、食品の値上げが相次いでいる。",
+          "es": "Con el alza de las materias primas, se suceden las subidas de precio de los alimentos."
+        },
+        {
+          "jp": "相次ぐ欠航により、予約の変更が殺到した。",
+          "es": "Con las cancelaciones de vuelos en cadena, llovieron los cambios de reserva."
+        }
+      ],
+      "note": "〜が相次ぐ / 相次ぐ＋N / 相次いで＋V. Muy de titular."
+    },
+    {
+      "id": "d034-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜に尽きる",
+      "reading": "につきる",
+      "meaning": "todo se reduce a ~; no hay más que decir que ~",
+      "example": "この店が長く愛されてきた理由は、店主の人柄に尽きる。",
+      "exampleEs": "La razón de que esta tienda lleve tanto tiempo siendo querida se reduce a la forma de ser del dueño.",
+      "examples": [
+        {
+          "jp": "皆様のご協力には、感謝の一言に尽きます。",
+          "es": "Por su colaboración solo tengo una palabra: gracias."
+        },
+        {
+          "jp": "安全な運営の秘訣は何かと問われれば、日々の点検に尽きると答えたい。",
+          "es": "Si me preguntan el secreto de una gestión segura, respondo que todo está en la revisión diaria."
+        }
+      ],
+      "note": "接続: N（する／した こと）＋に尽きる. Marca la tesis: el autor elige UNA cosa entre todas. Contrario de 〜にすぎない (le quita valor). Fórmula: 〜の一言に尽きる."
+    },
+    {
+      "id": "d034-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜に難くない",
+      "reading": "にかたくない",
+      "meaning": "es fácil imaginar / comprender ~",
+      "example": "突然の異動を告げられた彼女の戸惑いは、想像に難くない。",
+      "exampleEs": "Es fácil imaginar su desconcierto cuando le comunicaron el traslado de repente.",
+      "examples": [
+        {
+          "jp": "人手不足の現場がどれほど疲弊しているかは、察するに難くない。",
+          "es": "No cuesta hacerse una idea de lo agotado que está un equipo falto de personal."
+        },
+        {
+          "jp": "便利さを求める気持ちは理解に難くないが、失うものにも目を向けるべきだ。",
+          "es": "Se entiende bien el deseo de comodidad, pero hay que mirar también lo que se pierde."
+        }
+      ],
+      "note": "接続: 想像／理解／察する＋に難くない. Lectura かたくない, no むずかしくない. En ensayo suele ser concesión (trampa e): el autor comprende al otro y después gira con しかし／が."
+    },
+    {
+      "id": "d034-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "En 聴解, ¿cómo sé si una frase es la tesis o una concesión?",
+      "meaning": "Escucha qué viene después. もちろん〜 + ただ／でも = concesión. La tesis suele ser la última frase, suavizada: 〜んじゃないでしょうか.",
+      "note": "Fallo de la Clase 33 (sáb 26 dic): elegiste lo que la gente cree (思われがち)."
+    },
+    {
+      "id": "d034-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "Una opción suena lógica, pero no recuerdo haberla leído u oído. ¿La marco?",
+      "meaning": "No. Es la trampa (d), «no aparece en el texto». Dos días seguidos te ha costado un punto. Sin frase que señalar, la opción se descarta."
+    },
+    {
+      "id": "d034-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "¿Qué suele significar 想像に難くない en un ensayo?",
+      "meaning": "Concesión: «entiendo que piensen así». Busca el しかし／だが que viene detrás: ahí está la opinión del autor."
+    }
+  ]
+}
