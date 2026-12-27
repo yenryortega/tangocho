@@ -1,0 +1,374 @@
+{
+  "day": 35,
+  "title": "Grammar I: とばかりに, が最後, ようが〜まいが, にとどまらず",
+  "cards": [
+    {
+      "id": "d035-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "引き継ぎ",
+      "reading": "ひきつぎ",
+      "meaning": "traspaso (de funciones, de información) a quien te sustituye",
+      "example": "後任への引き継ぎが不十分だと、同じ問い合わせが何度も繰り返される。",
+      "exampleEs": "Si el traspaso al sucesor es insuficiente, se repiten una y otra vez las mismas consultas.",
+      "examples": [
+        {
+          "jp": "夜勤の担当者は、朝八時までに引き継ぎを済ませることになっている。",
+          "es": "El encargado del turno de noche debe terminar el traspaso antes de las ocho de la mañana."
+        },
+        {
+          "jp": "引き継ぎ書には、手順だけでなく取引先との関係も書いておきたい。",
+          "es": "En el documento de traspaso conviene anotar no solo los procedimientos, sino también la relación con los proveedores."
+        }
+      ],
+      "note": "Colocaciones: 引き継ぎをする／済ませる, 引き継ぎ書. Verbo: 業務を引き継ぐ."
+    },
+    {
+      "id": "d035-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "経緯",
+      "reading": "けいい",
+      "meaning": "el proceso y las circunstancias que llevaron a algo; cómo se llegó a esto",
+      "example": "制度の是非を論じる前に、それが生まれた経緯を知る必要がある。",
+      "exampleEs": "Antes de discutir si el sistema es bueno o malo, hay que saber cómo surgió.",
+      "examples": [
+        {
+          "jp": "契約が打ち切られるに至った経緯を、書面でご説明いただけますか。",
+          "es": "¿Podría explicarnos por escrito cómo se llegó a la rescisión del contrato?"
+        },
+        {
+          "jp": "二人が口をきかなくなった経緯は、家族の誰も知らない。",
+          "es": "Nadie de la familia sabe qué pasó para que los dos dejaran de hablarse."
+        }
+      ],
+      "note": "También se lee いきさつ con el mismo sentido (más coloquial). Colocaciones: 経緯を説明する／〜に至った経緯. No es 経過 (el simple paso del tiempo)."
+    },
+    {
+      "id": "d035-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "骨が折れる",
+      "reading": "ほねがおれる",
+      "meaning": "costar mucho trabajo, ser laborioso",
+      "example": "何十年分もの資料を整理するのは、実に骨が折れる作業だ。",
+      "exampleEs": "Ordenar documentos de varias décadas es un trabajo realmente laborioso.",
+      "examples": [
+        {
+          "jp": "意見の異なる部署をまとめるのは骨が折れるが、避けては通れない。",
+          "es": "Poner de acuerdo a departamentos con opiniones distintas cuesta mucho, pero no hay forma de evitarlo."
+        },
+        {
+          "jp": "雪の重みで傾いた塀を直すのは、一人では骨が折れる。",
+          "es": "Arreglar una valla vencida por el peso de la nieve es mucho trabajo para una sola persona."
+        }
+      ],
+      "note": "Transitivo: 骨を折る = esforzarse por alguien (就職に骨を折ってくれた). Casi sinónimo: 手間がかかる."
+    },
+    {
+      "id": "d035-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "気がかり",
+      "reading": "きがかり",
+      "meaning": "preocupación que no se va de la cabeza; inquietante",
+      "example": "業績は回復したものの、若手の離職が続いているのが気がかりだ。",
+      "exampleEs": "Aunque los resultados se han recuperado, preocupa que los jóvenes sigan dejando la empresa.",
+      "examples": [
+        {
+          "jp": "一人暮らしの母の体調が気がかりで、毎晩電話をかけている。",
+          "es": "Me preocupa la salud de mi madre, que vive sola, y la llamo todas las noches."
+        },
+        {
+          "jp": "唯一の気がかりは、部品が期日までに届くかどうかである。",
+          "es": "Lo único que me inquieta es si las piezas llegarán en la fecha prevista."
+        }
+      ],
+      "note": "Sustantivo／な: 気がかりな点, 〜が気がかりだ. En un ensayo señala la preocupación REAL del autor: pista para なぜか."
+    },
+    {
+      "id": "d035-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "知れ渡る",
+      "reading": "しれわたる",
+      "meaning": "llegar a oídos de todo el mundo, hacerse muy conocido",
+      "example": "一度のミスが、瞬く間に業界中に知れ渡ってしまった。",
+      "exampleEs": "Un solo error se supo en un abrir y cerrar de ojos en todo el sector.",
+      "examples": [
+        {
+          "jp": "その店の名は、今や海外の旅行者にまで知れ渡っている。",
+          "es": "El nombre de ese local ya lo conocen hasta los viajeros extranjeros."
+        },
+        {
+          "jp": "異動の噂は、正式な発表の前に社内に知れ渡っていた。",
+          "es": "El rumor del traslado ya corría por toda la empresa antes del anuncio oficial."
+        }
+      ],
+      "note": "場所＋に／中に＋知れ渡る. 〜渡る = extenderse por todas partes (響き渡る, 行き渡る)."
+    },
+    {
+      "id": "d035-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "手を抜く",
+      "reading": "てをぬく",
+      "meaning": "hacer algo a medias, escatimar esfuerzo",
+      "example": "目立たない作業ほど、手を抜けば後で必ず問題になる。",
+      "exampleEs": "Cuanto menos se ve una tarea, más seguro es que dará problemas si se hace a medias.",
+      "examples": [
+        {
+          "jp": "忙しい日の夕食くらい、少し手を抜いても構わないだろう。",
+          "es": "En un día ajetreado no pasa nada por simplificar un poco la cena."
+        },
+        {
+          "jp": "点検に手を抜いたことが、事故の一因だと指摘された。",
+          "es": "Se señaló que una de las causas del accidente fue haber hecho la revisión a medias."
+        }
+      ],
+      "note": "No confundir con 手が抜けない (no poder descuidarse) ni 息を抜く (tomarse un respiro). Sustantivo: 手抜き (手抜き工事)."
+    },
+    {
+      "id": "d035-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "怠る",
+      "reading": "おこたる",
+      "meaning": "descuidar (un deber), no hacer lo que se debe",
+      "example": "安全確認を怠った企業の責任は重い。",
+      "exampleEs": "La responsabilidad de una empresa que descuidó las comprobaciones de seguridad es grave.",
+      "examples": [
+        {
+          "jp": "日々の努力を怠らない者だけが、好機をつかむことができる。",
+          "es": "Solo quien no descuida el esfuerzo diario puede aprovechar la oportunidad."
+        },
+        {
+          "jp": "連絡を怠ったせいで、取引先に迷惑をかけてしまった。",
+          "es": "Por no avisar, causamos molestias a un cliente."
+        }
+      ],
+      "note": "Lectura: おこたる; el mismo kanji en 怠ける se lee なまける (vaguear). 怠る pide un deber: 注意／確認／準備／報告を怠る."
+    },
+    {
+      "id": "d035-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "秘訣",
+      "reading": "ひけつ",
+      "meaning": "el secreto, la clave (para lograr algo)",
+      "example": "長寿の秘訣を尋ねられた祖母は、よく笑うことだと答えた。",
+      "exampleEs": "Cuando le preguntaron el secreto de su longevidad, mi abuela respondió que reírse mucho.",
+      "examples": [
+        {
+          "jp": "交渉を円滑に進める秘訣は、相手の事情を先に聞くことにある。",
+          "es": "La clave para que una negociación fluya está en escuchar primero la situación del otro."
+        },
+        {
+          "jp": "成功の秘訣などというものがあるなら、誰も苦労はしない。",
+          "es": "Si existiera eso que llaman el secreto del éxito, nadie pasaría apuros."
+        }
+      ],
+      "note": "〜の秘訣は〜にある／〜ことに尽きる. No es 秘密 (algo que se oculta)."
+    },
+    {
+      "id": "d035-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "戸惑う",
+      "reading": "とまどう",
+      "meaning": "desconcertarse, no saber cómo reaccionar",
+      "example": "急な方針転換に、現場の職員は戸惑いを隠せなかった。",
+      "exampleEs": "Ante el cambio repentino de rumbo, el personal no pudo ocultar su desconcierto.",
+      "examples": [
+        {
+          "jp": "初めて日本で働く人が、曖昧な返事に戸惑うのも無理はない。",
+          "es": "Es natural que quien trabaja por primera vez en Japón se desconcierte ante las respuestas ambiguas."
+        },
+        {
+          "jp": "思いがけず褒められて、どう答えればよいか戸惑った。",
+          "es": "Me elogiaron cuando no lo esperaba y no supe qué responder."
+        }
+      ],
+      "note": "〜に戸惑う. Sustantivo: 戸惑い (戸惑いを覚える／隠せない). En ensayo: 戸惑うのも無理はない = concesión."
+    },
+    {
+      "id": "d035-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "年中無休",
+      "reading": "ねんじゅうむきゅう",
+      "meaning": "abierto todos los días del año",
+      "example": "年中無休を売りにしてきた小売業界が、転換点を迎えている。",
+      "exampleEs": "El comercio minorista, que presumía de abrir todo el año, está en un punto de inflexión.",
+      "examples": [
+        {
+          "jp": "当館のフロントは、年中無休で二十四時間対応しております。",
+          "es": "Nuestra recepción atiende las 24 horas, todos los días del año."
+        },
+        {
+          "jp": "近所の薬局は年中無休なので、正月に熱が出ても安心だ。",
+          "es": "La farmacia del barrio abre todo el año, así que estoy tranquilo aunque me dé fiebre en Año Nuevo."
+        }
+      ],
+      "note": "Lectura: ねんじゅう, no ねんちゅう. Contrario: 休業, 定休日."
+    },
+    {
+      "id": "d035-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "落胆",
+      "reading": "らくたん",
+      "meaning": "desánimo, decepción profunda",
+      "example": "期待が大きかった分、落選の知らせに彼の落胆は大きかった。",
+      "exampleEs": "Como tenía muchas esperanzas, la noticia de que no había salido elegido lo desanimó mucho.",
+      "examples": [
+        {
+          "jp": "一度の失敗に落胆して、挑戦そのものをやめてしまうのは惜しい。",
+          "es": "Es una pena desanimarse por un fracaso y dejar de intentarlo del todo."
+        },
+        {
+          "jp": "住民の間には、計画の中止を知って落胆の色が広がった。",
+          "es": "Al saberse que el plan se cancelaba, cundió el desánimo entre los vecinos."
+        }
+      ],
+      "note": "落胆する／落胆の色を隠せない. Más formal que がっかりする."
+    },
+    {
+      "id": "d035-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "問う",
+      "reading": "とう",
+      "meaning": "preguntar, plantear, cuestionar; exigir (responsabilidad)",
+      "example": "この事件は、報道のあり方そのものを問うている。",
+      "exampleEs": "Este caso cuestiona la forma misma de hacer periodismo.",
+      "examples": [
+        {
+          "jp": "事故を防げなかった経営陣は、責任を問われることになった。",
+          "es": "A la dirección, que no pudo evitar el accidente, se le exigieron responsabilidades."
+        },
+        {
+          "jp": "応募にあたって、国籍や年齢は問いません。",
+          "es": "Para presentarse no importan ni la nacionalidad ni la edad."
+        }
+      ],
+      "note": "Tres usos: 真価を問う (cuestionar), 責任を問う (exigir), 〜は問わない (no importa). Forma て: 問うて, no 問って."
+    },
+    {
+      "id": "d035-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜とばかりに／〜と言わんばかりに",
+      "reading": "とばかりに",
+      "meaning": "como diciendo ~, como si dijera ~ (con el gesto o la actitud)",
+      "example": "部長は、もう話は終わりだとばかりに資料を閉じた。",
+      "exampleEs": "El jefe cerró la carpeta como diciendo que la conversación había terminado.",
+      "examples": [
+        {
+          "jp": "成果が出ない者は去れと言わんばかりの評価制度には、疑問を感じる。",
+          "es": "Tengo mis dudas sobre un sistema de evaluación que parece decir «quien no dé resultados, que se vaya»."
+        },
+        {
+          "jp": "値下げが始まると、客はここぞとばかりに買い物かごを満たした。",
+          "es": "En cuanto empezaron las rebajas, los clientes llenaron la cesta como diciendo «esta es la mía»."
+        }
+      ],
+      "note": "接続: frase (普通形／命令形)＋とばかりに／と言わんばかりに; ＋N: と言わんばかりの. El otro NO lo dice: lo interpreta quien escribe, a menudo con crítica (opinión ajena, trampa e). ≠ 〜たばかりに (por culpa de)."
+    },
+    {
+      "id": "d035-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "〜が最後／〜たら最後",
+      "reading": "がさいご",
+      "meaning": "una vez que ~, se acabó (no hay vuelta atrás)",
+      "example": "信頼というものは、一度失ったが最後、容易には取り戻せない。",
+      "exampleEs": "La confianza, una vez perdida, no se recupera fácilmente.",
+      "examples": [
+        {
+          "jp": "彼に秘密を話したが最後、翌日には社内に知れ渡っている。",
+          "es": "Como le cuentes un secreto, estás perdido: al día siguiente lo sabe toda la empresa."
+        },
+        {
+          "jp": "この動画は、見始めたら最後、途中でやめられなくなる。",
+          "es": "Este vídeo, como empieces a verlo, ya no puedes parar."
+        }
+      ],
+      "note": "接続: Vた＋が最後／Vたら＋最後 (más coloquial). Detrás: consecuencia inevitable, casi siempre negativa. En ensayo = advertencia del autor. ≠ 〜たところで (por mucho que ~, no sirve)."
+    },
+    {
+      "id": "d035-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "〜ようが〜まいが／〜ようが",
+      "reading": "ようがまいが",
+      "meaning": "tanto si ~ como si no; por mucho que ~",
+      "example": "上司が見ていようがいまいが、やるべき仕事に変わりはない。",
+      "exampleEs": "Tanto si el jefe mira como si no, el trabajo que hay que hacer es el mismo.",
+      "examples": [
+        {
+          "jp": "周囲に何と言われようが、自分で決めた道を進むつもりだ。",
+          "es": "Digan lo que digan los demás, pienso seguir el camino que he elegido."
+        },
+        {
+          "jp": "相手が社長だろうが新人だろうが、誤りは誤りだと言うべきである。",
+          "es": "Sea el presidente o un novato, hay que decir que un error es un error."
+        }
+      ],
+      "note": "接続: V意向形＋が／と; V辞書形＋まいが (一段: 食べ(る)まい; する→する／すまい; 来る→来るまい); イadj かろうが; N だろうが. El autor descarta la condición: su tesis va detrás. Más suave y formal: 〜であれ, 〜にせよ."
+    },
+    {
+      "id": "d035-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "〜にとどまらず",
+      "reading": "にとどまらず",
+      "meaning": "no se queda en ~, va más allá y (también)…",
+      "example": "物価高の影響は家計にとどまらず、地域の文化活動にまで及んでいる。",
+      "exampleEs": "El efecto de la inflación no se queda en la economía doméstica: alcanza incluso las actividades culturales locales.",
+      "examples": [
+        {
+          "jp": "読書の効用は、知識を得ることにとどまらない。",
+          "es": "El beneficio de leer no se limita a adquirir conocimientos."
+        },
+        {
+          "jp": "不具合の報告にとどまらず、再発防止の案まで示してくれた。",
+          "es": "No se limitó a informar del fallo: hasta nos presentó una propuesta para evitar que se repita."
+        }
+      ],
+      "note": "接続: N／V辞書形(こと)＋にとどまらず; final: 〜にとどまらない. X es cierto pero insuficiente; el punto del autor es lo que viene después. Una opción que solo diga X = trampa (b). ≠ はおろか (X es lo obvio, tono de asombro)."
+    },
+    {
+      "id": "d035-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "Leo 〜と言わんばかりに en un ensayo. ¿De quién es esa idea?",
+      "meaning": "De la persona descrita, no del autor. El autor la interpreta y casi siempre la critica: si una opción la da como tesis, es la trampa (e).",
+      "note": "Misma familia que と言われる, という声がある y と見る向きもある."
+    },
+    {
+      "id": "d035-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "〜にとどまらない: ¿qué opción falsa va a aparecer?",
+      "meaning": "La que se queda en X. Si el texto dice «no se limita a X», la opción «el valor está en X» es la trampa (b). Busca lo que viene después.",
+      "note": "Compara con 〜に尽きる, que dice justo lo contrario: «todo está en X»."
+    },
+    {
+      "id": "d035-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "下線部「なぜか」: hay un 確かに justo después del subrayado. ¿Es la razón?",
+      "meaning": "No. 確かに～しかし aparta un motivo que el autor NO tiene por decisivo. Sigue leyendo hasta 気がかりなのは／問題は／しかし: ahí está la razón.",
+      "note": "Fallo de la Clase 34 (dom 27 dic): elegiste la concesión (e)."
+    },
+    {
+      "id": "d035-t04",
+      "type": "tip",
+      "order": 53,
+      "front": "¿A qué se refiere その〜／それ? ¿Cómo lo compruebo?",
+      "meaning": "Sustituye: pon la opción en el lugar de それ y lee la frase entera. Si dice algo que el texto niega o no menciona, fuera. El referente suele estar en la frase anterior o en la misma.",
+      "note": "Fallo de la Clase 34: その線, trampa (b)."
+    }
+  ]
+}
