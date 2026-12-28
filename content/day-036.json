@@ -1,0 +1,450 @@
+{
+  "day": 36,
+  "title": "Vocab & kanji: perception and judgment",
+  "cards": [
+    {
+      "id": "d036-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "先入観",
+      "reading": "せんにゅうかん",
+      "meaning": "idea preconcebida (antes de conocer algo)",
+      "example": "先入観を捨てて資料を読み直すと、まったく別の問題が見えてきた。",
+      "exampleEs": "Al releer los documentos dejando a un lado las ideas preconcebidas, vi un problema totalmente distinto.",
+      "examples": [
+        {
+          "jp": "学歴に対する先入観が、採用の判断を狂わせることがある。",
+          "es": "Las ideas preconcebidas sobre los estudios de alguien pueden torcer la decisión de contratarlo."
+        },
+        {
+          "jp": "辛い料理だという先入観から、これまで食べずにいた。",
+          "es": "Hasta ahora no lo había probado por la idea preconcebida de que era un plato picante."
+        }
+      ],
+      "note": "Colocaciones: 先入観を持つ (tener), 先入観にとらわれる (estar atrapado en), 先入観を捨てる (dejar). Es previa a conocer; 偏見 es además injusta y negativa."
+    },
+    {
+      "id": "d036-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "固定観念",
+      "reading": "こていかんねん",
+      "meaning": "idea fija, esquema mental rígido",
+      "example": "会議は全員が集まって行うものだという固定観念が、働き方の見直しを妨げている。",
+      "exampleEs": "La idea fija de que en una reunión tiene que estar todo el mundo impide revisar la forma de trabajar.",
+      "examples": [
+        {
+          "jp": "子どもの自由な発想は、大人の固定観念を揺さぶる。",
+          "es": "La imaginación libre de los niños sacude las ideas fijas de los adultos."
+        },
+        {
+          "jp": "旅館は和食だという固定観念を破り、洋食の朝食を出したところ好評だった。",
+          "es": "Rompimos con la idea fija de que un ryokan sirve comida japonesa, ofrecimos desayuno occidental y gustó mucho."
+        }
+      ],
+      "note": "Colocaciones: 固定観念にとらわれる (estar atrapado en), 固定観念を破る／覆す (romper, derribar). Lleva años instalada y es compartida; 先入観 surge antes de conocer algo concreto."
+    },
+    {
+      "id": "d036-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "錯覚",
+      "reading": "さっかく",
+      "meaning": "ilusión (de los sentidos), falsa impresión",
+      "example": "情報を集めただけで、理解したかのような錯覚に陥りやすい。",
+      "exampleEs": "Es fácil caer en la ilusión de haber entendido solo por haber reunido información.",
+      "examples": [
+        {
+          "jp": "鏡を置くと、部屋が広くなったような錯覚を起こす。",
+          "es": "Al poner un espejo, da la falsa impresión de que la habitación es más grande."
+        },
+        {
+          "jp": "忙しいことと成果が出ていることを、私たちはしばしば錯覚する。",
+          "es": "A menudo confundimos estar ocupados con obtener resultados."
+        }
+      ],
+      "note": "Colocaciones: 錯覚に陥る (caer en), 錯覚を起こす (provocar o sufrir), 〜かのような錯覚 (la ilusión de que ~). En un ensayo suele señalar lo que el autor critica."
+    },
+    {
+      "id": "d036-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "盲点",
+      "reading": "もうてん",
+      "meaning": "punto ciego, lo que nadie había visto",
+      "example": "安全対策の盲点を突いた事故だった。",
+      "exampleEs": "Fue un accidente que puso al descubierto un punto ciego de las medidas de seguridad.",
+      "examples": [
+        {
+          "jp": "詳しい人ほど、初心者がどこでつまずくかが盲点になる。",
+          "es": "Cuanto más sabe alguien, más se le escapa dónde tropieza un principiante."
+        },
+        {
+          "jp": "予備の部品の在庫が、誰も確認していない盲点だった。",
+          "es": "Las existencias de piezas de repuesto eran un punto ciego que nadie comprobaba."
+        }
+      ],
+      "note": "Colocaciones: 盲点を突く (atacar o revelar un punto ciego), 盲点になる (pasar desapercibido). Lectura もう, como en 盲目 (もうもく, ciego)."
+    },
+    {
+      "id": "d036-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "とらわれる",
+      "reading": "とらわれる",
+      "meaning": "quedar atrapado en (una idea, las apariencias)",
+      "example": "目先の数字にとらわれると、長期的な視点を失う。",
+      "exampleEs": "Si uno se obsesiona con las cifras inmediatas, pierde la perspectiva a largo plazo.",
+      "examples": [
+        {
+          "jp": "前例にとらわれず、自由に意見を出してほしい。",
+          "es": "Quiero que opinéis con libertad, sin ataros a los precedentes."
+        },
+        {
+          "jp": "人は過去の成功にとらわれるあまり、変化を見落とす。",
+          "es": "La gente está tan atada a sus éxitos pasados que no ve los cambios."
+        }
+      ],
+      "note": "Kanji: 囚われる／捉われる. Siempre 〜にとらわれる. La forma 〜にとらわれず (sin atarse a ~) es muy de ensayo. No confundir con 捉える (とらえる, captar)."
+    },
+    {
+      "id": "d036-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "見抜く",
+      "reading": "みぬく",
+      "meaning": "calar, descubrir lo que se oculta",
+      "example": "彼は数字の並びを見ただけで、報告書の矛盾を見抜いた。",
+      "exampleEs": "Con solo ver la serie de cifras, descubrió la contradicción del informe.",
+      "examples": [
+        {
+          "jp": "広告の裏にある意図を見抜く力が、今の消費者には求められる。",
+          "es": "Al consumidor de hoy se le pide capacidad para descubrir la intención que hay tras la publicidad."
+        },
+        {
+          "jp": "作り笑いは、子どもにはすぐ見抜かれてしまう。",
+          "es": "Los niños calan enseguida una sonrisa forzada."
+        }
+      ],
+      "note": "Se 見抜く algo escondido: 嘘 (mentira), 本質 (esencia), 意図 (intención). 見極める es juzgar tras observar bien; 見破る es descubrir un engaño."
+    },
+    {
+      "id": "d036-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "察する",
+      "reading": "さっする",
+      "meaning": "percibir, hacerse cargo de (sin que lo digan)",
+      "example": "言葉にされない不満を察するのも、管理職の仕事である。",
+      "exampleEs": "Percibir el descontento que no se expresa también es tarea de los mandos.",
+      "examples": [
+        {
+          "jp": "ご家族のご心痛、お察し申し上げます。",
+          "es": "Me hago cargo del dolor de su familia."
+        },
+        {
+          "jp": "彼女の表情から察するに、交渉はうまくいかなかったようだ。",
+          "es": "A juzgar por su cara, parece que la negociación no fue bien."
+        }
+      ],
+      "note": "Colocaciones: 事情を察する (hacerse cargo de la situación), 〜から察するに (a juzgar por ~), 察するに余りある (ser fácil imaginar lo terrible que es). Keigo: お察しします."
+    },
+    {
+      "id": "d036-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "洞察",
+      "reading": "どうさつ",
+      "meaning": "perspicacia, comprensión profunda",
+      "example": "この小説は、人間の弱さに対する深い洞察に満ちている。",
+      "exampleEs": "Esta novela está llena de una comprensión profunda de la debilidad humana.",
+      "examples": [
+        {
+          "jp": "データをいくら集めても、洞察がなければ意味を持たない。",
+          "es": "Por muchos datos que se reúnan, sin perspicacia no significan nada."
+        },
+        {
+          "jp": "優れた経営者には、時代の流れを洞察する力がある。",
+          "es": "Un gran directivo tiene la capacidad de comprender a fondo el rumbo de su época."
+        }
+      ],
+      "note": "Colocaciones: 鋭い洞察 (aguda), 深い洞察 (profunda), 洞察力 (perspicacia). Lectura: どう＋さつ; 洞 también está en 洞窟 (どうくつ, cueva)."
+    },
+    {
+      "id": "d036-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "把握",
+      "reading": "はあく",
+      "meaning": "comprensión, tener controlado (datos, situación)",
+      "example": "被害の全容を把握するには、なお時間がかかる見通しだ。",
+      "exampleEs": "Se prevé que aún llevará tiempo conocer el alcance total de los daños.",
+      "examples": [
+        {
+          "jp": "在庫の状況を正確に把握しておいてください。",
+          "es": "Tenga controlado con exactitud el estado de las existencias."
+        },
+        {
+          "jp": "要点を把握しないまま議論を始めても、話はかみ合わない。",
+          "es": "Si se empieza a debatir sin haber captado lo esencial, no hay entendimiento posible."
+        }
+      ],
+      "note": "Colocaciones: 状況を把握する (conocer la situación), 全体像を把握する (tener la visión de conjunto). Lectura はあく: 把 (は) + 握 (あく). Es objetiva: datos y hechos, no sentimientos."
+    },
+    {
+      "id": "d036-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "俯瞰",
+      "reading": "ふかん",
+      "meaning": "visión desde arriba, visión de conjunto",
+      "example": "目の前の作業に追われていると、全体を俯瞰する余裕がなくなる。",
+      "exampleEs": "Cuando uno va agobiado con la tarea que tiene delante, no le queda margen para ver el conjunto.",
+      "examples": [
+        {
+          "jp": "歴史を俯瞰すれば、今の危機も初めてのものではないと分かる。",
+          "es": "Si se mira la historia en perspectiva, se ve que la crisis actual tampoco es la primera."
+        },
+        {
+          "jp": "一歩離れて、自分の働き方を俯瞰的に見直してみた。",
+          "es": "Tomé distancia y revisé mi forma de trabajar con una visión de conjunto."
+        }
+      ],
+      "note": "Colocaciones: 全体を俯瞰する (ver el conjunto), 俯瞰的な視点 (punto de vista global). Imagen: un pájaro mirando desde lo alto. Contrario: 目先にとらわれる (obsesionarse con lo inmediato)."
+    },
+    {
+      "id": "d036-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "普遍的",
+      "reading": "ふへんてき",
+      "meaning": "universal (vale en toda época y lugar)",
+      "example": "この物語が読み継がれるのは、普遍的な悩みを描いているからだ。",
+      "exampleEs": "Esta historia se sigue leyendo porque retrata una preocupación universal.",
+      "examples": [
+        {
+          "jp": "人権は普遍的な価値だとされるが、その解釈は国によって異なる。",
+          "es": "Se considera que los derechos humanos son un valor universal, pero su interpretación varía según el país."
+        },
+        {
+          "jp": "流行は変わっても、使いやすさを求める気持ちは普遍的だ。",
+          "es": "Aunque cambien las modas, el deseo de que algo sea fácil de usar es universal."
+        }
+      ],
+      "note": "Colocaciones: 普遍的な価値／真理 (valor, verdad universal), 普遍性 (universalidad). No es 普通 (corriente). Homófono: 不変 (ふへん, que no cambia)."
+    },
+    {
+      "id": "d036-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "相対的",
+      "reading": "そうたいてき",
+      "meaning": "relativo (en comparación con otra cosa)",
+      "example": "豊かさの感じ方は、周囲との比較で決まる相対的なものである。",
+      "exampleEs": "La sensación de riqueza es relativa: depende de la comparación con quienes nos rodean.",
+      "examples": [
+        {
+          "jp": "円安により、日本の宿泊費は海外から見て相対的に安くなった。",
+          "es": "Con el yen débil, alojarse en Japón resulta relativamente barato visto desde el extranjero."
+        },
+        {
+          "jp": "自国の文化を相対的に見るには、外から眺める経験が役に立つ。",
+          "es": "Para ver la propia cultura en términos relativos, ayuda la experiencia de mirarla desde fuera."
+        }
+      ],
+      "note": "Contrario: 絶対的 (ぜったいてき, absoluto). Verbo de ensayo: 相対化する (relativizar). En las opciones, cambiar 相対的 por 絶対的 es la trampa (c)."
+    },
+    {
+      "id": "d036-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "自明",
+      "reading": "じめい",
+      "meaning": "evidente por sí mismo",
+      "example": "多数の意見が正しいとは限らないことは、自明であろう。",
+      "exampleEs": "Es evidente que la opinión de la mayoría no siempre es la correcta.",
+      "examples": [
+        {
+          "jp": "私たちが自明だと思っている常識も、国が変われば通用しない。",
+          "es": "Hasta el sentido común que damos por evidente deja de valer en otro país."
+        },
+        {
+          "jp": "準備が足りなければ失敗するのは、自明の理だ。",
+          "es": "Que sin preparación suficiente se fracasa es una verdad evidente."
+        }
+      ],
+      "note": "Colocaciones: 自明の理 (じめいのり, verdad evidente), 自明視する (dar por sentado). Ojo: 〜は自明だ puede ser del autor, pero 自明だと思われている suele ser la idea que va a cuestionar."
+    },
+    {
+      "id": "d036-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "端的",
+      "reading": "たんてき",
+      "meaning": "directo y claro, en pocas palabras",
+      "example": "端的に言えば、この計画には人手が足りない。",
+      "exampleEs": "Dicho en pocas palabras, a este plan le falta personal.",
+      "examples": [
+        {
+          "jp": "この一文に、筆者の考えが端的に表れている。",
+          "es": "En esta sola frase se refleja con claridad la idea del autor."
+        },
+        {
+          "jp": "報告は、結論から端的に述べてください。",
+          "es": "En los informes, exponga las cosas de forma directa, empezando por la conclusión."
+        }
+      ],
+      "note": "Colocaciones: 端的に言えば (dicho en pocas palabras), 端的に表れる (reflejarse con claridad). En 読解, 端的に言えば anuncia la tesis, como 要するに. Lectura たん, no はし."
+    },
+    {
+      "id": "d036-v15",
+      "type": "vocab",
+      "order": 15,
+      "front": "如実に",
+      "reading": "にょじつに",
+      "meaning": "fielmente, tal cual es (mostrar)",
+      "example": "離職率の高さが、職場の実態を如実に示している。",
+      "exampleEs": "La alta tasa de abandono muestra tal cual la realidad del lugar de trabajo.",
+      "examples": [
+        {
+          "jp": "使い込まれた辞書は、彼の努力を如実に物語っていた。",
+          "es": "Aquel diccionario tan gastado hablaba por sí solo de su esfuerzo."
+        },
+        {
+          "jp": "戦時中の日記は、庶民の不安を如実に伝えている。",
+          "es": "Los diarios de la guerra transmiten fielmente la inquietud de la gente corriente."
+        }
+      ],
+      "note": "Casi siempre con 示す (mostrar), 物語る (contar), 表す (expresar), 伝える (transmitir). Lectura にょ, corta, y no じょ. Registro escrito."
+    },
+    {
+      "id": "d036-v16",
+      "type": "vocab",
+      "order": 16,
+      "front": "裏腹",
+      "reading": "うらはら",
+      "meaning": "al contrario de, en contradicción con",
+      "example": "期待とは裏腹に、新制度の利用者は伸びなかった。",
+      "exampleEs": "Contrariamente a lo esperado, los usuarios del nuevo sistema no aumentaron.",
+      "examples": [
+        {
+          "jp": "彼は言葉とは裏腹に、寂しそうな顔をしていた。",
+          "es": "En contradicción con sus palabras, tenía cara de tristeza."
+        },
+        {
+          "jp": "便利になった暮らしとは裏腹に、時間に追われる人は増えている。",
+          "es": "Pese a que la vida es más cómoda, cada vez hay más gente agobiada por el tiempo."
+        }
+      ],
+      "note": "Patrón: N＋とは裏腹に. Con 期待 (expectativa), 言葉 (palabras), 本心 (lo que uno siente de verdad). En 読解 marca contraste: lo importante viene después."
+    },
+    {
+      "id": "d036-v17",
+      "type": "vocab",
+      "order": 17,
+      "front": "首を縦に振る",
+      "reading": "くびをたてにふる",
+      "meaning": "acceder, decir que sí",
+      "example": "何度頼んでも、店主は首を縦に振らなかった。",
+      "exampleEs": "Por más que se lo pedí, el dueño no accedió.",
+      "examples": [
+        {
+          "jp": "条件を見直した結果、取引先はようやく首を縦に振った。",
+          "es": "Tras revisar las condiciones, el proveedor por fin aceptó."
+        },
+        {
+          "jp": "部長が首を縦に振らない限り、この予算は通らない。",
+          "es": "Mientras el jefe de departamento no dé el sí, este presupuesto no saldrá adelante."
+        }
+      ],
+      "note": "Muy usado en negativo: 首を縦に振らない (negarse). Contrario: 首を横に振る (くびをよこにふる, decir que no)."
+    },
+    {
+      "id": "d036-v18",
+      "type": "vocab",
+      "order": 18,
+      "front": "浮かない顔",
+      "reading": "うかないかお",
+      "meaning": "cara de preocupación, gesto apagado",
+      "example": "契約が取れたというのに、彼は浮かない顔をしている。",
+      "exampleEs": "Aunque ha conseguido el contrato, tiene cara de preocupación.",
+      "examples": [
+        {
+          "jp": "浮かない顔の理由を尋ねると、息子の進路のことだという。",
+          "es": "Al preguntarle por qué estaba tan apagado, me dijo que era por el futuro académico de su hijo."
+        },
+        {
+          "jp": "会議から戻った課長の浮かない顔を見て、結果を察した。",
+          "es": "Al ver el gesto apagado del jefe de sección al volver de la reunión, adiviné el resultado."
+        }
+      ],
+      "note": "浮かない顔をする (poner cara larga). Solo existe en negativo. En un texto suele ir subrayado para preguntar なぜか: busca la causa detrás."
+    },
+    {
+      "id": "d036-v19",
+      "type": "vocab",
+      "order": 19,
+      "front": "論外",
+      "reading": "ろんがい",
+      "meaning": "inadmisible, fuera de toda discusión",
+      "example": "客の個人情報を持ち出すなど、論外だ。",
+      "exampleEs": "Llevarse datos personales de los clientes es inadmisible.",
+      "examples": [
+        {
+          "jp": "安全を犠牲にした値下げは論外である。",
+          "es": "Bajar precios a costa de la seguridad es inadmisible."
+        },
+        {
+          "jp": "遅刻は論外だが、早く来すぎるのも相手の迷惑になる。",
+          "es": "Llegar tarde es inadmisible, pero llegar demasiado pronto también molesta al otro."
+        }
+      ],
+      "note": "〜は論外だ／〜など論外だ. En ensayo, «Xは論外だが／である。とはいえ〜» aparta el caso extremo: la tesis viene después. Más suave que 言語道断 (ごんごどうだん, escandaloso)."
+    },
+    {
+      "id": "d036-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "〜と思われがちだ（が）",
+      "reading": "とおもわれがちだ",
+      "meaning": "se tiende a creer que ~ (pero…)",
+      "example": "敬語は距離を置くための言葉だと思われがちだが、実は相手を大切にする手段でもある。",
+      "exampleEs": "Se tiende a creer que el keigo sirve para marcar distancia, pero en realidad también es un modo de cuidar al otro.",
+      "examples": [
+        {
+          "jp": "天才は努力をしないと考えられがちだ。しかし、記録を見ればそうではないことが分かる。",
+          "es": "Se suele pensar que los genios no se esfuerzan. Sin embargo, los registros muestran que no es así."
+        },
+        {
+          "jp": "購買部は値切るのが仕事だと思われがちですが、品質を守る役割も担っています。",
+          "es": "Se suele creer que el trabajo de Compras es regatear, pero también se encarga de proteger la calidad."
+        }
+      ],
+      "note": "接続: 普通形＋と＋思われ／考えられ／見られ＋がちだ. 〜がち = tendencia, casi siempre poco deseable. Marca la idea AJENA y simple: la tesis viene tras が／しかし／実は. Opción que la repite = trampa (e)."
+    },
+    {
+      "id": "d036-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "¿Cómo compruebas a qué se refiere それ (こそあ)?",
+      "meaning": "Mira primero el VERBO o la frase que va con それ y pregúntate qué puede hacer eso o recibirlo. Luego sustituye y lee la frase entera. El candidato más cercano no siempre es el bueno.",
+      "note": "Si la opción solo describe la situación en la que ocurre, y no la cosa misma, es trampa (b)."
+    },
+    {
+      "id": "d036-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "En una pregunta なぜか, ¿qué haces con la razón que va detrás de 確かに?",
+      "meaning": "La tachas si después viene しかし. Busca la frase que presenta el motivo de verdad: 別のことだ, 〜からではない, 〜という／〜のだ.",
+      "note": "Muchas veces el texto la descarta de forma expresa: «費用はこちらで引き受けると伝えてあった»."
+    },
+    {
+      "id": "d036-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "¿先入観, 固定観念 o 偏見?",
+      "meaning": "先入観: antes de conocer algo concreto. 固定観念: idea rígida instalada desde hace tiempo. 偏見: juicio injusto y negativo sobre personas o grupos.",
+      "note": "Los tres van con にとらわれる o を捨てる; solo 錯覚 va con に陥る."
+    }
+  ]
+}
