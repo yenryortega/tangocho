@@ -1,0 +1,450 @@
+{
+  "day": 37,
+  "title": "Reading I: how an argument is built (premise, proof, conclusion)",
+  "cards": [
+    {
+      "id": "d037-v01",
+      "type": "vocab",
+      "order": 1,
+      "front": "筋道",
+      "reading": "すじみち",
+      "meaning": "hilo lógico, orden razonado",
+      "example": "筋道を立てて説明すれば、反対していた人も耳を傾けてくれる。",
+      "exampleEs": "Si lo explicas con orden lógico, hasta quienes se oponían te escuchan.",
+      "examples": [
+        {
+          "jp": "報告書は、結論に至る筋道が見えにくい。",
+          "es": "En el informe cuesta ver el razonamiento que lleva a la conclusión."
+        },
+        {
+          "jp": "人生は、初めから筋道が決まっているわけではない。",
+          "es": "La vida no tiene el camino trazado desde el principio."
+        }
+      ],
+      "note": "筋道を立てる (ordenar el razonamiento), 筋道の通った話 (relato coherente). Lectura kun+kun: すじみち."
+    },
+    {
+      "id": "d037-v02",
+      "type": "vocab",
+      "order": 2,
+      "front": "筋が通る",
+      "reading": "すじがとおる",
+      "meaning": "ser coherente, tener lógica",
+      "example": "彼の主張は筋が通っているが、現場の実感とは合わない。",
+      "exampleEs": "Su argumento es coherente, pero no encaja con lo que se vive sobre el terreno.",
+      "examples": [
+        {
+          "jp": "自分だけ例外にしてくれというのは、筋が通らない。",
+          "es": "Pedir que solo a ti te hagan una excepción no tiene lógica."
+        },
+        {
+          "jp": "筋の通った説明ほど、疑わずに受け入れてしまいやすい。",
+          "es": "Cuanto más coherente es una explicación, más fácil es aceptarla sin dudar."
+        }
+      ],
+      "note": "Delante de nombre: 筋の通った＋N. Negativo: 筋が通らない (no tiene sentido, no es justo). «Coherente» no quiere decir «verdadero»: muchos ensayos juegan con esa diferencia."
+    },
+    {
+      "id": "d037-v03",
+      "type": "vocab",
+      "order": 3,
+      "front": "後ろめたい",
+      "reading": "うしろめたい",
+      "meaning": "sentir mala conciencia, remordimiento",
+      "example": "同僚が残業している中で先に帰るのは、どこか後ろめたい。",
+      "exampleEs": "Irse antes mientras los compañeros hacen horas extra da cierto cargo de conciencia.",
+      "examples": [
+        {
+          "jp": "後ろめたいことがなければ、堂々と説明できるはずだ。",
+          "es": "Si no tiene nada que ocultar, debería poder explicarlo con la cabeza alta."
+        },
+        {
+          "jp": "真実を伏せていることに、彼女は後ろめたさを覚えていた。",
+          "es": "Le remordía la conciencia por callarse la verdad."
+        }
+      ],
+      "note": "Nombre: 後ろめたさ; 後ろめたさを覚える・感じる. ≠ 恥ずかしい (vergüenza ante los demás): 後ろめたい es saber que uno no ha sido del todo honesto."
+    },
+    {
+      "id": "d037-v04",
+      "type": "vocab",
+      "order": 4,
+      "front": "謙遜",
+      "reading": "けんそん",
+      "meaning": "modestia, quitarse importancia",
+      "example": "「まだまだです」という返事は、単なる謙遜ではなかった。",
+      "exampleEs": "Su respuesta, «aún me queda mucho», no era simple modestia.",
+      "examples": [
+        {
+          "jp": "褒められると、つい謙遜してしまう。",
+          "es": "Cuando me elogian, sin querer me quito mérito."
+        },
+        {
+          "jp": "過度の謙遜は、かえって相手を困らせることがある。",
+          "es": "El exceso de modestia a veces incomoda al otro."
+        }
+      ],
+      "note": "謙遜する = quitarse mérito al hablar. ≠ 謙虚 (けんきょ, actitud humilde, adjetivo な). 遜 se lee そん, como en 遜色."
+    },
+    {
+      "id": "d037-v05",
+      "type": "vocab",
+      "order": 5,
+      "front": "転機",
+      "reading": "てんき",
+      "meaning": "punto de inflexión",
+      "example": "留学が、彼女の人生の大きな転機となった。",
+      "exampleEs": "Estudiar fuera fue un gran punto de inflexión en su vida.",
+      "examples": [
+        {
+          "jp": "不況は、同社にとって事業を見直す転機でもあった。",
+          "es": "La crisis fue también para la empresa un momento decisivo para replantearse el negocio."
+        },
+        {
+          "jp": "今思えば、あの失敗こそが転機だった。",
+          "es": "Ahora que lo pienso, aquel fracaso fue el punto de inflexión."
+        }
+      ],
+      "note": "転機を迎える (llegar a), 転機となる (convertirse en). Homófono: 天気. ≠ 契機 (Clase 29): 契機 es lo que da pie a algo; 転機 es el momento en que cambia el rumbo."
+    },
+    {
+      "id": "d037-v06",
+      "type": "vocab",
+      "order": 6,
+      "front": "偶然",
+      "reading": "ぐうぜん",
+      "meaning": "casualidad; por casualidad",
+      "example": "多くの発見は、偶然の出来事から生まれている。",
+      "exampleEs": "Muchos descubrimientos nacen de sucesos casuales.",
+      "examples": [
+        {
+          "jp": "駅で偶然、昔の同僚に会った。",
+          "es": "Me encontré por casualidad en la estación con un antiguo compañero."
+        },
+        {
+          "jp": "二つの事故が同じ日に起きたのは、偶然とは思えない。",
+          "es": "No parece casualidad que los dos accidentes ocurrieran el mismo día."
+        }
+      ],
+      "note": "Contrario: 必然 (ひつぜん, necesidad). 偶然の一致 = coincidencia. No confundir 偶 (ぐう) con 隅 (すみ, rincón) ni 遇 (待遇)."
+    },
+    {
+      "id": "d037-v07",
+      "type": "vocab",
+      "order": 7,
+      "front": "恵まれる",
+      "reading": "めぐまれる",
+      "meaning": "tener la suerte de contar con",
+      "example": "彼は、よい指導者に恵まれて才能を伸ばした。",
+      "exampleEs": "Tuvo la suerte de contar con un buen maestro y desarrolló su talento.",
+      "examples": [
+        {
+          "jp": "天候に恵まれ、連休中の客足は順調に伸びた。",
+          "es": "El tiempo acompañó y la afluencia creció bien durante el puente."
+        },
+        {
+          "jp": "恵まれた環境にいる人ほど、それに気づきにくい。",
+          "es": "Cuanto más privilegiado es tu entorno, más cuesta darse cuenta."
+        }
+      ],
+      "note": "Siempre N＋に恵まれる: 才能・機会・天候・自然. 恵まれた環境 = entorno privilegiado. Mismo kanji que 恩恵 (おんけい, Clase 1)."
+    },
+    {
+      "id": "d037-v08",
+      "type": "vocab",
+      "order": 8,
+      "front": "耳にする",
+      "reading": "みみにする",
+      "meaning": "oír, llegar a los oídos",
+      "example": "最近、「働きがい」という言葉をよく耳にする。",
+      "exampleEs": "Últimamente se oye mucho la palabra «hatarakigai» (sentido del trabajo).",
+      "examples": [
+        {
+          "jp": "うまくいかなかった人の話を耳にする機会は少ない。",
+          "es": "Hay pocas ocasiones de oír hablar de quienes no lo lograron."
+        },
+        {
+          "jp": "妙な噂を耳にしたので、念のため確認した。",
+          "es": "Me llegó un rumor extraño, así que lo comprobé por si acaso."
+        }
+      ],
+      "note": "Oír sin buscarlo. ≠ 耳を傾ける (escuchar con atención). Pareja: 目にする (ver, encontrarse con). En ensayo, 〜とよく耳にする introduce una idea AJENA: trampa (e)."
+    },
+    {
+      "id": "d037-v09",
+      "type": "vocab",
+      "order": 9,
+      "front": "こぼれ落ちる",
+      "reading": "こぼれおちる",
+      "meaning": "quedar fuera, escaparse; caer",
+      "example": "数字にまとめると、一人一人の事情がこぼれ落ちてしまう。",
+      "exampleEs": "Al resumirlo en cifras, se pierden las circunstancias de cada persona.",
+      "examples": [
+        {
+          "jp": "現在の制度からこぼれ落ちる人を、どう支えるかが問われている。",
+          "es": "La cuestión es cómo apoyar a quienes quedan fuera del sistema actual."
+        },
+        {
+          "jp": "涙が一粒、頬にこぼれ落ちた。",
+          "es": "Una lágrima le cayó por la mejilla."
+        }
+      ],
+      "note": "Patrón: AからBがこぼれ落ちる. En ensayo es metáfora: lo que un resumen, una cifra o un sistema no recoge. Muy buen indicio de la crítica del autor."
+    },
+    {
+      "id": "d037-v10",
+      "type": "vocab",
+      "order": 10,
+      "front": "疑ってかかる",
+      "reading": "うたがってかかる",
+      "meaning": "partir de la desconfianza",
+      "example": "うますぎる話は、まず疑ってかかったほうがよい。",
+      "exampleEs": "De lo que suena demasiado bien, mejor desconfiar de entrada.",
+      "examples": [
+        {
+          "jp": "何でも疑ってかかる人とは、信頼関係を築きにくい。",
+          "es": "Con quien desconfía de todo por sistema es difícil crear confianza."
+        },
+        {
+          "jp": "研究者には、常識を疑ってかかる姿勢も必要だ。",
+          "es": "Un investigador también necesita poner en duda de entrada lo que se da por sabido."
+        }
+      ],
+      "note": "V て＋かかる = actuar desde el principio con esa actitud: 決めてかかる (dar por hecho), なめてかかる (menospreciar)."
+    },
+    {
+      "id": "d037-v11",
+      "type": "vocab",
+      "order": 11,
+      "front": "及ぼす",
+      "reading": "およぼす",
+      "meaning": "ejercer, extender (un efecto)",
+      "example": "睡眠不足は、判断力に悪影響を及ぼす。",
+      "exampleEs": "Dormir poco afecta negativamente a la capacidad de juicio.",
+      "examples": [
+        {
+          "jp": "円安は、仕入れ価格にも大きな影響を及ぼしている。",
+          "es": "El yen débil también repercute mucho en los precios de compra."
+        },
+        {
+          "jp": "書かれていないことにまで想像を及ぼす必要がある。",
+          "es": "Hay que llevar la imaginación hasta lo que no está escrito."
+        }
+      ],
+      "note": "影響・被害・効果を〜に及ぼす. Intransitivo: 及ぶ (被害が広範囲に及ぶ). Lectura: およぼす."
+    },
+    {
+      "id": "d037-v12",
+      "type": "vocab",
+      "order": 12,
+      "front": "胸を張る",
+      "reading": "むねをはる",
+      "meaning": "estar orgulloso, ir con la cabeza alta",
+      "example": "結果はどうあれ、全力を尽くしたと胸を張って言える。",
+      "exampleEs": "Sea cual sea el resultado, puedo decir con orgullo que lo di todo.",
+      "examples": [
+        {
+          "jp": "誰に対しても胸を張れる仕事をしたい。",
+          "es": "Quiero hacer un trabajo del que pueda estar orgulloso ante cualquiera."
+        },
+        {
+          "jp": "担当者は、品質では負けないと胸を張った。",
+          "es": "El encargado afirmó con orgullo que en calidad nadie les gana."
+        }
+      ],
+      "note": "胸を張って言う・答える. Contrario por actitud: 後ろめたい. En un ensayo, «〜と胸を張る人がいる» suele presentar la postura que el autor va a cuestionar."
+    },
+    {
+      "id": "d037-v13",
+      "type": "vocab",
+      "order": 13,
+      "front": "証し",
+      "reading": "あかし",
+      "meaning": "prueba, señal (de algo invisible)",
+      "example": "手の傷は、長年働いてきた証しだ。",
+      "exampleEs": "Las marcas de sus manos son la prueba de muchos años de trabajo.",
+      "examples": [
+        {
+          "jp": "迷うのは、真剣に考えている証しでもある。",
+          "es": "Dudar es también señal de que uno se lo toma en serio."
+        },
+        {
+          "jp": "この町で生きた証しを、何か残したい。",
+          "es": "Quiero dejar algo que pruebe que viví en este pueblo."
+        }
+      ],
+      "note": "〜の証し／V た・ている証し. Lectura あかし, no しょうし. ≠ 証拠 (しょうこ, prueba objetiva, de juicio) y 証明 (しょうめい, demostración): 証し es señal de algo interior."
+    },
+    {
+      "id": "d037-v14",
+      "type": "vocab",
+      "order": 14,
+      "front": "寄せる",
+      "reading": "よせる",
+      "meaning": "depositar (esperanza, interés); acercar",
+      "example": "住民は、新しい診療所に大きな期待を寄せている。",
+      "exampleEs": "Los vecinos tienen puestas grandes esperanzas en la nueva clínica.",
+      "examples": [
+        {
+          "jp": "震災の後、全国から多くの支援が寄せられた。",
+          "es": "Tras el terremoto llegó ayuda de todo el país."
+        },
+        {
+          "jp": "本件に関心を寄せる社員は少なくない。",
+          "es": "No son pocos los empleados que se interesan por este asunto."
+        }
+      ],
+      "note": "期待・関心・信頼・同情を〜に寄せる. Pasivo de prensa: 意見・苦情が寄せられる (llegan opiniones, quejas)."
+    },
+    {
+      "id": "d037-g01",
+      "type": "grammar",
+      "order": 20,
+      "front": "そもそも",
+      "reading": "そもそも",
+      "meaning": "para empezar, de entrada (cuestiona la base)",
+      "example": "会議を短くする方法が議論されている。そもそも、その会議は必要なのだろうか。",
+      "exampleEs": "Se debate cómo acortar las reuniones. Pero, para empezar, ¿hacen falta esas reuniones?",
+      "examples": [
+        {
+          "jp": "そもそも、完璧な制度など存在しない。",
+          "es": "De entrada, no existe ningún sistema perfecto."
+        },
+        {
+          "jp": "納期が遅れた原因は、そもそも発注の時期に無理があったことだ。",
+          "es": "La causa del retraso es que, de entrada, el momento del pedido no era realista."
+        }
+      ],
+      "note": "Al inicio de frase o ante el predicado. El autor deja el detalle y va a la PREMISA. Lo que sigue es opinión suya, a menudo con だろうか retórico. También nombre: そもそもの原因 (la causa de origen)."
+    },
+    {
+      "id": "d037-g02",
+      "type": "grammar",
+      "order": 21,
+      "front": "現に",
+      "reading": "げんに",
+      "meaning": "de hecho, prueba de ello es que ~",
+      "example": "在宅勤務で生産性が下がるとは限らない。現に、業績を伸ばした企業もある。",
+      "exampleEs": "El teletrabajo no baja necesariamente la productividad. De hecho, hay empresas que han mejorado sus resultados.",
+      "examples": [
+        {
+          "jp": "小さな工夫で無駄は減らせる。現に、当部署では紙の使用量が半分になった。",
+          "es": "Con pequeñas mejoras se reduce el desperdicio. Prueba de ello es que en nuestro departamento el uso de papel ha bajado a la mitad."
+        },
+        {
+          "jp": "現にこの目で見たのだから、間違いない。",
+          "es": "Lo vi con mis propios ojos, así que no hay duda."
+        }
+      ],
+      "note": "Introduce un HECHO real que prueba la afirmación anterior. En 読解, la idea está ANTES de 現に; lo de detrás es prueba, y una opción que solo repite la prueba es trampa (b). ≠ 実に (muy, realmente)."
+    },
+    {
+      "id": "d037-g03",
+      "type": "grammar",
+      "order": 22,
+      "front": "だとすれば",
+      "reading": "だとすれば",
+      "meaning": "si es así, entonces ~",
+      "example": "人は見たいものしか見ないという。だとすれば、反対意見にこそ耳を傾けるべきではないか。",
+      "exampleEs": "Dicen que solo vemos lo que queremos ver. Si es así, ¿no deberíamos escuchar justamente las opiniones contrarias?",
+      "examples": [
+        {
+          "jp": "仕入れ値は今後も上がるだろう。だとすれば、今のうちに契約を見直したほうがよい。",
+          "es": "Los precios de compra seguirán subiendo. Si es así, conviene revisar ya los contratos."
+        },
+        {
+          "jp": "記憶は変わるものだ。だとすれば、記録の役割は大きい。",
+          "es": "La memoria cambia. Si es así, el papel de los registros es grande."
+        }
+      ],
+      "note": "Escrito: (だ)とすれば／だとしたら／とすると. Acepta lo anterior como base y saca la CONSECUENCIA: lo que sigue es deducción del autor, muy cerca de la tesis."
+    },
+    {
+      "id": "d037-g04",
+      "type": "grammar",
+      "order": 23,
+      "front": "だからこそ",
+      "reading": "だからこそ",
+      "meaning": "precisamente por eso",
+      "example": "人の記憶は当てにならない。だからこそ、記録を残す意味がある。",
+      "exampleEs": "La memoria humana no es de fiar. Precisamente por eso tiene sentido dejar constancia.",
+      "examples": [
+        {
+          "jp": "忙しい時期だからこそ、確認を怠ってはならない。",
+          "es": "Precisamente porque es época de mucho trabajo, no hay que descuidar las comprobaciones."
+        },
+        {
+          "jp": "彼は苦労を知っている。だからこそ、その言葉には重みがある。",
+          "es": "Sabe lo que es pasarlo mal. Precisamente por eso sus palabras tienen peso."
+        }
+      ],
+      "note": "Inicio de frase, o 普通形＋からこそ (N・な形＋だからこそ). Señala ESTA razón y no otra; lo que sigue es lo que el autor defiende. ≠ 〜ばこそ (Clase 7): más formal, y no se usa para razones negativas."
+    },
+    {
+      "id": "d037-g05",
+      "type": "grammar",
+      "order": 24,
+      "front": "裏を返せば",
+      "reading": "うらをかえせば",
+      "meaning": "visto por el otro lado, dicho al revés",
+      "example": "質問が出ないということは、裏を返せば、誰も関心を持っていないということかもしれない。",
+      "exampleEs": "Que no haya preguntas quizá signifique, visto por el otro lado, que a nadie le interesa.",
+      "examples": [
+        {
+          "jp": "慎重だというのは、裏を返せば、決断が遅いということでもある。",
+          "es": "Ser prudente es también, visto por el otro lado, ser lento en decidir."
+        },
+        {
+          "jp": "値上げは、裏を返せば、品質に対する自信の表れだ。",
+          "es": "La subida de precios es, vista por el otro lado, señal de confianza en la calidad."
+        }
+      ],
+      "note": "Aは、裏を返せば、B(ということ)だ. El MISMO hecho visto por la otra cara: no contradice A, revela lo que A esconde. B es la lectura del autor. ≠ 逆に言えば (casi igual, más neutro)."
+    },
+    {
+      "id": "d037-g06",
+      "type": "grammar",
+      "order": 25,
+      "front": "その実",
+      "reading": "そのじつ",
+      "meaning": "en realidad, en el fondo",
+      "example": "改革と言いながら、その実、名前を変えただけだった。",
+      "exampleEs": "Hablaban de reforma, pero en realidad solo habían cambiado el nombre.",
+      "examples": [
+        {
+          "jp": "彼は無関心を装っているが、その実、誰よりも心配している。",
+          "es": "Finge indiferencia, pero en el fondo está más preocupado que nadie."
+        },
+        {
+          "jp": "自由に選んでいるようで、その実、選ばされていることも多い。",
+          "es": "Parece que elegimos con libertad, pero en realidad muchas veces nos hacen elegir."
+        }
+      ],
+      "note": "Escrito. Aが／Aようで、その実B. A = apariencia; B = realidad, y es lo que piensa el autor. Lectura じつ (no み). Familia: 〜ようでいて（実は） (Clase 4)."
+    },
+    {
+      "id": "d037-t01",
+      "type": "tip",
+      "order": 50,
+      "front": "Después de 現に, ¿hay una idea o una prueba?",
+      "meaning": "Una prueba. La idea está en la frase ANTERIOR. Si una opción de tesis solo repite lo que va detrás de 現に, es trampa (b).",
+      "note": "Idea → 現に＋hecho. En preguntas «¿para qué pone este ejemplo?», responde con la frase de antes."
+    },
+    {
+      "id": "d037-t02",
+      "type": "tip",
+      "order": 51,
+      "front": "¿Qué tres expresiones anuncian que el autor está concluyendo?",
+      "meaning": "だとすれば (si es así…), だからこそ (precisamente por eso) y 裏を返せば (visto por el otro lado). Subraya lo que viene detrás.",
+      "note": "Comprueba que la opción no vaya más lejos que la frase: «no siempre» no es «nunca» (trampa a)."
+    },
+    {
+      "id": "d037-t03",
+      "type": "tip",
+      "order": 52,
+      "front": "Pregunta なぜか: el texto dice 〜のではない justo detrás del subrayado. ¿Qué hago?",
+      "meaning": "Tacha esa razón: el autor la niega. La verdadera viene a continuación y suele cerrar con 〜というのである o 〜のだ.",
+      "note": "謙遜しているのではない → cualquier opción con 謙遜 queda fuera."
+    }
+  ]
+}
