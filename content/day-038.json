@@ -1,0 +1,458 @@
+{
+ "day": 38,
+ "title": "Grammar II: にあって, んがため, くらいなら, そばから + text grammar",
+ "cards": [
+  {
+   "id": "d038-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "抱負",
+   "reading": "ほうふ",
+   "meaning": "propósito, aspiración (para el año, el cargo…)",
+   "example": "新年の抱負を語る人は多いが、年末に振り返る人は少ない。",
+   "exampleEs": "Muchos hablan de sus propósitos de Año Nuevo, pero pocos los repasan a fin de año.",
+   "examples": [
+    {
+     "jp": "就任会見で、新社長は今後の抱負を述べた。",
+     "es": "En la rueda de prensa de su nombramiento, el nuevo presidente expuso sus aspiraciones."
+    },
+    {
+     "jp": "面接では、入社後の抱負を具体的に話したほうがよい。",
+     "es": "En la entrevista conviene hablar de forma concreta de lo que uno aspira a hacer en la empresa."
+    }
+   ],
+   "note": "抱負を述べる／語る. Lectura ほうふ, no だきふ. Es una intención que se declara; 目標 es la meta concreta. Homófono: 豊富 (abundante)."
+  },
+  {
+   "id": "d038-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "年の瀬",
+   "reading": "としのせ",
+   "meaning": "fin de año, los últimos días de diciembre",
+   "example": "年の瀬を迎え、商店街は買い物客でにぎわっている。",
+   "exampleEs": "Llega el fin de año y la calle comercial está llena de compradores.",
+   "examples": [
+    {
+     "jp": "年の瀬の慌ただしさの中では、小さな確認ほど抜け落ちやすい。",
+     "es": "En el ajetreo de fin de año, las pequeñas comprobaciones son las que más se olvidan."
+    },
+    {
+     "jp": "年の瀬も押し迫り、取引先への挨拶回りも今日で終わりだ。",
+     "es": "Queda muy poco para acabar el año y hoy terminan también las visitas de cortesía a los clientes."
+    }
+   ],
+   "note": "Literario y de prensa: 年の瀬を迎える, 年の瀬も押し迫る. 瀬 = rápido de un río. Más neutro: 年末."
+  },
+  {
+   "id": "d038-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "落とし穴",
+   "reading": "おとしあな",
+   "meaning": "trampa, peligro oculto",
+   "example": "便利な仕組みにも、思わぬ落とし穴がある。",
+   "exampleEs": "Hasta los sistemas cómodos tienen peligros ocultos inesperados.",
+   "examples": [
+    {
+     "jp": "安さだけで仕入れ先を選ぶのは、落とし穴にはまるようなものだ。",
+     "es": "Elegir proveedor solo por el precio es como caer en una trampa."
+    },
+    {
+     "jp": "分かったつもりになることが、読解の最大の落とし穴である。",
+     "es": "Creer que uno lo ha entendido es la mayor trampa de la comprensión lectora."
+    }
+   ],
+   "note": "落とし穴がある, 落とし穴にはまる／陥る. En ensayo anuncia la objeción del autor: ventaja → しかし → 落とし穴. ≠ 盲点 (Clase 36): 盲点 es lo que no se ve; 落とし穴, lo que hace caer."
+  },
+  {
+   "id": "d038-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "読み飛ばす",
+   "reading": "よみとばす",
+   "meaning": "saltarse (al leer)",
+   "example": "契約書の細かい条件を読み飛ばして、後で困ったことになった。",
+   "exampleEs": "Me salté las condiciones en letra pequeña del contrato y luego tuve problemas.",
+   "examples": [
+    {
+     "jp": "時間がないときは、例の部分を読み飛ばしてもかまわない。",
+     "es": "Si no hay tiempo, se puede saltar la parte de los ejemplos."
+    },
+    {
+     "jp": "「確かに」の後を読み飛ばす人は、筆者の考えを取り違えやすい。",
+     "es": "Quien se salta lo que va tras 確かに confunde fácilmente la idea del autor."
+    }
+   ],
+   "note": "V-ます＋飛ばす = saltarse: 聞き飛ばす, 読み飛ばす. ≠ 流し読み (Clase 20): leer por encima, pero todo."
+  },
+  {
+   "id": "d038-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "縛る",
+   "reading": "しばる",
+   "meaning": "atar; coartar, limitar",
+   "example": "前例に縛られていては、新しい発想は生まれない。",
+   "exampleEs": "Si uno está atado a los precedentes, no nacen ideas nuevas.",
+   "examples": [
+    {
+     "jp": "古新聞をひもで縛って出す。",
+     "es": "Atar los periódicos viejos con cuerda y sacarlos a la basura."
+    },
+    {
+     "jp": "計画は、人を縛るためではなく、動きやすくするためにある。",
+     "es": "Los planes existen no para atar a la gente, sino para que pueda moverse mejor."
+    }
+   ],
+   "note": "En ensayo casi siempre pasivo: 規則／時間／常識に縛られる. Parecido a とらわれる (Clase 36), que es más mental."
+  },
+  {
+   "id": "d038-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "白紙",
+   "reading": "はくし",
+   "meaning": "hoja en blanco; punto cero",
+   "example": "答案を白紙のまま出すくらいなら、何か一つでも書いたほうがいい。",
+   "exampleEs": "Antes que entregar el examen en blanco, es mejor escribir aunque sea una cosa.",
+   "examples": [
+    {
+     "jp": "予算の見直しにより、建て替え計画は白紙に戻された。",
+     "es": "Con la revisión del presupuesto, el plan de reconstrucción volvió al punto de partida."
+    },
+    {
+     "jp": "白紙の状態で相手の話を聞くのは、意外に難しい。",
+     "es": "Escuchar al otro sin ideas previas es más difícil de lo que parece."
+    }
+   ],
+   "note": "白紙に戻す／白紙撤回: anular y empezar de cero (muy de prensa). Lectura はくし."
+  },
+  {
+   "id": "d038-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "一目で",
+   "reading": "ひとめで",
+   "meaning": "de un vistazo, a simple vista",
+   "example": "色分けしておけば、在庫の不足が一目で分かる。",
+   "exampleEs": "Si se separa por colores, la falta de existencias se ve de un vistazo.",
+   "examples": [
+    {
+     "jp": "一目で本物だと見抜いた。",
+     "es": "Supo de un vistazo que era auténtico."
+    },
+    {
+     "jp": "数値にすれば、達成できたかどうかが一目で分かる。",
+     "es": "Si se expresa en cifras, se ve de un vistazo si se ha logrado o no."
+    }
+   ],
+   "note": "Lectura ひとめ aquí. 一目置く (respetar a alguien) se lee いちもく; 一目瞭然, いちもくりょうぜん."
+  },
+  {
+   "id": "d038-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "達成",
+   "reading": "たっせい",
+   "meaning": "logro, consecución",
+   "example": "売上目標の達成だけを評価すると、現場に無理が生じる。",
+   "exampleEs": "Si solo se valora alcanzar el objetivo de ventas, se fuerza demasiado a la plantilla.",
+   "examples": [
+    {
+     "jp": "難しい課題をやり遂げたときの達成感は、何物にも代えがたい。",
+     "es": "La satisfacción de completar una tarea difícil no tiene precio."
+    },
+    {
+     "jp": "計画の達成率は、昨年度を大きく上回った。",
+     "es": "El grado de cumplimiento del plan superó con mucho el del año pasado."
+    }
+   ],
+   "note": "目標／ノルマを達成する, 達成感, 達成率. ≠ 実現 (hacer real un sueño o un plan) ≠ 到達 (llegar a un nivel o un lugar)."
+  },
+  {
+   "id": "d038-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "滞る",
+   "reading": "とどこおる",
+   "meaning": "atascarse, retrasarse, acumularse",
+   "example": "担当者が一人休んだだけで、業務が滞ってしまう。",
+   "exampleEs": "Con que falte una sola persona encargada, el trabajo se atasca.",
+   "examples": [
+    {
+     "jp": "大雪で物流が滞り、食材の納品が遅れている。",
+     "es": "Por la nevada, la distribución está atascada y la entrega de alimentos va con retraso."
+    },
+    {
+     "jp": "家賃の支払いが三か月も滞っている。",
+     "es": "El pago del alquiler lleva tres meses de retraso."
+    }
+   ],
+   "note": "Lectura frecuente en 漢字読み: とどこおる. Con 支払い, 業務, 物流, 手続き. Sustantivo: 滞り; 滞りなく = sin contratiempos (formal). Mismo kanji que 停滞 (Clase 22)."
+  },
+  {
+   "id": "d038-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "思いやる",
+   "reading": "おもいやる",
+   "meaning": "ponerse en el lugar de, tener consideración",
+   "example": "相手の事情を思いやる余裕がないほど、皆が忙しくしている。",
+   "exampleEs": "Todos están tan ocupados que no les queda margen para pensar en la situación del otro.",
+   "examples": [
+    {
+     "jp": "遠くに暮らす両親の健康を思いやる。",
+     "es": "Pensar con cariño en la salud de los padres, que viven lejos."
+    },
+    {
+     "jp": "規則を守らせるだけでなく、守れない人の状況を思いやることも必要だ。",
+     "es": "No basta con hacer cumplir las normas: también hay que ponerse en la situación de quien no puede cumplirlas."
+    }
+   ],
+   "note": "Con を: 相手を思いやる. Sustantivo: 思いやり. Ojo: 先が思いやられる = da miedo pensar en lo que vendrá (negativo)."
+  },
+  {
+   "id": "d038-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "省みる",
+   "reading": "かえりみる",
+   "meaning": "reflexionar sobre uno mismo",
+   "example": "他人を責める前に、自らの言動を省みるべきだ。",
+   "exampleEs": "Antes de culpar a los demás, hay que reflexionar sobre la propia conducta.",
+   "examples": [
+    {
+     "jp": "一日を省みる時間を持つと、同じ失敗が減る。",
+     "es": "Si se dedica un rato a reflexionar sobre el día, se repiten menos los errores."
+    },
+    {
+     "jp": "我が身を省みて、恥ずかしくなった。",
+     "es": "Al mirarme a mí mismo, sentí vergüenza."
+    }
+   ],
+   "note": "Homófono de 顧みる (Clase 9). 省みる = 反省 (uno mismo). 顧みる = mirar atrás o tener en cuenta: 過去を顧みる, 家庭を顧みない. En 用法 juegan con esta pareja."
+  },
+  {
+   "id": "d038-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "四半期",
+   "reading": "しはんき",
+   "meaning": "trimestre",
+   "example": "四半期ごとの業績ばかりを追うと、長期的な視点が失われる。",
+   "exampleEs": "Si solo se persiguen los resultados trimestrales, se pierde la visión a largo plazo.",
+   "examples": [
+    {
+     "jp": "今四半期は、光熱費が予算を大幅に上回った。",
+     "es": "Este trimestre, los gastos de suministros superaron con creces el presupuesto."
+    },
+    {
+     "jp": "第一四半期の決算は、来月半ばに発表される。",
+     "es": "Las cuentas del primer trimestre se publicarán a mediados del mes que viene."
+    }
+   ],
+   "note": "Lectura しはんき (四 = し). 第一〜第四四半期, 四半期ごとに. Muy útil en Finanzas."
+  },
+  {
+   "id": "d038-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "値引き",
+   "reading": "ねびき",
+   "meaning": "rebaja, descuento",
+   "example": "度重なる値引きは、商品の価値そのものを下げかねない。",
+   "exampleEs": "Las rebajas repetidas pueden llegar a restar valor al propio producto.",
+   "examples": [
+    {
+     "jp": "大量に発注することを条件に、一割の値引きを引き出した。",
+     "es": "Con la condición de hacer un pedido grande, conseguimos un diez por ciento de descuento."
+    },
+    {
+     "jp": "表示価格からの値引きは、原則として行っておりません。",
+     "es": "Por norma, no aplicamos descuentos sobre el precio indicado."
+    }
+   ],
+   "note": "値引きする, 値引き交渉, 値引きに応じる. ≠ 値下げ (bajar el precio de venta para todos) ≠ 割引 (descuento con porcentaje o condición fija)."
+  },
+  {
+   "id": "d038-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "見込み",
+   "reading": "みこみ",
+   "meaning": "perspectiva, previsión; posibilidad",
+   "example": "実現の見込みもない約束を並べても、信頼は得られない。",
+   "exampleEs": "Aunque se acumulen promesas sin perspectivas de cumplirse, no se gana confianza.",
+   "examples": [
+    {
+     "jp": "工事は来春に完了する見込みだ。",
+     "es": "Se prevé que la obra termine la primavera que viene."
+    },
+    {
+     "jp": "今期の売上は、見込みを一割ほど下回った。",
+     "es": "Las ventas de este periodo quedaron un diez por ciento por debajo de lo previsto."
+    }
+   ],
+   "note": "見込みがある／ない; 〜する見込みだ (prensa: se prevé); 見込み客 (cliente potencial). ≠ 見通し (Clase 24 見通す): visión general del futuro."
+  },
+  {
+   "id": "d038-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "中途半端",
+   "reading": "ちゅうとはんぱ",
+   "meaning": "a medias, sin terminar de definirse",
+   "example": "中途半端な知識は、時に無知よりも危うい。",
+   "exampleEs": "El conocimiento a medias es a veces más peligroso que la ignorancia.",
+   "examples": [
+    {
+     "jp": "中途半端に謝るくらいなら、黙っていたほうがまだましだ。",
+     "es": "Para pedir perdón a medias, casi es mejor callarse."
+    },
+    {
+     "jp": "仕事を中途半端なまま引き継いでしまい、後任に迷惑をかけた。",
+     "es": "Traspasé el trabajo a medio hacer y le causé molestias a mi sucesor."
+    }
+   ],
+   "note": "な形容詞: 中途半端な＋N, 中途半端に＋V, 中途半端なまま. Siempre negativo."
+  },
+  {
+   "id": "d038-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "よほど",
+   "reading": "よほど",
+   "meaning": "mucho, con diferencia; muy (en suposiciones)",
+   "example": "長い会議を開くより、資料を一枚配ったほうがよほど役に立つ。",
+   "exampleEs": "Repartir una hoja es mucho más útil que celebrar una reunión larga.",
+   "examples": [
+    {
+     "jp": "彼が怒るのだから、よほどのことがあったに違いない。",
+     "es": "Si hasta él se enfada, tiene que haber pasado algo serio."
+    },
+    {
+     "jp": "よほど疲れていたのか、彼女は座ったまま眠ってしまった。",
+     "es": "Debía de estar agotada, porque se quedó dormida sentada."
+    }
+   ],
+   "note": "① 〜ほうがよほど＋valoración: comparación donde el autor toma partido (muy cerca de くらいなら). ② よほど〜のだろう／に違いない: suposición. ③ よほどの＋N＋がない限り: salvo algo grave."
+  },
+  {
+   "id": "d038-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜にあって（は）",
+   "reading": "にあって",
+   "meaning": "en (una época o situación especial como) ~",
+   "example": "変化の激しい時代にあって、昨日の正解が今日も通用するとは限らない。",
+   "exampleEs": "En una época de cambios tan rápidos, la respuesta correcta de ayer no siempre sirve hoy.",
+   "examples": [
+    {
+     "jp": "人手不足という状況にあっても、安全の確認だけは省けない。",
+     "es": "Aun en una situación de falta de personal, lo único que no se puede omitir es la comprobación de seguridad."
+    },
+    {
+     "jp": "彼女は病床にあってなお、原稿を書き続けた。",
+     "es": "Incluso postrada en cama, siguió escribiendo el manuscrito."
+    }
+   ],
+   "note": "接続: N (時代・社会・状況・立場)＋にあって（は／も）. Escrito. La situación es especial y explica lo que sigue: por eso abre ensayos y prepara la tesis. にあっても = incluso en. ≠ において: lugar o ámbito neutro (会議室において)."
+  },
+  {
+   "id": "d038-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜んがため（に）／〜んがための＋N",
+   "reading": "んがため",
+   "meaning": "con el (firme) propósito de ~, con tal de ~",
+   "example": "目先の数字を達成せんがために、品質を犠牲にしてはならない。",
+   "exampleEs": "No se debe sacrificar la calidad con tal de alcanzar las cifras inmediatas.",
+   "examples": [
+    {
+     "jp": "彼女は真実を伝えんがため、危険な地域に残った。",
+     "es": "Con el propósito de contar la verdad, se quedó en la zona de peligro."
+    },
+    {
+     "jp": "生きんがための嘘を、誰が責められようか。",
+     "es": "¿Quién podría reprochar una mentira dicha para sobrevivir?"
+    }
+   ],
+   "note": "接続: Vない (sin ない)＋んがため: 勝たんがため, 得んがため. する → せんがため (nunca しんがため). Muy escrito. Propósito intenso: heroico o, en ensayo, criticado («con tal de»). Detrás no van peticiones ni órdenes como 〜てください. Neutro: 〜ために."
+  },
+  {
+   "id": "d038-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜くらいなら／〜ぐらいなら",
+   "reading": "くらいなら",
+   "meaning": "antes que ~, para ~ (mejor…)",
+   "example": "後で悔やむくらいなら、今、率直に尋ねるべきだ。",
+   "exampleEs": "Antes que arrepentirse después, hay que preguntar ahora con franqueza.",
+   "examples": [
+    {
+     "jp": "在庫を抱えて廃棄するくらいなら、少なめに発注したほうがよい。",
+     "es": "Antes que acumular existencias y tirarlas, es mejor pedir de menos."
+    },
+    {
+     "jp": "人に頭を下げるくらいなら、一人で苦労するほうがましだと彼は言う。",
+     "es": "Él dice que prefiere pasarlo mal solo antes que tener que rogar a nadie."
+    }
+   ],
+   "note": "接続: V辞書形＋くらいなら、(むしろ／いっそ) Bほうがいい／ほうがましだ／べきだ. A = lo que se rechaza; B = lo que se prefiere, aunque no sea ideal (ましだ). La postura del autor es B. Una opción que presente B como perfecto = trampa (f)."
+  },
+  {
+   "id": "d038-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜そばから",
+   "reading": "そばから",
+   "meaning": "en cuanto ~, (una y otra vez) se deshace",
+   "example": "単語というものは、覚えたそばから忘れていくものだ。",
+   "exampleEs": "Las palabras son cosas que se olvidan nada más aprenderlas.",
+   "examples": [
+    {
+     "jp": "玄関の雪をかいたそばから、また新しい雪が積もっていく。",
+     "es": "Nada más quitar la nieve de la entrada, ya se acumula nieve nueva."
+    },
+    {
+     "jp": "片付けるそばから、子どもが部屋を散らかす。",
+     "es": "Según voy recogiendo, el niño vuelve a desordenar la habitación."
+    }
+   ],
+   "note": "接続: V辞書形／Vた＋そばから. Se REPITE y suele ser negativo (esfuerzo que se deshace). ≠ 〜や否や／〜たとたん: una sola vez. ≠ 〜が最後 (Clase 35): una sola vez y sin vuelta atrás."
+  },
+  {
+   "id": "d038-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "Leo 〜くらいなら. ¿Qué defiende el autor, lo de delante o lo de detrás?",
+   "meaning": "Lo de detrás. Lo de delante es lo que rechaza. Pero ojo: lo de detrás es «mejor que eso», no «lo ideal». Una opción que lo presente como perfecto es la trampa (f).",
+   "note": "Señal que lo confirma: ほうがいい, ほうがましだ, よほど, べきだ."
+  },
+  {
+   "id": "d038-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "¿そばから, たとたん o が最後? ¿Cómo decido?",
+   "meaning": "¿Se repite? → そばから. ¿Una vez y de golpe? → たとたん. ¿Una vez y ya no hay vuelta atrás? → が最後.",
+   "note": "Pistas de repetición: また, 次々と, 毎年, 何度も."
+  },
+  {
+   "id": "d038-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "Pregunta «¿para qué pone el autor este ejemplo?»: ¿dónde está la respuesta?",
+   "meaning": "En la idea que el ejemplo prueba, casi siempre justo antes de 現に o 例えば. No elijas otra idea del texto ni una conclusión tuya sobre el ejemplo.",
+   "note": "Fallo de la Clase 37 (mié 30 dic): opción que decía lo contrario (c)."
+  },
+  {
+   "id": "d038-t04",
+   "type": "tip",
+   "order": 53,
+   "front": "Texto de 9 minutos y llevo 10 en la primera pregunta. ¿Qué hago?",
+   "meaning": "Pasa a la siguiente. En el N1 un 中文 pide unos 7–9 minutos con todas sus preguntas. Lee una vez marcando conectores y vuelve solo a la frase que necesites.",
+   "note": "En la Clase 37 el 中文 llevó casi 20 minutos."
+  }
+ ]
+}
