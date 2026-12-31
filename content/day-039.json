@@ -1,0 +1,500 @@
+{
+ "day": 39,
+ "title": "Reading II: information retrieval (fees, surcharges and exceptions)",
+ "cards": [
+  {
+   "id": "d039-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "割増",
+   "reading": "わりまし",
+   "meaning": "recargo, aumento sobre el precio base",
+   "example": "深夜の利用には、二割の割増料金がかかる。",
+   "exampleEs": "El uso nocturno lleva un recargo del 20 %.",
+   "examples": [
+    {
+     "jp": "年末年始の配送は割増になるので、発注を前倒しした。",
+     "es": "Los envíos de fin de año llevan recargo, así que adelantamos el pedido."
+    },
+    {
+     "jp": "時間外労働に対する割増賃金の未払いが問題となっている。",
+     "es": "El impago de los recargos por horas extra se ha convertido en un problema."
+    }
+   ],
+   "note": "割増料金, 割増賃金, 5割増し = ×1,5. Lo contrario: 割引 (わりびき). Ojo: 5割 a secas es «el 50 %»."
+  },
+  {
+   "id": "d039-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "所定",
+   "reading": "しょてい",
+   "meaning": "establecido, fijado de antemano",
+   "example": "所定の用紙に記入し、窓口に提出してください。",
+   "exampleEs": "Rellene el impreso establecido y entréguelo en ventanilla.",
+   "examples": [
+    {
+     "jp": "所定の期日を過ぎた請求書は、翌月の処理となる。",
+     "es": "Las facturas que pasan de la fecha fijada se tramitan el mes siguiente."
+    },
+    {
+     "jp": "工具は使い終わったら、必ず所定の位置に戻すこと。",
+     "es": "Las herramientas, una vez usadas, deben devolverse siempre a su sitio."
+    }
+   ],
+   "note": "所定の＋N: 用紙, 期日, 位置, 料金, 手続き. Lenguaje de avisos y normas."
+  },
+  {
+   "id": "d039-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "納付",
+   "reading": "のうふ",
+   "meaning": "pago (a la administración o a una entidad)",
+   "example": "保険料の納付が遅れると、延滞金が発生することがある。",
+   "exampleEs": "Si el pago de la cuota del seguro se retrasa, puede generarse un recargo por mora.",
+   "examples": [
+    {
+     "jp": "受験料は、出願と同時に納付しなければならない。",
+     "es": "La tasa del examen debe pagarse al presentar la solicitud."
+    },
+    {
+     "jp": "税金の納付方法が多様化し、窓口に並ぶ人は減った。",
+     "es": "Con la variedad de formas de pagar los impuestos, hay menos gente haciendo cola en ventanilla."
+    }
+   ],
+   "note": "納付する／納付期限／納付書. Para impuestos, tasas y cuotas. Pagar en una tienda es 支払う. No confundir con 納品 (entrega de mercancía)."
+  },
+  {
+   "id": "d039-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "充てる",
+   "reading": "あてる",
+   "meaning": "destinar (dinero, tiempo) a",
+   "example": "寄付金は、全額を校舎の修繕に充てるという。",
+   "exampleEs": "Dicen que destinarán la totalidad de los donativos a reparar el edificio escolar.",
+   "examples": [
+    {
+     "jp": "浮いた経費を、社員の研修費用に充てた。",
+     "es": "Destinamos el gasto ahorrado a la formación de los empleados."
+    },
+    {
+     "jp": "通勤の時間を読書に充てるだけで、月に数冊は読める。",
+     "es": "Solo con dedicar a la lectura el tiempo de ir al trabajo se pueden leer varios libros al mes."
+    }
+   ],
+   "note": "AをBに充てる. Mismo sonido que 当てる (acertar, aplicar) y 宛てる (dirigir una carta): aquí se reparte un recurso."
+  },
+  {
+   "id": "d039-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "実費",
+   "reading": "じっぴ",
+   "meaning": "coste real, gasto efectivo",
+   "example": "参加は無料だが、教材の実費だけは各自の負担となる。",
+   "exampleEs": "La participación es gratuita, pero cada uno paga el coste real del material.",
+   "examples": [
+    {
+     "jp": "出張の宿泊費は、上限の範囲内で実費を支給する。",
+     "es": "En los viajes de trabajo se abona el coste real del alojamiento, dentro del límite."
+    },
+    {
+     "jp": "送料は実費でお願いしております。",
+     "es": "Los gastos de envío se cobran a su coste real."
+    }
+   ],
+   "note": "実費負担, 実費を支給する. Lectura じっぴ (no じつひ). Significa que nadie gana dinero con ese cobro."
+  },
+  {
+   "id": "d039-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "荒天",
+   "reading": "こうてん",
+   "meaning": "mal tiempo, temporal",
+   "example": "荒天のため、フェリーは終日欠航となった。",
+   "exampleEs": "Por el temporal, el ferri estuvo cancelado todo el día.",
+   "examples": [
+    {
+     "jp": "荒天が予想される場合は、前日の夕方までに開催の可否を判断する。",
+     "es": "Si se prevé mal tiempo, se decide si se celebra o no antes de la tarde del día anterior."
+    },
+    {
+     "jp": "荒天によりリフトの運行を見合わせております。",
+     "es": "Debido al temporal, los telesillas permanecen parados."
+    }
+   ],
+   "note": "Escrito y de avisos; en conversación, ひどい天気. 荒天のため／荒天により. Homófono: 好転 (mejora)."
+  },
+  {
+   "id": "d039-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "在勤",
+   "reading": "ざいきん",
+   "meaning": "que trabaja en (un lugar)",
+   "example": "この図書館は、市内に在住または在勤の方なら誰でも利用できる。",
+   "exampleEs": "Esta biblioteca la puede usar cualquiera que viva o trabaje en la ciudad.",
+   "examples": [
+    {
+     "jp": "ロンドン在勤中に、彼は現地の商習慣を学んだ。",
+     "es": "Durante su destino en Londres aprendió las costumbres comerciales locales."
+    },
+    {
+     "jp": "町内在勤者向けの健康診断が、来月実施される。",
+     "es": "El mes que viene habrá un reconocimiento médico para quienes trabajan en el municipio."
+    }
+   ],
+   "note": "Trío de los folletos: 在住 (vive), 在勤 (trabaja), 在学 (estudia). Si trabajas en la ciudad, cumples aunque vivas fuera."
+  },
+  {
+   "id": "d039-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "適用",
+   "reading": "てきよう",
+   "meaning": "aplicación (de una norma, tarifa o descuento)",
+   "example": "割引は、会員本人のみに適用される。",
+   "exampleEs": "El descuento se aplica solo al propio socio.",
+   "examples": [
+    {
+     "jp": "新しい規則は、四月以降の契約から適用する。",
+     "es": "La nueva norma se aplicará a los contratos a partir de abril."
+    },
+    {
+     "jp": "一つの理論をすべての事例に適用しようとするのは無理がある。",
+     "es": "Pretender aplicar una sola teoría a todos los casos es forzado."
+    }
+   ],
+   "note": "AをBに適用する; 適用される; 適用外. ≠ 応用 (aplicar un conocimiento a algo nuevo) y 採用 (adoptar, contratar)."
+  },
+  {
+   "id": "d039-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "申し出る",
+   "reading": "もうしでる",
+   "meaning": "comunicar, solicitar u ofrecer (de forma formal)",
+   "example": "体調のすぐれない方は、遠慮なく係員に申し出てください。",
+   "exampleEs": "Quien se encuentre mal, que se lo comunique sin reparo al personal.",
+   "examples": [
+    {
+     "jp": "彼は自ら責任を取り、辞任を申し出た。",
+     "es": "Asumió él mismo la responsabilidad y presentó su dimisión."
+    },
+    {
+     "jp": "取引先が、納期の延長に協力すると申し出てくれた。",
+     "es": "El proveedor se ofreció a colaborar con la ampliación del plazo."
+    }
+   ],
+   "note": "Nombre: 申し出 (もうしで): 申し出を受ける／断る. No es la forma humilde de 言う, así que puede usarse con el cliente en avisos."
+  },
+  {
+   "id": "d039-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "苦情",
+   "reading": "くじょう",
+   "meaning": "queja, reclamación",
+   "example": "騒音に関する苦情が、市役所に相次いで寄せられている。",
+   "exampleEs": "Al ayuntamiento llegan una tras otra quejas por el ruido.",
+   "examples": [
+    {
+     "jp": "苦情の中にこそ、改善の手がかりがある。",
+     "es": "Precisamente en las quejas están las pistas para mejorar."
+    },
+    {
+     "jp": "宿泊客からの苦情には、まず事実を確認してから対応する。",
+     "es": "Las quejas de los huéspedes se atienden comprobando primero los hechos."
+    }
+   ],
+   "note": "苦情が出る／寄せられる／殺到する; 苦情を言う; 苦情処理. Más formal que クレーム. ≠ 苦言 (consejo duro, por el bien del otro)."
+  },
+  {
+   "id": "d039-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "注意書き",
+   "reading": "ちゅういがき",
+   "meaning": "aviso escrito, nota de advertencia",
+   "example": "薬の箱の注意書きを読まずに飲む人が意外に多い。",
+   "exampleEs": "Sorprende cuánta gente toma un medicamento sin leer las advertencias de la caja.",
+   "examples": [
+    {
+     "jp": "契約書の末尾に、小さな字で注意書きが添えられていた。",
+     "es": "Al final del contrato venía una advertencia en letra pequeña."
+    },
+    {
+     "jp": "浴場の入り口に、四か国語の注意書きを掲示した。",
+     "es": "Pusimos en la entrada de los baños un aviso en cuatro idiomas."
+    }
+   ],
+   "note": "書き se sonoriza: ちゅうい＋がき. Igual: 但し書き (ただしがき), la cláusula que empieza por ただし."
+  },
+  {
+   "id": "d039-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "光景",
+   "reading": "こうけい",
+   "meaning": "escena, espectáculo (que se ve)",
+   "example": "電車で全員が画面を見つめる光景は、もはや珍しくない。",
+   "exampleEs": "La escena de todo un vagón mirando la pantalla ya no es rara.",
+   "examples": [
+    {
+     "jp": "朝日に染まる雪山は、息をのむような光景だった。",
+     "es": "La montaña nevada teñida por el sol de la mañana era una escena que cortaba la respiración."
+    },
+    {
+     "jp": "災害直後の光景が、今も目に焼き付いている。",
+     "es": "La escena de justo después de la catástrofe sigue grabada en mi retina."
+    }
+   ],
+   "note": "Una escena concreta, a menudo con gente o sucesos. 風景 y 景色 son paisajes. En ensayos, よく見られる光景だ presenta el tema."
+  },
+  {
+   "id": "d039-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "埋もれる",
+   "reading": "うもれる",
+   "meaning": "quedar enterrado; pasar desapercibido",
+   "example": "大量のメールの中に、重要な連絡が埋もれてしまった。",
+   "exampleEs": "Un aviso importante quedó enterrado entre montones de correos.",
+   "examples": [
+    {
+     "jp": "一晩で車が雪に埋もれた。",
+     "es": "En una noche el coche quedó sepultado bajo la nieve."
+    },
+    {
+     "jp": "地方には、埋もれた才能がまだ数多くある。",
+     "es": "En las regiones hay todavía mucho talento sin descubrir."
+    }
+   ],
+   "note": "Nに埋もれる. 埋まる (うまる) es también «llenarse» (席が埋まる); 埋もれる añade que algo valioso no se ve."
+  },
+  {
+   "id": "d039-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "定着",
+   "reading": "ていちゃく",
+   "meaning": "arraigo, consolidación",
+   "example": "在宅勤務は、一時的な措置にとどまらず、働き方の一つとして定着した。",
+   "exampleEs": "El teletrabajo no se quedó en medida temporal: se consolidó como una forma más de trabajar.",
+   "examples": [
+    {
+     "jp": "若手社員の定着率を上げることが、人事部の課題だ。",
+     "es": "Aumentar la permanencia de los empleados jóvenes es la tarea pendiente de Recursos Humanos."
+    },
+    {
+     "jp": "学んだ語は、使ってみて初めて記憶に定着する。",
+     "es": "Una palabra aprendida solo se fija en la memoria cuando se usa."
+    }
+   ],
+   "note": "定着する／定着率. 習慣・制度・記憶が定着する. Lectura ちゃく, no ぎ."
+  },
+  {
+   "id": "d039-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "長い目で見る",
+   "reading": "ながいめでみる",
+   "meaning": "ver a largo plazo, con perspectiva",
+   "example": "長い目で見れば、質の良い備品のほうが安くつく。",
+   "exampleEs": "A largo plazo, el material de buena calidad sale más barato.",
+   "examples": [
+    {
+     "jp": "新人の成長は、長い目で見てやってほしい。",
+     "es": "Me gustaría que dierais tiempo a los nuevos para que progresen."
+    },
+    {
+     "jp": "教育の効果は、長い目で見なければ判断できない。",
+     "es": "Los efectos de la educación no se pueden juzgar si no es a largo plazo."
+    }
+   ],
+   "note": "Casi siempre 長い目で見れば o 長い目で見て. Con personas significa «tener paciencia»."
+  },
+  {
+   "id": "d039-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "辞退",
+   "reading": "じたい",
+   "meaning": "renuncia, declinación (formal)",
+   "example": "彼は一身上の都合を理由に、受賞を辞退した。",
+   "exampleEs": "Declinó el premio alegando motivos personales.",
+   "examples": [
+    {
+     "jp": "せっかくのお話ですが、今回は辞退させていただきます。",
+     "es": "Le agradezco la propuesta, pero en esta ocasión debo declinarla."
+    },
+    {
+     "jp": "内定を辞退する学生が増え、企業は対応に追われている。",
+     "es": "Crecen los estudiantes que rechazan la oferta de empleo, y las empresas no dan abasto."
+    }
+   ],
+   "note": "Rechazar con respeto algo que te ofrecen. ≠ 拒否 (negarse con fuerza) y 辞任 (dimitir). Homófonos: 事態, 自体."
+  },
+  {
+   "id": "d039-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "この限りではない（この限りでない）",
+   "reading": "このかぎりではない",
+   "meaning": "esto no se aplica (en ese caso); queda exceptuado",
+   "example": "館内での撮影は禁止する。ただし、許可を得た場合は、この限りではない。",
+   "exampleEs": "Se prohíbe hacer fotos en el recinto. No obstante, esto no se aplica si se cuenta con permiso.",
+   "examples": [
+    {
+     "jp": "キャンセル料は返金しない。ただし、荒天による休業の場合はこの限りではない。",
+     "es": "Los gastos de cancelación no se devuelven, salvo en caso de cierre por temporal."
+    },
+    {
+     "jp": "年度途中の異動は行わない。ただし、本人が希望する場合は、この限りでない。",
+     "es": "No se hacen traslados a mitad de ejercicio. Esto no se aplica si lo pide el propio interesado."
+    }
+   ],
+   "note": "接続: [regla]。ただし、[caso]場合は、この限りではない。Levanta la regla anterior: si estaba prohibido, ahí se permite; si había recargo, ahí no lo hay. No significa «no hay límite»."
+  },
+  {
+   "id": "d039-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜に準じて／〜に準ずる",
+   "reading": "にじゅんじて",
+   "meaning": "conforme a, tomando como modelo; equivalente a",
+   "example": "契約社員の休暇は、正社員に準じて付与する。",
+   "exampleEs": "Las vacaciones del personal temporal se conceden conforme a las del personal fijo.",
+   "examples": [
+    {
+     "jp": "参加費は、前回の例に準じて決めることにした。",
+     "es": "Decidimos fijar la cuota siguiendo el modelo de la vez anterior."
+    },
+    {
+     "jp": "応募できるのは、大学卒業またはこれに準ずる学力を有する者とする。",
+     "es": "Pueden presentarse los titulados universitarios o quienes tengan un nivel equivalente."
+    }
+   ],
+   "note": "接続: N＋に準じて／に準ずるN／に準じたN. La norma no es exactamente para este caso, pero se aplica igual. ≠ に即して (ajustado a la realidad, Clase 31), に基づいて (con base en)."
+  },
+  {
+   "id": "d039-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜につき",
+   "reading": "につき",
+   "meaning": "por cada ~; por (motivo de) ~",
+   "example": "駐車券は、一部屋につき一枚お渡しします。",
+   "exampleEs": "Entregamos un tique de aparcamiento por habitación.",
+   "examples": [
+    {
+     "jp": "改装工事中につき、三階は立ち入りをご遠慮ください。",
+     "es": "Por obras de reforma, rogamos no acceder a la tercera planta."
+    },
+    {
+     "jp": "一件の苦情につき、同じ不満を抱く客が何人もいると考えるべきだ。",
+     "es": "Por cada queja hay que pensar que existen varios clientes con el mismo descontento."
+    }
+   ],
+   "note": "接続: ① número/unidad＋につき = por cada. ② N＋につき = por motivo de (carteles: 工事中につき, 好評につき). Mira qué hay delante: cantidad → ①; situación → ②."
+  },
+  {
+   "id": "d039-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜に満たない",
+   "reading": "にみたない",
+   "meaning": "no llegar a, ser inferior a",
+   "example": "参加者が十人に満たない講座は、中止となる。",
+   "exampleEs": "Los cursos que no lleguen a diez participantes se cancelan.",
+   "examples": [
+    {
+     "jp": "勤続一年に満たない社員は、この制度の対象外だ。",
+     "es": "Los empleados que no llegan al año de antigüedad quedan fuera de este sistema."
+    },
+    {
+     "jp": "回答率は二割にも満たず、結果を一般化するのは危うい。",
+     "es": "La tasa de respuesta no llega ni al 20 %, y generalizar los resultados es arriesgado."
+    }
+   ],
+   "note": "接続: cantidad＋に満たない(N)／にも満たない. = 未満: el número no entra. 10人に満たない = 9 o menos. Con も, el autor subraya que es poco."
+  },
+  {
+   "id": "d039-g05",
+   "type": "grammar",
+   "order": 24,
+   "front": "〜ものとする／〜ものとみなす",
+   "reading": "ものとする／ものとみなす",
+   "meaning": "se establece que ~ / se considerará que ~",
+   "example": "期日までに返信がない場合は、参加を辞退したものとみなす。",
+   "exampleEs": "Si no hay respuesta en plazo, se considerará que ha renunciado a participar.",
+   "examples": [
+    {
+     "jp": "契約の期間は一年とし、双方の合意により更新できるものとする。",
+     "es": "La duración del contrato será de un año y podrá renovarse por acuerdo de ambas partes."
+    },
+    {
+     "jp": "異議の申し立てがなければ、承認されたものとみなされる。",
+     "es": "Si no se presenta ninguna objeción, se da por aprobado."
+    }
+   ],
+   "note": "接続: V辞書形＋ものとする (norma, contrato); Vた＋ものとみなす (se da por hecho aunque no lo hayas dicho). En un folleto, みなす suele esconder una consecuencia por no actuar a tiempo."
+  },
+  {
+   "id": "d039-g06",
+   "type": "grammar",
+   "order": 25,
+   "front": "〜（の）とは別の話だ／別問題だ",
+   "reading": "とはべつのはなしだ",
+   "meaning": "es otra cosa distinta de ~, no es lo mismo que ~",
+   "example": "規則を知っていることと、守れることとは別の話だ。",
+   "exampleEs": "Conocer las normas y ser capaz de cumplirlas son cosas distintas.",
+   "examples": [
+    {
+     "jp": "売れているからといって、質が高いかどうかは別問題だ。",
+     "es": "Que se venda no quita que su calidad sea otra cuestión."
+    },
+    {
+     "jp": "相手の事情を理解することと、要求をすべて受け入れることとは別の話である。",
+     "es": "Entender las circunstancias del otro y aceptar todo lo que pide son cosas distintas."
+    }
+   ],
+   "note": "接続: AこととBこととは別の話だ／Aかどうかは別問題だ. Marcador de postura: el autor separa dos ideas que la gente confunde, y su tesis es sobre B. Suele ir detrás de 確かに〜。だが."
+  },
+  {
+   "id": "d039-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "En un folleto leo ただし…この限りではない. ¿Qué hago?",
+   "meaning": "Vuelve a la regla anterior y anúlala para ese caso. Prohibido → permitido; recargo → sin recargo; sin devolución → con devolución.",
+   "note": "No significa «no hay límite». この限り = el alcance de esta regla."
+  },
+  {
+   "id": "d039-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "¿En qué orden calculo una tarifa en 情報検索?",
+   "meaning": "1) Precio de la tabla × franjas. 2) Recargos o descuentos según la persona. 3) Excepciones (ただし, ※). 4) Extras aparte, si el recargo no les toca.",
+   "note": "Escribe cada paso. Las opciones falsas suelen ser el resultado de saltarse uno solo."
+  },
+  {
+   "id": "d039-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "5割, 5割増し, 5割引: ¿cuánto pago por algo de 10.000 yenes?",
+   "meaning": "5割 = 5.000 (la mitad). 5割増し = 15.000. 5割引 = 5.000. En devoluciones, «5割を払い戻す» = te devuelven la mitad.",
+   "note": "1割 = 10 %. 2割増し = ×1,2; 2割引 = ×0,8."
+  },
+  {
+   "id": "d039-t04",
+   "type": "tip",
+   "order": 53,
+   "front": "El autor escribe AこととBこととは別の話だ. ¿De qué habla su tesis?",
+   "meaning": "De B, la parte que la gente olvida. A es lo que ya se da por hecho, y lo repite la opción trampa (e).",
+   "note": "Ejemplo: 伝えたことと伝わったこととは別の話だ → la tesis trata de que el mensaje llegue."
+  }
+ ]
+}
