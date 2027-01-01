@@ -1,0 +1,520 @@
+{
+ "day": 40,
+ "title": "Listening + double short reading: the real reason",
+ "cards": [
+  {
+   "id": "d040-v01",
+   "type": "vocab",
+   "order": 1,
+   "front": "建前",
+   "reading": "たてまえ",
+   "meaning": "postura oficial, lo que se dice por cortesía o principio",
+   "example": "会議では建前ばかりが並び、誰も本当の問題に触れようとしなかった。",
+   "exampleEs": "En la reunión solo hubo declaraciones de cara a la galería y nadie quiso tocar el verdadero problema.",
+   "examples": [
+    {
+     "jp": "実力主義は建前にすぎず、実際には年齢で昇進が決まっている。",
+     "es": "La meritocracia es solo la versión oficial; en realidad se asciende por edad."
+    },
+    {
+     "jp": "建前としては自由参加だが、断れる雰囲気ではない。",
+     "es": "En teoría la asistencia es libre, pero no hay ambiente para negarse."
+    }
+   ],
+   "note": "Opuesto: 本音. 建前としては〜だが＝«oficialmente ~, pero». La idea real viene después de が."
+  },
+  {
+   "id": "d040-v02",
+   "type": "vocab",
+   "order": 2,
+   "front": "本音",
+   "reading": "ほんね",
+   "meaning": "lo que uno piensa de verdad",
+   "example": "酒の席で、部長がふと本音を漏らした。",
+   "exampleEs": "Tomando unas copas, al director se le escapó lo que de verdad pensaba.",
+   "examples": [
+    {
+     "jp": "本音を言えば、この条件での契約は避けたい。",
+     "es": "A decir verdad, preferiría evitar un contrato con estas condiciones."
+    },
+    {
+     "jp": "匿名の調査だからこそ、従業員の本音が見えてくる。",
+     "es": "Precisamente porque la encuesta es anónima, aflora lo que piensan los empleados."
+    }
+   ],
+   "note": "本音を漏らす／本音を言えば／本音で話す. Lectura: ほんね, no ほんおん."
+  },
+  {
+   "id": "d040-v03",
+   "type": "vocab",
+   "order": 3,
+   "front": "弱音を吐く",
+   "reading": "よわねをはく",
+   "meaning": "quejarse, mostrar debilidad",
+   "example": "彼女はどんなに忙しくても、決して弱音を吐かない。",
+   "exampleEs": "Por muy ocupada que esté, ella nunca se queja.",
+   "examples": [
+    {
+     "jp": "たまには弱音を吐ける相手がいることも、働き続ける支えになる。",
+     "es": "Tener a alguien con quien poder desahogarse también ayuda a seguir trabajando."
+    },
+    {
+     "jp": "入社したばかりのころは、毎晩のように友人に弱音を吐いていた。",
+     "es": "Recién entrado en la empresa, casi cada noche me quejaba ante un amigo."
+    }
+   ],
+   "note": "吐く se lee はく. Lectura trampa: 弱音＝よわね, no じゃくおん."
+  },
+  {
+   "id": "d040-v04",
+   "type": "vocab",
+   "order": 4,
+   "front": "投げ出す",
+   "reading": "なげだす",
+   "meaning": "abandonar a medias; tirar hacia fuera",
+   "example": "一度引き受けた仕事を途中で投げ出すわけにはいかない。",
+   "exampleEs": "No puedo abandonar a medias un trabajo que ya acepté.",
+   "examples": [
+    {
+     "jp": "難しいからといってすぐに投げ出しては、力はつかない。",
+     "es": "Si uno abandona enseguida porque es difícil, no mejora."
+    },
+    {
+     "jp": "彼は疲れ切って、ソファに足を投げ出した。",
+     "es": "Agotado, estiró las piernas en el sofá."
+    }
+   ],
+   "note": "仕事・責任・計画を投げ出す. Implica reproche: falta de responsabilidad. Compara con 見切りをつける (decisión razonada)."
+  },
+  {
+   "id": "d040-v05",
+   "type": "vocab",
+   "order": 5,
+   "front": "気が引ける",
+   "reading": "きがひける",
+   "meaning": "dar reparo, sentirse cohibido",
+   "example": "忙しそうな同僚に手伝いを頼むのは、どうも気が引ける。",
+   "exampleEs": "Me da reparo pedir ayuda a un compañero que parece ocupado.",
+   "examples": [
+    {
+     "jp": "高価な品をただでいただくのは気が引けます。",
+     "es": "Me da apuro aceptar gratis algo tan caro."
+    },
+    {
+     "jp": "自分だけ先に帰るのは気が引けるという声は、今も多い。",
+     "es": "Todavía mucha gente dice que le da reparo irse antes que los demás."
+    }
+   ],
+   "note": "〜のは／〜ようで気が引ける. No es 気を引く (llamar la atención)."
+  },
+  {
+   "id": "d040-v06",
+   "type": "vocab",
+   "order": 6,
+   "front": "維持費",
+   "reading": "いじひ",
+   "meaning": "gastos de mantenimiento",
+   "example": "施設は、建てる費用より長年の維持費のほうが高くつくことがある。",
+   "exampleEs": "En una instalación, mantenerla durante años puede salir más caro que construirla.",
+   "examples": [
+    {
+     "jp": "車を手放して、年間三十万円の維持費が浮いた。",
+     "es": "Al deshacerme del coche me ahorré 300.000 yenes anuales de mantenimiento."
+    },
+    {
+     "jp": "スキー場の維持費は、来場者数にかかわらずかかる。",
+     "es": "Los gastos de mantenimiento de una estación de esquí son los mismos vayan los visitantes que vayan."
+    }
+   ],
+   "note": "維持費がかかる／維持費を抑える. Familia: 人件費, 光熱費, 交通費."
+  },
+  {
+   "id": "d040-v07",
+   "type": "vocab",
+   "order": 7,
+   "front": "決め手",
+   "reading": "きめて",
+   "meaning": "factor decisivo",
+   "example": "納期の早さが、その業者を選ぶ決め手となった。",
+   "exampleEs": "La rapidez de entrega fue lo que nos decidió por ese proveedor.",
+   "examples": [
+    {
+     "jp": "証拠は多いが、どれも決め手に欠ける。",
+     "es": "Hay muchas pruebas, pero ninguna es concluyente."
+    },
+    {
+     "jp": "転職の決め手になったのは、給料ではなく働き方だった。",
+     "es": "Lo que me decidió a cambiar de trabajo no fue el sueldo, sino la forma de trabajar."
+    }
+   ],
+   "note": "決め手となる／決め手に欠ける. En ポイント理解 suele señalar la respuesta."
+  },
+  {
+   "id": "d040-v08",
+   "type": "vocab",
+   "order": 8,
+   "front": "聞き流す",
+   "reading": "ききながす",
+   "meaning": "oír sin hacer caso, dejar pasar",
+   "example": "医者の忠告を聞き流していたことを、今になって後悔している。",
+   "exampleEs": "Ahora me arrepiento de no haber hecho caso al médico.",
+   "examples": [
+    {
+     "jp": "無責任なうわさは、聞き流すに越したことはない。",
+     "es": "Lo mejor es no hacer caso de los rumores irresponsables."
+    },
+    {
+     "jp": "音声をただ聞き流すだけでは、聴解力は伸びにくい。",
+     "es": "Con solo dejar sonar el audio de fondo, la comprensión auditiva apenas mejora."
+    }
+   ],
+   "note": "Voluntario: se oye pero no se hace caso. 聞き逃す (Clase 33) es perderse algo sin querer."
+  },
+  {
+   "id": "d040-v09",
+   "type": "vocab",
+   "order": 9,
+   "front": "ぎくしゃくする",
+   "reading": "ぎくしゃくする",
+   "meaning": "volverse tenso, ir a trompicones (relaciones, movimientos)",
+   "example": "些細な誤解から、両部署の関係がぎくしゃくし始めた。",
+   "exampleEs": "Por un pequeño malentendido, la relación entre los dos departamentos empezó a ser tensa.",
+   "examples": [
+    {
+     "jp": "本音をぶつけ合ったせいで、かえって友人との仲がぎくしゃくした。",
+     "es": "Por decirnos las verdades a la cara, la relación con mi amigo se volvió tirante."
+    },
+    {
+     "jp": "緊張のあまり、歩き方までぎくしゃくしてしまった。",
+     "es": "De los nervios, hasta caminaba de forma rígida."
+    }
+   ],
+   "note": "関係・仲・動きがぎくしゃくする."
+  },
+  {
+   "id": "d040-v10",
+   "type": "vocab",
+   "order": 10,
+   "front": "人一倍",
+   "reading": "ひといちばい",
+   "meaning": "más que nadie, el doble que los demás",
+   "example": "彼は人一倍努力してきたが、それを口にすることはない。",
+   "exampleEs": "Se ha esforzado más que nadie, pero nunca lo menciona.",
+   "examples": [
+    {
+     "jp": "私は人一倍寒がりなので、冬の北海道は厳しい。",
+     "es": "Soy mucho más friolero que los demás, así que el invierno de Hokkaido se me hace duro."
+    },
+    {
+     "jp": "人一倍責任感の強い人ほど、仕事を抱え込みやすい。",
+     "es": "Cuanto más responsable es una persona, más tiende a cargar sola con el trabajo."
+    }
+   ],
+   "note": "Adverbio, sin に: 人一倍慎重だ. Ojo: significa más que los demás, no «una vez»."
+  },
+  {
+   "id": "d040-v11",
+   "type": "vocab",
+   "order": 11,
+   "front": "切らす",
+   "reading": "きらす",
+   "meaning": "quedarse sin (existencias, tiempo, paciencia)",
+   "example": "申し訳ございません。その商品はただ今切らしております。",
+   "exampleEs": "Lo siento, en este momento no nos queda ese producto.",
+   "examples": [
+    {
+     "jp": "年末年始に備品を切らさないよう、早めに発注した。",
+     "es": "Hice el pedido con tiempo para no quedarnos sin suministros en fin de año."
+    },
+    {
+     "jp": "いつまでも返事が来ないので、しびれを切らして電話をかけた。",
+     "es": "Como no llegaba la respuesta, perdí la paciencia y llamé."
+    }
+   ],
+   "note": "在庫を切らす／名刺を切らす／しびれを切らす／息を切らす. Intransitivo: 切れる."
+  },
+  {
+   "id": "d040-v12",
+   "type": "vocab",
+   "order": 12,
+   "front": "複製",
+   "reading": "ふくせい",
+   "meaning": "reproducción, réplica",
+   "example": "展示されているのは、実物ではなく精巧な複製だ。",
+   "exampleEs": "Lo que se expone no es el original, sino una réplica muy lograda.",
+   "examples": [
+    {
+     "jp": "資料の無断複製は固くお断りします。",
+     "es": "Queda terminantemente prohibida la reproducción no autorizada del material."
+    },
+    {
+     "jp": "デジタル作品は簡単に複製できるため、価値の守り方が問われる。",
+     "es": "Como las obras digitales se copian con facilidad, la cuestión es cómo proteger su valor."
+    }
+   ],
+   "note": "無断複製・複製品. Más formal que コピー."
+  },
+  {
+   "id": "d040-v13",
+   "type": "vocab",
+   "order": 13,
+   "front": "精巧",
+   "reading": "せいこう",
+   "meaning": "elaborado, de gran precisión (fabricación)",
+   "example": "職人の手による精巧な模型に、誰もが見入っていた。",
+   "exampleEs": "Todos contemplaban absortos la maqueta de gran precisión hecha por un artesano.",
+   "examples": [
+    {
+     "jp": "精巧にできた偽札が出回り、各店に注意が呼びかけられた。",
+     "es": "Circularon billetes falsos muy logrados y se avisó a todas las tiendas."
+    },
+    {
+     "jp": "時計の内部は、驚くほど精巧な仕組みになっている。",
+     "es": "El interior del reloj tiene un mecanismo asombrosamente preciso."
+    }
+   ],
+   "note": "精巧な＋N／精巧にできている. Homófonos: 成功, 性向. 巧＝コウ／たく(み)."
+  },
+  {
+   "id": "d040-v14",
+   "type": "vocab",
+   "order": 14,
+   "front": "迫力",
+   "reading": "はくりょく",
+   "meaning": "fuerza, intensidad que impresiona",
+   "example": "間近で見る滝の迫力に圧倒された。",
+   "exampleEs": "Me abrumó la fuerza de la cascada vista de cerca.",
+   "examples": [
+    {
+     "jp": "データは正確だが、訴える迫力に欠ける発表だった。",
+     "es": "Los datos eran correctos, pero fue una presentación sin fuerza."
+    },
+    {
+     "jp": "大画面で見ると、試合の迫力がまるで違う。",
+     "es": "En pantalla grande, la intensidad del partido es completamente distinta."
+    }
+   ],
+   "note": "迫力がある／迫力に欠ける／迫力満点. 迫る (Clase 30) se lee せまる; aquí, はく."
+  },
+  {
+   "id": "d040-v15",
+   "type": "vocab",
+   "order": 15,
+   "front": "賜物",
+   "reading": "たまもの",
+   "meaning": "fruto, resultado (de un esfuerzo o ayuda)",
+   "example": "今回の受賞は、日々の努力の賜物だ。",
+   "exampleEs": "Este premio es fruto del esfuerzo diario.",
+   "examples": [
+    {
+     "jp": "この成果は、皆様のご支援の賜物と深く感謝しております。",
+     "es": "Este logro es fruto de su apoyo, y se lo agradecemos profundamente."
+    },
+    {
+     "jp": "無事故の記録は、現場の細かな点検の賜物にほかならない。",
+     "es": "El récord sin accidentes no es sino fruto de las minuciosas revisiones del personal."
+    }
+   ],
+   "note": "Nの賜物: siempre algo positivo. Para lo negativo, 〜のせい／〜の結果. Muy usado en discursos."
+  },
+  {
+   "id": "d040-v16",
+   "type": "vocab",
+   "order": 16,
+   "front": "たゆまぬ",
+   "reading": "たゆまぬ",
+   "meaning": "constante, incansable",
+   "example": "今日の品質は、職人たちのたゆまぬ努力に支えられている。",
+   "exampleEs": "La calidad actual se apoya en el esfuerzo incansable de los artesanos.",
+   "examples": [
+    {
+     "jp": "たゆまぬ研究の末に、新しい治療法が生まれた。",
+     "es": "Tras una investigación constante, nació un nuevo tratamiento."
+    },
+    {
+     "jp": "たゆまぬ改善を重ねてきた会社だけが生き残った。",
+     "es": "Solo sobrevivieron las empresas que no dejaron de mejorar."
+    }
+   ],
+   "note": "Solo delante de nombre: たゆまぬ努力／たゆまぬ研究. Registro escrito; es 弛まない en forma clásica (ぬ＝ない)."
+  },
+  {
+   "id": "d040-v17",
+   "type": "vocab",
+   "order": 17,
+   "front": "計り知れない",
+   "reading": "はかりしれない",
+   "meaning": "inmenso, incalculable",
+   "example": "この発見が医療に与えた影響は計り知れない。",
+   "exampleEs": "La influencia de este hallazgo en la medicina es incalculable.",
+   "examples": [
+    {
+     "jp": "情報が流出すれば、会社の損失は計り知れない。",
+     "es": "Si se filtra la información, las pérdidas de la empresa serán incalculables."
+    },
+    {
+     "jp": "災害が人々の心に残した傷の深さは、計り知れないものがある。",
+     "es": "La profundidad de la herida que dejó la catástrofe en la gente es inmensa."
+    }
+   ],
+   "note": "影響・恩恵・損失が計り知れない. Sirve para lo bueno y lo malo."
+  },
+  {
+   "id": "d040-v18",
+   "type": "vocab",
+   "order": 18,
+   "front": "名残惜しい",
+   "reading": "なごりおしい",
+   "meaning": "dar pena separarse o que algo acabe",
+   "example": "名残惜しいですが、そろそろ失礼いたします。",
+   "exampleEs": "Me da pena irme, pero ya debo marcharme.",
+   "examples": [
+    {
+     "jp": "三年間過ごした職場を離れるのは、やはり名残惜しい。",
+     "es": "Dejar el lugar donde he trabajado tres años da pena, claro."
+    },
+    {
+     "jp": "客は名残惜しそうに、何度も山を振り返った。",
+     "es": "Los clientes se volvían una y otra vez a mirar la montaña, como si les costara irse."
+    }
+   ],
+   "note": "Lectura irregular: 名残＝なごり. Nombre: 名残惜しさ. Muy útil al despedir a un cliente."
+  },
+  {
+   "id": "d040-v19",
+   "type": "vocab",
+   "order": 19,
+   "front": "心待ちにする",
+   "reading": "こころまちにする",
+   "meaning": "esperar con ilusión",
+   "example": "子供たちは、初雪が降るのを心待ちにしている。",
+   "exampleEs": "Los niños esperan con ilusión la primera nevada.",
+   "examples": [
+    {
+     "jp": "お客様のまたのお越しを、一同心待ちにしております。",
+     "es": "Todos esperamos con ilusión su próxima visita."
+    },
+    {
+     "jp": "毎月の連載を心待ちにする読者に支えられてきた。",
+     "es": "Nos han sostenido los lectores que esperan con ganas cada entrega mensual."
+    }
+   ],
+   "note": "Nを／〜のを心待ちにする. Más cálido y escrito que 楽しみに待つ."
+  },
+  {
+   "id": "d040-g01",
+   "type": "grammar",
+   "order": 20,
+   "front": "〜手前",
+   "reading": "てまえ",
+   "meaning": "habiendo (dicho/hecho) ~, no se puede quedar mal; delante de (alguien)",
+   "example": "自分から言い出した手前、途中で投げ出すわけにはいかない。",
+   "exampleEs": "Como fui yo quien lo propuso, no puedo abandonarlo a medias.",
+   "examples": [
+    {
+     "jp": "部下の手前、弱音を吐くことはできなかった。",
+     "es": "Delante de mis subordinados no podía quejarme."
+    },
+    {
+     "jp": "経費を抑えるよう呼びかけている手前、自分だけ高い席に乗るのは気が引ける。",
+     "es": "Como soy yo quien pide contener gastos, me da reparo ser el único en viajar en un asiento caro."
+    }
+   ],
+   "note": "接続: Vる・Vた・Vている／Nの＋手前. La causa es la imagen ante los demás, no la lógica. Detrás: 〜わけにはいかない, 〜ざるを得ない, 〜とは言えない."
+  },
+  {
+   "id": "d040-g02",
+   "type": "grammar",
+   "order": 21,
+   "front": "〜(よ)うものなら",
+   "reading": "ようものなら",
+   "meaning": "como a uno se le ocurra ~ (pasará algo grave)",
+   "example": "繁忙期に予約の入力を一件でも間違えようものなら、現場は大混乱になる。",
+   "exampleEs": "Como en temporada alta se introduzca mal una sola reserva, se monta un caos.",
+   "examples": [
+    {
+     "jp": "一度でも例外を認めようものなら、同じ要求が次々に寄せられるだろう。",
+     "es": "Como se admita una sola excepción, lloverán peticiones iguales."
+    },
+    {
+     "jp": "父は、食事中に携帯を触ろうものなら、すぐに怒り出した。",
+     "es": "Como a alguien se le ocurriera tocar el móvil en la mesa, mi padre se enfadaba al instante."
+    }
+   ],
+   "note": "接続: V意向形＋ものなら. Exagera una mala consecuencia. Suele llevar 一度でも／少しでも／一件でも. No confundir con V可能形＋ものなら (行けるものなら行きたい＝si pudiera, iría)."
+  },
+  {
+   "id": "d040-g03",
+   "type": "grammar",
+   "order": 22,
+   "front": "〜に(は)及ばない",
+   "reading": "にはおよばない",
+   "meaning": "no hace falta ~; no igualar a ~",
+   "example": "わざわざお越しいただくには及びません。書類は郵送で結構です。",
+   "exampleEs": "No hace falta que venga expresamente. Basta con que envíe los documentos por correo.",
+   "examples": [
+    {
+     "jp": "軽い傷ですから、心配するには及びません。",
+     "es": "Es una herida leve; no hay por qué preocuparse."
+    },
+    {
+     "jp": "経験の豊かさでは、まだ先輩に及ばない。",
+     "es": "En experiencia, todavía no llego al nivel de mis compañeros veteranos."
+    }
+   ],
+   "note": "接続: Vる／N＋に(は)及ばない. Dos sentidos: «no hace falta» (cortés, en conversación) y «no alcanza a» (comparación). 〜までもない dice que es obvio; 〜には当たらない, que la reacción es exagerada."
+  },
+  {
+   "id": "d040-g04",
+   "type": "grammar",
+   "order": 23,
+   "front": "〜てからというもの",
+   "reading": "てからというもの",
+   "meaning": "desde que ~ (todo cambió y sigue así)",
+   "example": "この部署に異動してからというもの、数字を見ない日はない。",
+   "exampleEs": "Desde que me trasladaron a este departamento, no hay día que no vea números.",
+   "examples": [
+    {
+     "jp": "子供が生まれてからというもの、時間の使い方がすっかり変わった。",
+     "es": "Desde que nació mi hijo, mi forma de usar el tiempo ha cambiado por completo."
+    },
+    {
+     "jp": "通知を切ってからというもの、本を読む時間が増えた。",
+     "es": "Desde que desactivé las notificaciones, tengo más tiempo para leer."
+    }
+   ],
+   "note": "接続: Vて＋からというもの. Detrás va un cambio que dura, no un hecho puntual. En un ensayo suele señalar la consecuencia que el autor quiere comentar."
+  },
+  {
+   "id": "d040-t01",
+   "type": "tip",
+   "order": 50,
+   "front": "En ポイント理解 me preguntan «一番の理由» y oigo cuatro razones. ¿Cómo elijo?",
+   "meaning": "Ponle a cada una una marca: ✗ negada (〜わけじゃない), △ secundaria (それもあるけど), ○ principal (決め手は／何より). La respuesta es la ○.",
+   "note": "Que una razón sea verdad no basta: 維持費 le ayuda, pero él dice que no decidió por eso."
+  },
+  {
+   "id": "d040-t02",
+   "type": "tip",
+   "order": 51,
+   "front": "¿現に o もっとも?",
+   "meaning": "Tapa el hueco y pregúntate: ¿lo que sigue confirma la idea o le pone un pero? Confirma → 現に. Pero → もっとも.",
+   "note": "Lo confundiste en los dos sentidos: 現に por もっとも en la Clase 38 (jue 31 dic) y al revés en la Clase 39 (vie 1 ene)."
+  },
+  {
+   "id": "d040-t03",
+   "type": "tip",
+   "order": 52,
+   "front": "Oigo 〜には及びません. ¿Qué hago?",
+   "meaning": "Nada: te dicen que no hace falta. La respuesta correcta acepta y propone algo más sencillo.",
+   "note": "No significa «no es suficiente», aunque 及ばない suene a «no llegar»."
+  },
+  {
+   "id": "d040-t04",
+   "type": "tip",
+   "order": 53,
+   "front": "¿En qué partes de 聴解 están impresas las opciones?",
+   "meaning": "En 問題1 (課題理解) y 問題2 (ポイント理解), sí: léelas antes de que empiece el diálogo. En 問題3 (概要理解) y 問題4 (即時応答), no hay nada impreso."
+  }
+ ]
+}
